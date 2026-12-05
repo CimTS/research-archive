@@ -1,0 +1,18 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun x () (_ BitVec 32))
+(declare-fun row () (_ BitVec 32))
+(declare-fun block_x () (_ BitVec 32))
+(assert
+ (let ((?x73 ((_ sign_extend 32) (bvadd (bvadd row x) (_ bv96 32)))))
+(let ((?x46 (bvmul ?x73 (_ bv8 64))))
+(let ((?x19 ((_ extract 31 31) x)))
+(let ((?x133 (concat ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 ?x19 x)))
+(let ((?x136 (bvmul (_ bv8 64) ?x133)))
+(let ((?x24 ((_ extract 31 31) row)))
+(let ((?x66 (concat ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 ?x24 row)))
+(let ((?x135 (bvmul (_ bv8 64) ?x66)))
+(let ((?x88 (bvadd (_ bv768 64) ?x135 ?x136)))
+(let (($x106 (and (= (bvand row (_ bv127 32)) (_ bv0 32)) (bvult x block_x) (bvule block_x (_ bv1024 32)) (= ?x73 (bvadd (bvadd ((_ sign_extend 32) row) ((_ zero_extend 32) x)) (_ bv96 64))))))
+(and $x106 (or (and (distinct ?x88 ?x46) true) (not true))))))))))))))
+(check-sat)

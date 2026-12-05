@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4/llvm/test/Transforms/StraightLineStrengthReduce/slsr-gep-sext-wrap.ll",
+    "bytes": 6155,
+    "sha256": "3abf88d099199a1de10bb163116ef012b770f304d02b7b4c4e19abadd0dfa131"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4/llvm/test/Transforms/StraightLineStrengthReduce/NVPTX/slsr-var-delta.ll",
+    "bytes": 2829,
+    "sha256": "e6fc11d690e0167b22c66b4b1ed16ea97f1a47fb33d568920c10fdb3078214da"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/028813ed3647dd4dab834c8617669154c1ba1d33/llvm/test/CodeGen/AMDGPU/fold-zext-known-zero-hi16-true16.mir",
+    "bytes": 13736,
+    "sha256": "65d661fdfa016d1a0e0b9a43ab875da608e252aedab90f1fdc1f38cba1b783b1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/llvm/llvm-project/028813ed3647dd4dab834c8617669154c1ba1d33/llvm/test/CodeGen/AMDGPU/preserve-hi16.ll",
+    "bytes": 46941,
+    "sha256": "a5446124e243f0d3809673c75367f8def5e15427925535df4c6454dcc55110c1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ROCm/llvm-project/d6f6cb691863e9258034ab48c1dfce21689d5606/llvm/test/Transforms/NaryReassociate/NVPTX/nary-gep.ll",
+    "bytes": 4380,
+    "sha256": "997caeca25aba195c9aa184e5fbd09c1b7d093501e37c11c67174009158de874"
+  }
+]

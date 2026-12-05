@@ -1,0 +1,27 @@
+[
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/dists/stable/main/binary-amd64/Packages.gz",
+    "bytes": 291228,
+    "sha256": "e133bad344d13d3ee9105610008c1ff8f13c3e9758583cac3f71c5110a82d267"
+  },
+  {
+    "url": "https://nightly.repo.amd.com/rocm/core/packages/deb/20261115-43656079872/dists/stable/main/binary-amd64/Packages.gz",
+    "bytes": 180639,
+    "sha256": "8bda9bc74703ec9874d2b45020c8a9cd914f1a593c09aec213bb7c9aeade0184"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/dists/stable/InRelease",
+    "bytes": 1960,
+    "sha256": "dde45fddc66df38569d3ea9ad1dd9dd8f6796156799bb2ad1b2a8901e763fd6c"
+  },
+  {
+    "url": "https://repo.radeon.com/rocm/rocm.gpg.key",
+    "bytes": 3126,
+    "sha256": "2de99e2354646a90d9903e2a669fc4e36b02c1bbff7075c481e12d7edab2c88b"
+  },
+  {
+    "url": "https://nightly.repo.amd.com/rocm/core/packages/deb/20261115-43656079872/dists/stable/InRelease",
+    "bytes": 1960,
+    "sha256": "7417260128248e687bddbce5cfdbcd2fb4db2c41de4c1742f72b3e9093845c67"
+  }
+]

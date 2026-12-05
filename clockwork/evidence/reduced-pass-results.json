@@ -1,0 +1,604 @@
+[
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "bounded",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "range_param",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "assume_lane",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "proved_flags",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "bounded",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "range_param",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "assume_lane",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "proved_flags",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "bounded",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "range_param",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "assume_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "proved_flags",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "generic",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr i8, ptr %0, i64 256"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "bounded",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "range_param",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "assume_lane",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "proved_flags",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "bounded",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "range_param",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "assume_lane",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "proved_flags",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "gvn,nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr i64, ptr %p, i64 %w0",
+      "%p1 = getelementptr i64, ptr %p0, i64 32"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "bounded",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "range_param",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "assume_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "guard_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "or_fields",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "proved_flags",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "weak_alignment",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "unbounded_lane",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "cross_limit",
+    "sext": 2,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr [8 x i8], ptr %p, i64 %w1"
+    ]
+  },
+  {
+    "arch": "gfx1201",
+    "pipeline": "instcombine,nary-reassociate",
+    "case": "wide_basis",
+    "sext": 1,
+    "gep": [
+      "%p0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%0 = getelementptr [8 x i8], ptr %p, i64 %w0",
+      "%p1 = getelementptr i8, ptr %0, i64 256"
+    ]
+  }
+]

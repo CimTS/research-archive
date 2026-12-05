@@ -1,0 +1,23 @@
+{
+  "zip": "88fb197b346c4021480646a1e8c1e6713f16bc323004385309cdd67f8bb1f8c7",
+  "members": [
+    {
+      "name": "therock-9990-backend-repro/README.md",
+      "size": 1392,
+      "compressed": 710,
+      "sha256": "a23b9c06e7cabe74b7ccf052e0483560d5130912beb4779b3ac2c0287172d3f4"
+    },
+    {
+      "name": "therock-9990-backend-repro/fattn-32x2-dkq256.opt.bc",
+      "size": 3275320,
+      "compressed": 1642361,
+      "sha256": "844542a42e5e926c1c00596475179e56e509bba39abcaafb176b69c39938b06b"
+    },
+    {
+      "name": "therock-9990-backend-repro/run.sh",
+      "size": 976,
+      "compressed": 552,
+      "sha256": "edb56b3fc88d74111600f0d162de1532e0e721bf64e5b9738d1a7aa93fcd8673"
+    }
+  ]
+}

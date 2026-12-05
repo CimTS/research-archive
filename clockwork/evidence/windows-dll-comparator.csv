@@ -1,0 +1,13 @@
+arm,scope,instructions,scratch,wait_delay,vgpr,wmma
+A1,issue-reported DLL specialization (full template unspecified),95956,1430,16354,256,576
+A1,original BC kernel F,100354,1310,16914,256,576
+A1,original BC kernel T,107214,1389,19047,256,576
+B1,issue-reported DLL specialization (full template unspecified),106347,1221,18004,256,576
+B1,original BC kernel F,104888,1367,17634,256,576
+B1,original BC kernel T,111198,1203,19578,256,576
+B2,issue-reported DLL specialization (full template unspecified),109141,1212,19859,256,576
+B2,original BC kernel F,107412,1204,19547,256,576
+B2,original BC kernel T,114240,1335,21733,256,576
+D1,issue-reported DLL specialization (full template unspecified),92009,1049,15958,256,576
+D1,original BC kernel F,94385,1132,16270,256,576
+D1,original BC kernel T,101015,1133,18328,256,576

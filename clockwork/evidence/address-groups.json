@@ -1,0 +1,810 @@
+[
+  {
+    "block": ".lr.ph114.i",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.1",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.2",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.3",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.4",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.5",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.6",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i.7",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.1",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.2",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.3",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.4",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.5",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.6",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.7",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.8",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.9",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.10",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.11",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.12",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.13",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.14",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.jt74.i.loopexit.15",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.1",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.2",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.3",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.4",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.5",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.6",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.7",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.8",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.9",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.10",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.11",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.12",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.13",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.14",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".loopexit.1219.i.loopexit.15",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.1",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.2",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.3",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.4",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.5",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.6",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph114.i3434.7",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.1",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.2",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.3",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.4",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.5",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.6",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.7",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.8",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.9",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.10",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.11",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.12",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.13",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.14",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.i544.15",
+    "kind": "aligned",
+    "residue": 0,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.1",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.2",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.3",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.4",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.5",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.6",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.7",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.8",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.9",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.10",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.11",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.12",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.13",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.14",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph157.1200.i.15",
+    "kind": "aligned",
+    "residue": 64,
+    "deltas": [
+      0,
+      32
+    ]
+  },
+  {
+    "block": ".lr.ph103.i",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.1",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.2",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.3",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.4",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.5",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.6",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  },
+  {
+    "block": ".lr.ph103.i.7",
+    "kind": "runtime stride",
+    "residue": null,
+    "deltas": [
+      0,
+      32,
+      64,
+      96
+    ]
+  }
+]

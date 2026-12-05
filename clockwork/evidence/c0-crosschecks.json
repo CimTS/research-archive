@@ -1,0 +1,61 @@
+{
+  "A1": {
+    "readme": [
+      207568,
+      2699,
+      35961
+    ],
+    "measured": [
+      207568,
+      2699,
+      35961
+    ]
+  },
+  "B1": {
+    "readme": [
+      216086,
+      2570,
+      37212
+    ],
+    "measured": [
+      216086,
+      2570,
+      37212
+    ]
+  },
+  "B2": {
+    "readme": [
+      221652,
+      2539,
+      41280
+    ],
+    "measured": [
+      221652,
+      2539,
+      41280
+    ]
+  },
+  "determinism": {
+    "A1": [
+      "42cc051c76bd29c2a02673e0a44bc1aac948ab39be1375dcc89037f6e4ac4105",
+      "42cc051c76bd29c2a02673e0a44bc1aac948ab39be1375dcc89037f6e4ac4105"
+    ],
+    "B1": [
+      "1f2b687cfa3e942a7467817903452edc5bbb35be1a05284f119891e3782cacd7",
+      "1f2b687cfa3e942a7467817903452edc5bbb35be1a05284f119891e3782cacd7"
+    ],
+    "B2": [
+      "58ed3397a478e72d7a6e31facf0902632de3afcb3de225751d9abdb12f8e6179",
+      "58ed3397a478e72d7a6e31facf0902632de3afcb3de225751d9abdb12f8e6179"
+    ],
+    "A0": [
+      "42cc051c76bd29c2a02673e0a44bc1aac948ab39be1375dcc89037f6e4ac4105",
+      "42cc051c76bd29c2a02673e0a44bc1aac948ab39be1375dcc89037f6e4ac4105"
+    ],
+    "B0": [
+      "1f2b687cfa3e942a7467817903452edc5bbb35be1a05284f119891e3782cacd7",
+      "1f2b687cfa3e942a7467817903452edc5bbb35be1a05284f119891e3782cacd7"
+    ]
+  },
+  "same_section_in_symbol_and_author_counts": true
+}

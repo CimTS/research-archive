@@ -1,0 +1,146 @@
+{
+  "A": {
+    "204278": {
+      "candidate": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "tip": "8f497e0992fb7513f7f78a6f6b6f1056c375e961",
+      "merge_base": "c10e5060490e1377a4d59cab5f8e345134d35d97",
+      "status": "diverged",
+      "included": false
+    },
+    "208045": {
+      "candidate": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "tip": "8f497e0992fb7513f7f78a6f6b6f1056c375e961",
+      "merge_base": "c10e5060490e1377a4d59cab5f8e345134d35d97",
+      "status": "diverged",
+      "included": false
+    },
+    "239673": {
+      "candidate": "028813ed3647dd4dab834c8617669154c1ba1d33",
+      "tip": "8f497e0992fb7513f7f78a6f6b6f1056c375e961",
+      "merge_base": "c10e5060490e1377a4d59cab5f8e345134d35d97",
+      "status": "diverged",
+      "included": false
+    },
+    "239673-first": {
+      "candidate": "a296583402627c03002cbe7dc4d88a412a938211",
+      "tip": "8f497e0992fb7513f7f78a6f6b6f1056c375e961",
+      "merge_base": "c10e5060490e1377a4d59cab5f8e345134d35d97",
+      "status": "diverged",
+      "included": false
+    },
+    "221960": {
+      "candidate": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "tip": "8f497e0992fb7513f7f78a6f6b6f1056c375e961",
+      "merge_base": "c10e5060490e1377a4d59cab5f8e345134d35d97",
+      "included": false
+    }
+  },
+  "B": {
+    "204278": {
+      "candidate": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "tip": "d6f6cb691863e9258034ab48c1dfce21689d5606",
+      "merge_base": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "status": "ahead",
+      "included": true
+    },
+    "208045": {
+      "candidate": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "tip": "d6f6cb691863e9258034ab48c1dfce21689d5606",
+      "merge_base": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "status": "ahead",
+      "included": true
+    },
+    "239673": {
+      "candidate": "028813ed3647dd4dab834c8617669154c1ba1d33",
+      "tip": "d6f6cb691863e9258034ab48c1dfce21689d5606",
+      "merge_base": "fc636be1b4c21fdf801b08ecb54c9229d17f70c5",
+      "status": "diverged",
+      "included": false
+    },
+    "239673-first": {
+      "candidate": "a296583402627c03002cbe7dc4d88a412a938211",
+      "tip": "d6f6cb691863e9258034ab48c1dfce21689d5606",
+      "merge_base": "fc636be1b4c21fdf801b08ecb54c9229d17f70c5",
+      "status": "diverged",
+      "included": false
+    },
+    "221960": {
+      "candidate": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "tip": "d6f6cb691863e9258034ab48c1dfce21689d5606",
+      "merge_base": "fc636be1b4c21fdf801b08ecb54c9229d17f70c5",
+      "included": false
+    }
+  },
+  "C": {
+    "204278": {
+      "candidate": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "tip": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "merge_base": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "status": "ahead",
+      "included": true
+    },
+    "208045": {
+      "candidate": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "tip": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "merge_base": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "status": "ahead",
+      "included": true
+    },
+    "239673": {
+      "candidate": "028813ed3647dd4dab834c8617669154c1ba1d33",
+      "tip": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "merge_base": "4c36312084fea422bec96f1bdb599b38b144289d",
+      "status": "diverged",
+      "included": false
+    },
+    "239673-first": {
+      "candidate": "a296583402627c03002cbe7dc4d88a412a938211",
+      "tip": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "merge_base": "4c36312084fea422bec96f1bdb599b38b144289d",
+      "status": "diverged",
+      "included": false
+    },
+    "221960": {
+      "candidate": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "tip": "bdc35841c97ff51400273b91d7bc05c96e19c2d9",
+      "merge_base": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "included": true
+    }
+  },
+  "D": {
+    "204278": {
+      "candidate": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "tip": "557591b1fc45c222405ce102c53683da4b89d30e",
+      "merge_base": "5506a59c7ff2a3a066d1ec6c3fb0ce69754923d4",
+      "status": "ahead",
+      "included": true
+    },
+    "208045": {
+      "candidate": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "tip": "557591b1fc45c222405ce102c53683da4b89d30e",
+      "merge_base": "0a015cc516abb7f54bcdd94763f44219b6298bd9",
+      "status": "ahead",
+      "included": true
+    },
+    "239673": {
+      "candidate": "028813ed3647dd4dab834c8617669154c1ba1d33",
+      "tip": "557591b1fc45c222405ce102c53683da4b89d30e",
+      "merge_base": "39d4594d466cf5996d4e6f39b7827dce7b43fa9c",
+      "status": "diverged",
+      "included": false
+    },
+    "239673-first": {
+      "candidate": "a296583402627c03002cbe7dc4d88a412a938211",
+      "tip": "557591b1fc45c222405ce102c53683da4b89d30e",
+      "merge_base": "39d4594d466cf5996d4e6f39b7827dce7b43fa9c",
+      "status": "diverged",
+      "included": false
+    },
+    "221960": {
+      "candidate": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "tip": "557591b1fc45c222405ce102c53683da4b89d30e",
+      "merge_base": "27c38b80934067471d7aa7477f894bcb8461a4f3",
+      "included": true
+    }
+  }
+}

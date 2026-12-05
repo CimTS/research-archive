@@ -1,0 +1,82 @@
+[
+  {
+    "url": "https://github.com/DanoPTT/llama.cpp/releases/download/therock-9990-repro/therock-9990-backend-repro.zip",
+    "bytes": 1644113,
+    "sha256": "88fb197b346c4021480646a1e8c1e6713f16bc323004385309cdd67f8bb1f8c7"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-llvm10.0_10.0.0-4_amd64.deb",
+    "bytes": 145194512,
+    "sha256": "24a33e37d845f1e6809c34f2eebfe4686a4bd76befaf1e1b23605e3978f224ef"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-llvm10.1_10.1.0-3_amd64.deb",
+    "bytes": 145951804,
+    "sha256": "6a4727102d830f6c97b911351192b15623189278afad9b4558514a6fe51ca58a"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-llvm10.2_10.2.0-2_amd64.deb",
+    "bytes": 148277032,
+    "sha256": "f7aef5f955d375680fb7ebdbb40f245230fbd7ef303593968dec67c7366916e2"
+  },
+  {
+    "url": "https://nightly.repo.amd.com/rocm/core/packages/deb/20261115-43656079872/pool/main/amdrocm-llvm10.3_10.3.0~20261115-43656079872_amd64.deb",
+    "bytes": 148377528,
+    "sha256": "1f768350659f12fbe896a129de36909ac61ea37303a31a11abe2f24e7064d78e"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-sysdeps10.0_10.0.0-4_amd64.deb",
+    "bytes": 13849820,
+    "sha256": "6e99e9d4a9bce350d86624b723586e5e81153aab00ebe989b2ef0e0758c23189"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-sysdeps10.1_10.1.0-3_amd64.deb",
+    "bytes": 13986240,
+    "sha256": "a2493d98144a586df49489c4b4b7a7449c9eb123597515929699b1b5fccfd916"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-sysdeps10.2_10.2.0-2_amd64.deb",
+    "bytes": 13999348,
+    "sha256": "e81ee425b56d3c37b267480530d82a512aaa2fbf1f5b32df01ac1ef9b86a1fac"
+  },
+  {
+    "url": "https://nightly.repo.amd.com/rocm/core/packages/deb/20261115-43656079872/pool/main/amdrocm-sysdeps10.3_10.3.0~20261115-43656079872_amd64.deb",
+    "bytes": 14052000,
+    "sha256": "57e8258204be6651ce8a030e80b3be1dc20f02bc9ca691196c33472b9c5868ea"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-base10.1_10.1.0-3_amd64.deb",
+    "bytes": 393000,
+    "sha256": "a3d48032edee53c51016b28884a1fe81e2d2f84e087c2546dd20753402ad53c9"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-runtime-dev10.1_10.1.0-3_amd64.deb",
+    "bytes": 521020,
+    "sha256": "452b3a3b31a4fa4da8d4c08976a5698aa05732b52ab88daa85cb4b4d2c84754c"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-blas-dev10.1_10.1.0-3_amd64.deb",
+    "bytes": 255372,
+    "sha256": "c7b6b25d7f1143742a7b7a2bc6819cab56a166995b60ebdc5b282d5ddc67770f"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-hipblas-common-dev10.1_10.1.0-3_amd64.deb",
+    "bytes": 6212,
+    "sha256": "e8456d1a340533ae73e5a7cbe9aa66feea1f8cedef72971f00930167b80037a3"
+  },
+  {
+    "url": "https://stable.repo.amd.com/rocm/core/packages/ubuntu2404/pool/main/amdrocm-runtime10.1_10.1.0-3_amd64.deb",
+    "bytes": 16593532,
+    "sha256": "2cf4fa3b82f9b37be9fc18ca6886e1791585c1b8041758ccba9e3c5dadb7c6b1"
+  },
+  {
+    "url": "https://files.pythonhosted.org/packages/21/c9/bb51a96af0091324c81b803f16c49f719f9f6ea0b0bb52200f5c97ec4892/z3_solver-4.15.4.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+    "bytes": 29268352,
+    "sha256": "7e103a6f203f505b8b8b8e5c931cc407c95b61556512d4921c1ddc0b3f41b08e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/stew675/llama-cpp-rdna-boosts/36540827de091a38e741dba6d339a395c233b981/rdna-boosts-all.patch",
+    "bytes": 6110812,
+    "sha256": "ad5987f1e50175ec3fbbf26763d6440d88753fed851c6e5825f873ba0141bd2d"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "stage": "# *** IR Dump Before SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb0ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump After SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb0ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump Before SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb0ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump After SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb0ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump Before SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb1ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump After SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb1ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump Before SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb1ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  },
+  {
+    "stage": "# *** IR Dump After SI Fold Operands (si-fold-operands) ***:",
+    "symbol": "_ZL18flash_attn_ext_f16ILi256ELi256ELi32ELi2ELb1ELb0ELb0ELb0ELb0EEvPKcS1_S1_S1_S1_S1_PKiS3_PKjPfP15HIP_vector_typeIfLj2EEffffjfiS7_IjLj3EEiiiiiiiiiiixiixiiiiixS3_S3_S3_iiS9_i",
+    "counts": {
+      "conversions": 2031,
+      "no immediate lo16 donor even allowing one COPY": 2031
+    },
+    "producers": {
+      "V_LSHRREV_B16_t16_e64": 4,
+      "V_FMA_MIX_F16_t16": 1152,
+      "V_LSHLREV_B16_t16_e64": 288,
+      "V_CNDMASK_B16_t16_e64": 576,
+      "V_CVT_F16_F32_t16_e64": 11
+    },
+    "donor_producer": {}
+  }
+]

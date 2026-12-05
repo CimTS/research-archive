@@ -1,0 +1,23 @@
+--- a/ggml/src/ggml-cuda/fattn-mma-f16.cuh
++++ b/ggml/src/ggml-cuda/fattn-mma-f16.cuh
+@@ -1814,7 +1814,19 @@
+                         if (is_fixup) {
+                             dstk_fixup_data[jc_dst*(DV/2) + k00 + k] = dstk_val;
+                         } else {
+-                            dstk[((jt*ncols1 + j_dst)*ne02 + c_dst)*(DV/2) + k00 + k] = dstk_val;
++                            const int row = ((jt*ncols1 + j_dst)*ne02 + c_dst)*(DV/2);
++                            int64_t index = row + k00 + k;
++#if defined(__HIP_DEVICE_COMPILE__) && defined(__gfx1201__)
++                            if constexpr (DKQ == 256 && DV == 256 && ncols1 == 32 && ncols2 == 2 &&
++                                          warp_size == 32 && nbatch_combine == 64 && !use_logit_softcap &&
++                                          !V_is_K_view && !use_sparse) {
++                                // The output row spans 128 float2 elements. Keep other launch shapes on the original index.
++                                if (stride_k == warp_size && blockDim.x == warp_size) {
++                                    index = row + k00 + k0 + int(threadIdx.x & (warp_size - 1));
++                                }
++                            }
++#endif
++                            dstk[index] = dstk_val;
+                         }
+                     }
+                 }

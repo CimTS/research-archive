@@ -1,0 +1,60 @@
+{
+  "version": "4.15.4.0",
+  "queries": [
+    {
+      "query": "mask-result",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "wide-result",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "split-result",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "guarded-mask-poison",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "split-poison",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "mask-without-contract",
+      "result": "sat",
+      "model": "[post_row = 384,\n actual_block_x = 513,\n workitem_x = 512,\n k0 = 32,\n k00 = 0]"
+    },
+    {
+      "query": "wide-without-contract",
+      "result": "sat",
+      "model": "[post_row = 2147483008,\n actual_block_x = 800,\n workitem_x = 730,\n k0 = 32,\n k00 = 64]"
+    },
+    {
+      "query": "c2-pair-width",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "raw-row-cannot-be-widened",
+      "result": "sat",
+      "model": "[post_row = 16777216]"
+    },
+    {
+      "query": "factored-inbounds",
+      "result": "unsat",
+      "model": null
+    },
+    {
+      "query": "missing-basis-store",
+      "result": "sat",
+      "model": "[common_offset = 0,\n alloc_start = 0,\n alloc_size = 8,\n basis_element_index = -32]"
+    }
+  ]
+}

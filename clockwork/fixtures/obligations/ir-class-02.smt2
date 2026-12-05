@@ -1,0 +1,18 @@
+; benchmark generated from python API
+(set-info :status unknown)
+(declare-fun row () (_ BitVec 32))
+(declare-fun x () (_ BitVec 32))
+(declare-fun block_x () (_ BitVec 32))
+(assert
+ (let (($x28 (= (bvadd (concat ((_ extract 31 31) x) x) (concat ((_ extract 31 31) row) row)) (concat ((_ extract 31 31) (bvadd x row)) (bvadd x row)))))
+(let (($x47 (not $x28)))
+(let ((?x112 ((_ sign_extend 32) (bvadd (bvadd row x) (_ bv32 32)))))
+(let ((?x113 (bvmul ?x112 (_ bv8 64))))
+(let ((?x9 (bvadd x row)))
+(let ((?x21 ((_ extract 31 31) ?x9)))
+(let ((?x22 (concat ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x21 ?x9)))
+(let ((?x23 (bvmul (_ bv8 64) ?x22)))
+(let ((?x109 (bvadd (_ bv256 64) ?x23)))
+(let (($x117 (and (= (bvand row (_ bv127 32)) (_ bv0 32)) (bvult x block_x) (bvule block_x (_ bv1024 32)) (= ?x112 (bvadd (bvadd ((_ sign_extend 32) row) ((_ zero_extend 32) x)) (_ bv32 64))))))
+(and $x117 (or (and (distinct ?x109 ?x113) true) $x47)))))))))))))
+(check-sat)

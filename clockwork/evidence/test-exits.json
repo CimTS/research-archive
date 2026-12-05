@@ -1,0 +1,50 @@
+[
+  {
+    "arm": "A",
+    "suite": "slsr-gep-sext-wrap",
+    "opt": 0,
+    "FileCheck": 1
+  },
+  {
+    "arm": "A",
+    "suite": "slsr-var-delta",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "B",
+    "suite": "slsr-gep-sext-wrap",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "B",
+    "suite": "slsr-var-delta",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "C",
+    "suite": "slsr-gep-sext-wrap",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "C",
+    "suite": "slsr-var-delta",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "D",
+    "suite": "slsr-gep-sext-wrap",
+    "opt": 0,
+    "FileCheck": 0
+  },
+  {
+    "arm": "D",
+    "suite": "slsr-var-delta",
+    "opt": 0,
+    "FileCheck": 0
+  }
+]

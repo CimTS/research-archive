@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://github.com/ROCm/TheRock/issues/9990",
+    "author": "DanoPTT",
+    "title": "[Windows][gfx1201] HIP code built with ROCm 10.1.0 runs 1\u20133 % slower than with 10.0.0; 10.3 nightly is no better",
+    "record_sha256": "11cce326822e21cabf8d97595e04a08973196563cef187ecdc4d609293f85034"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/pull/221960",
+    "author": "harrisonGPU",
+    "title": "[AMDGPU] Select trunc(srl x, 16) as hi16 subregister on true16",
+    "record_sha256": "55ba13c1cda71a3acab290d68d5d4844ccfb14079128eb3101f4a0673d9e5b05"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/pull/204278",
+    "author": "fengfeng09",
+    "title": "[SLSR] Fix slsr gep stride delta miscompile",
+    "record_sha256": "ba7774a3e904e6cda7d89fb6bb87ec224b25f7a15857dd6a4644e4e1c1a1184e"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/pull/208045",
+    "author": "broxigarchen",
+    "title": "[AMDGPU] Replace zext pattern from reg_sequence to cvt_u32_u16",
+    "record_sha256": "7e3479784bad3968b9ca598d83e2fad325be13d746f8059fd9ac16f35bc1b858"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/pull/239673",
+    "author": "yoonseoch",
+    "title": "[AMDGPU][SIFoldOperands] Avoid V_CVT_U32_U16 of true16 when hi 16-bit is zero",
+    "record_sha256": "e10f0b4b89b715637f8c83da9539ddb7c883898cb594b70b5f81a647cebf2f1b"
+  },
+  {
+    "url": "https://github.com/triton-lang/triton/issues/11750",
+    "author": "choi3171",
+    "title": "[Regression] SLSR in main's LLVM stops strength-reducing Triton's GEPs",
+    "record_sha256": "3e022f989f47519bc547772a0771afeaf3925fb5cb79243607930003bd8761a0"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/issues/229485",
+    "author": "misos1",
+    "title": "Redundant subtractions and zeroizing for i16 division on AMDGPU",
+    "record_sha256": "94d80e19432a9c5bedcab77ba9d353fd940b46568ffe75d7dda68e45d398bf7f"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/issues/232859",
+    "author": "ChoKyuWon",
+    "title": "[SLSR] GEP stride-delta rewrite uses a wrapping variable delta through `sext`",
+    "record_sha256": "6baa964675508a299b5a01b2b6e1ccebdb759b343d87d656b0660d1639a9a0de"
+  },
+  {
+    "url": "https://github.com/llvm/llvm-project/pull/216355",
+    "author": "njriasan",
+    "title": "[SCEV] Allow reuse of provably-disjoint `or` in canReuseInstruction",
+    "record_sha256": "b5033d33ac1f564298242ec325d77b97f56da918169a44ecc85bba096c4174ea"
+  },
+  {
+    "url": "https://github.com/triton-lang/triton/issues/12469",
+    "author": "woct0rdho",
+    "title": "High VGPR usage after enabling true16 on gfx11/12 in Triton 3.9",
+    "record_sha256": "7a78a783dde472bbe567f09a5ab2daab92bd0fcde82451567081c454fb22fac9"
+  }
+]

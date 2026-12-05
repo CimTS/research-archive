@@ -1,0 +1,36 @@
+[
+  {
+    "tree": "r281 after applying delivery",
+    "git_url": "https://github.com/ggml-org/llama.cpp.git",
+    "checkout": "4f9dfa0e360c2bbc3afdf11cbc6384f54a62c8ad",
+    "qualified_git_tree": "549f379e615684f900ca8059f15af69b64c5372b",
+    "selected_file_sha256": {
+      "LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "ggml/src/ggml-hip/CMakeLists.txt": "be4ca456e9b5f4e92594e48adf5b2b840c30b2964652dece5aeb427ea6ab11e0",
+      "ggml/src/ggml-cuda/ggml-cuda.cu": "76d712ebc9acaeeadc6747b126061c2b76692b2dc32f9b5d2cb1050628869456",
+      "ggml/src/ggml-cuda/common.cuh": "2c70e1e9d9af1fc0ba54b480f682932f809974ef0748b53ca7ba3ad88ae587a3",
+      "ggml/src/ggml-cuda/fattn.cu": "0a6ba9df4ede75b5d67f8d48372fc3af5a14794fff7f70bc84054d6b7f61a007",
+      "ggml/src/ggml-cuda/fattn-mma-f16.cuh": "06bf0a09799f522b37cdebdcbbf96289f67b99c9ca347e52f88703d31fabd366",
+      "ggml/src/ggml-cuda/fattn-common.cuh": "664233d3c296494c8c24e1a64b698f5edefa1e05b4e7487b377cfafbd82ea80e",
+      "ggml/src/ggml-cuda/template-instances/fattn-mma-f16-instance-ncols1_32-ncols2_2-dkq256-dv256.cu": "7ecb54c1c8709c920634c12dacd0ecd23c9afa92d66d0295d178a292f052a86f"
+    },
+    "delivery_url": "https://raw.githubusercontent.com/stew675/llama-cpp-rdna-boosts/36540827de091a38e741dba6d339a395c233b981/rdna-boosts-all.patch",
+    "delivery_sha256": "ad5987f1e50175ec3fbbf26763d6440d88753fed851c6e5825f873ba0141bd2d"
+  },
+  {
+    "tree": "upstream comparator",
+    "git_url": "https://github.com/ggml-org/llama.cpp.git",
+    "checkout": "7f6ead10de4fdc3ddd5028db4de6d1dd3d8694b2",
+    "qualified_git_tree": "634fa47327c3229e40938d238e129cdda8dd5360",
+    "selected_file_sha256": {
+      "LICENSE": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d",
+      "ggml/src/ggml-hip/CMakeLists.txt": "a0442088d0f621835990ee02024bd26ffb4fd7bb40e18bc0be1991e7c9cb1858",
+      "ggml/src/ggml-cuda/ggml-cuda.cu": "d9441964c80d8cf7b765154a669c4bdc9a8bdaf01d1f9555332cb227d9d88904",
+      "ggml/src/ggml-cuda/common.cuh": "5e31f69e8a63cf65f4035ce11aa999840e2e2461cd4d9f5b68be8e66743bd93f",
+      "ggml/src/ggml-cuda/fattn.cu": "71ff37f3458cca4e36287f945d9969078a331f1465cd10dd95d17345e8024ef6",
+      "ggml/src/ggml-cuda/fattn-mma-f16.cuh": "957292822ff8dbf433a11050e0217495269c40c4cdfb7beee42dc9d481b2fc2a",
+      "ggml/src/ggml-cuda/fattn-common.cuh": "acbe4e1a43e855fdf8476950b48f9743d533fa25b17b22663f24e5baffe54527",
+      "ggml/src/ggml-cuda/template-instances/fattn-mma-f16-instance-f16-f16-ncols1_32-ncols2_2.cu": "248a70cf780489d783f33f62754ea72d284fa1321d208a8be2669544999d30cc"
+    }
+  }
+]
