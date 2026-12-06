@@ -1,0 +1,490 @@
+:3:                         :0   : 161676366330 us:  Initalizing runtime stack, Enumerated GPU agents = 1
+ATLAS-MARK mark atlas:identity-ok
+:3:                         :0   : 161677893894 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161677893989 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161677894060 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:PROBE:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 16 -n 16 -k 16 --alpha 1 --a_type i8_r --lda 16 --b_type i8_r --ldb 16 --beta 0 --c_type i_r32 --ldc 16 --d_type i_r32 --ldd 16 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161677908499 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT8x8x8_SN_AMAS0_BL1_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW4_TT1_1_USFGROn1_VAW1_VSn1_VW1_VWB1_WG8_8_1_WGM8
+:3:                         :0   : 161677908507 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT8x8x8_SN_AMAS0_BL1_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW4_TT1_1_USFGROn1_VAW1_VSn1_VW1_VWB1_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161677908519 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT8x8x8_SN_AMAS0_BL1_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW4_TT1_1_USFGROn1_VAW1_VSn1_VW1_VWB1_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161677908680 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161677908735 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161677908779 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161677985865 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131071 --alpha 1 --a_type i8_r --lda 131071 --b_type i8_r --ldb 131071 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161677986181 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+:3:                         :0   : 161677986189 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161677986202 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161677989723 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678065544 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --b_type i8_r --ldb 131072 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678065791 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678069202 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678147585 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 132104 --alpha 1 --a_type i8_r --lda 132104 --b_type i8_r --ldb 132104 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678147828 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678151718 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678234914 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 133144 --alpha 1 --a_type i8_r --lda 133144 --b_type i8_r --ldb 133144 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678235216 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678239234 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678319139 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V5:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 133144 --alpha 1 --a_type i8_r --lda 133144 --b_type i8_r --ldb 133144 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678319380 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678323363 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678398919 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V7:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131073 --alpha 1 --a_type i8_r --lda 131073 --b_type i8_r --ldb 131073 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678399241 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678402670 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678479611 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:V8:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131073 --alpha 1 --a_type i8_r --lda 131073 --b_type i8_r --ldb 131073 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678479851 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678483270 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678489198 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678491268 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678491309 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 32 --alpha 1 --a_type i8_r --lda 32 --b_type i8_r --ldb 32 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678491494 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+:3:                         :0   : 161678491496 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161678491505 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678491552 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678491589 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678491626 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678492193 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 33 -n 17 -k 1000 --alpha 1 --a_type i8_r --lda 1013 --b_type i8_r --ldb 1007 --beta 0 --c_type i_r32 --ldc 38 --d_type i_r32 --ldd 38 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678492451 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678492543 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 256 -n 256 -k 4096 --alpha 1 --a_type i8_r --lda 4096 --b_type i8_r --ldb 4096 --beta 0 --c_type i_r32 --ldc 256 --d_type i_r32 --ldd 256 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678577381 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+:3:                         :0   : 161678577387 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161678577400 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 1024 -n 1024 -k 1024 --alpha 1 --a_type i8_r --lda 1024 --b_type i8_r --ldb 1024 --beta 0 --c_type i_r32 --ldc 1024 --d_type i_r32 --ldd 1024 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678881778 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT64x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT8_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+:3:                         :0   : 161678881785 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT64x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT8_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161678881807 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT64x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT8_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678981817 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R5:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131071 --alpha 1 --a_type i8_r --lda 131071 --b_type i8_r --ldb 131071 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678982122 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678985545 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678994066 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678994156 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678994193 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R6:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 3 --alpha 1 --a_type i8_r --lda 3 --b_type i8_r --ldb 3 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678994399 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161678994454 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678994494 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161678994533 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:R7:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 64 -n 64 -k 512 --alpha 1 --a_type i8_r --lda 512 --b_type i8_r --ldb 512 --beta 0 --c_type i_r32 --ldc 64 --d_type i_r32 --ldd 64 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161678995922 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR1_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+:3:                         :0   : 161678995924 us:  Cannot find the function: Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR1_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161678995932 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR1_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679067768 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:N1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --b_type i8_r --ldb 131072 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679067954 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679071353 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679154740 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:N2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 132105 --alpha 1 --a_type i8_r --lda 132105 --b_type i8_r --ldb 132105 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679154977 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679158959 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679239450 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:N3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 133145 --alpha 1 --a_type i8_r --lda 133145 --b_type i8_r --ldb 133145 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679239761 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679243901 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679320968 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:N4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 133145 --alpha 1 --a_type i8_r --lda 133145 --b_type i8_r --ldb 133145 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679321212 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679325298 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679403969 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:N6:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --b_type i8_r --ldb 131072 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679404229 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679407627 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679554781 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmEx.i8i32.TN:D1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_ex --transposeA T --transposeB N -m 32 -n 32 -k 262144 --alpha 1 --a_type i8_r --lda 262144 --b_type i8_r --ldb 262144 --beta 0 --c_type i_r32 --ldc 32 --d_type i_r32 --ldd 32 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679555046 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679561807 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679577645 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679579820 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679579860 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:PROBE:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 16 -n 16 -k 16 --alpha 1 --a_type i8_r --lda 16 --stride_a 384 --b_type i8_r --ldb 16 --stride_b 384 --beta 0 --c_type i_r32 --ldc 16 --stride_c 384 --d_type i_r32 --ldd 16 --stride_d 384 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679580157 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT8x8x8_SN_AMAS0_BL1_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW4_TT1_1_USFGROn1_VAW1_VSn1_VW1_VWB1_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679580221 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679580277 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679580317 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161679787902 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131071 --alpha 1 --a_type i8_r --lda 131071 --stride_a 4194400 --b_type i8_r --ldb 131071 --stride_b 4194400 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161679788210 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161679791606 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161680027244 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --stride_a 4194432 --b_type i8_r --ldb 131072 --stride_b 4194432 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161680027497 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161680030908 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161680271302 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 132104 --alpha 1 --a_type i8_r --lda 132104 --stride_a 4227456 --b_type i8_r --ldb 132104 --stride_b 4227456 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161680271543 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161680275360 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161680509035 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 133144 --alpha 1 --a_type i8_r --lda 133144 --stride_a 4260736 --b_type i8_r --ldb 133144 --stride_b 4260736 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161680509371 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161680513215 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161680751818 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V5:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 133144 --alpha 1 --a_type i8_r --lda 133144 --stride_a 4260736 --b_type i8_r --ldb 133144 --stride_b 4260736 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161680752125 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161680755982 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161680989757 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V7:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131073 --alpha 1 --a_type i8_r --lda 131073 --stride_a 4194464 --b_type i8_r --ldb 131073 --stride_b 4194464 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161680990056 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161680993488 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681222916 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:V8:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131073 --alpha 1 --a_type i8_r --lda 131073 --stride_a 4194464 --b_type i8_r --ldb 131073 --stride_b 4194464 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161681223204 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161681226679 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681247293 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681248084 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681248123 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 32 --alpha 1 --a_type i8_r --lda 32 --stride_a 1152 --b_type i8_r --ldb 32 --stride_b 1152 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161681248243 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161681248306 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681248344 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681248380 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161681249812 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 33 -n 17 -k 1000 --alpha 1 --a_type i8_r --lda 1013 --stride_a 33557 --b_type i8_r --ldb 1007 --stride_b 17247 --beta 0 --c_type i_r32 --ldc 38 --stride_c 774 --d_type i_r32 --ldd 38 --stride_d 774 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161681250053 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161681250149 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 256 -n 256 -k 4096 --alpha 1 --a_type i8_r --lda 4096 --stride_a 1048704 --b_type i8_r --ldb 4096 --stride_b 1048704 --beta 0 --c_type i_r32 --ldc 256 --stride_c 65664 --d_type i_r32 --ldd 256 --stride_d 65664 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161681495838 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 1024 -n 1024 -k 1024 --alpha 1 --a_type i8_r --lda 1024 --stride_a 1048704 --b_type i8_r --ldb 1024 --stride_b 1048704 --beta 0 --c_type i_r32 --ldc 1024 --stride_c 1048704 --d_type i_r32 --ldd 1024 --stride_d 1048704 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161682411398 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT64x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT8_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161682702385 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R5:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131071 --alpha 1 --a_type i8_r --lda 131071 --stride_a 4194400 --b_type i8_r --ldb 131071 --stride_b 4194400 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161682702638 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161682706064 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161682725260 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161682727331 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161682727371 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R6:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 3 --alpha 1 --a_type i8_r --lda 3 --stride_a 224 --b_type i8_r --ldb 3 --stride_b 224 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161682727563 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161682727611 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161682727649 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161682727686 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:R7:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 64 -n 64 -k 512 --alpha 1 --a_type i8_r --lda 512 --stride_a 32896 --b_type i8_r --ldb 512 --stride_b 32896 --beta 0 --c_type i_r32 --ldc 64 --stride_c 4224 --d_type i_r32 --ldd 64 --stride_d 4224 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161682730882 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR1_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161682943086 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:N1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --stride_a 4194432 --b_type i8_r --ldb 131072 --stride_b 4194432 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161682943391 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161682946829 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161683179391 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:N2:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 132105 --alpha 1 --a_type i8_r --lda 132105 --stride_a 4227488 --b_type i8_r --ldb 132105 --stride_b 4227488 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161683179687 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161683183541 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161683417082 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:N3:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 133145 --alpha 1 --a_type i8_r --lda 133145 --stride_a 4260768 --b_type i8_r --ldb 133145 --stride_b 4260768 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161683417321 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161683421223 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161683661600 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:N4:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 133145 --alpha 1 --a_type i8_r --lda 133145 --stride_a 4260768 --b_type i8_r --ldb 133145 --stride_b 4260768 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161683661821 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161683665702 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161683897398 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:N6:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 131072 --alpha 1 --a_type i8_r --lda 131072 --stride_a 4194432 --b_type i8_r --ldb 131072 --stride_b 4194432 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161683897638 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161683901063 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684338810 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasGemmStridedBatchedEx.i8i32.TN:D1:0
+ATLAS-MARK push ./rocblas-bench -f gemm_strided_batched_ex --transposeA T --transposeB N -m 32 -n 32 -k 262144 --alpha 1 --a_type i8_r --lda 262144 --stride_a 8388736 --b_type i8_r --ldb 262144 --stride_b 8388736 --beta 0 --c_type i_r32 --ldc 32 --stride_c 1152 --d_type i_r32 --ldd 32 --stride_d 1152 --batch_count 3 --compute_type i_r32 --algo 0 --solution_index 0 --flags 0 
+:3:                         :0   : 161684339080 us:  ShaderName : Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161684345900 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684391158 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684392535 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684392573 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:PROBE:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 16 -n 16 -k 16 --alpha 1 --lda 16 --ldb 16 --beta 0 --ldc 16 
+:3:                         :0   : 161684393470 us:  Cannot find the function: Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+:3:                         :0   : 161684393476 us:  Cannot find the function: Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161684393479 us:  Cannot find the function: Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+:3:                         :0   : 161684393494 us:  Cannot find the function: Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8 for module: 0xc98d8310
+:3:                         :0   : 161684393505 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161684393568 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684393624 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684393664 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684394157 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684394205 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684394247 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:F1:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 32 -n 32 -k 32 --alpha 1 --lda 32 --ldb 32 --beta 0 --ldc 32 
+:3:                         :0   : 161684394350 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161684394407 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684394451 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684394493 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161684401996 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:F2:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 33 -n 17 -k 1000 --alpha 1 --lda 44 --ldb 1005 --beta 0 --ldc 36 
+:3:                         :0   : 161684402161 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161684402340 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:F3:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 64 -n 64 -k 2048 --alpha 1 --lda 64 --ldb 2048 --beta 0 --ldc 64 
+:3:                         :0   : 161684480565 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasDgemm.NN:F4:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 1024 -n 1024 -k 1024 --alpha 1 --lda 1024 --ldb 1024 --beta 0 --ldc 1024 
+:3:                         :0   : 161693611249 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161693673119 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161693673672 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161693673711 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:F5:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 32 -n 32 -k 1 --alpha 1 --lda 32 --ldb 1 --beta 0 --ldc 32 
+:3:                         :0   : 161693673844 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161693673904 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161693673943 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161693673981 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:F6:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 128 -n 96 -k 512 --alpha 1 --lda 128 --ldb 512 --beta 0 --ldc 128 
+:3:                         :0   : 161693731317 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasDgemm.NN:FX1:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 256 -n 256 -k 4096 --alpha 1 --lda 256 --ldb 4096 --beta 0 --ldc 256 
+:3:                         :0   : 161696551960 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasDgemm.NN:FX2:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 64 -n 64 -k 32 --alpha 1 --lda 71 --ldb 35 --beta 0 --ldc 73 
+:3:                         :0   : 161696571690 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasDgemm.NN:FX3:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 256 -n 256 -k 4096 --alpha 1 --lda 256 --ldb 4096 --beta 0 --ldc 256 
+:3:                         :0   : 161699017553 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161699035791 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasDgemm.NN:FX4:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f64_r --transposeA N --transposeB N -m 64 -n 64 -k 32 --alpha 1 --lda 69 --ldb 32 --beta 0 --ldc 67 
+:3:                         :0   : 161699036235 us:  ShaderName : Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161699036385 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699036711 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699036757 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699036797 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:PROBE:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 16 -n 16 -k 16 --alpha 1 --lda 16 --ldb 16 --beta 0 --ldc 16 
+:3:                         :0   : 161699037524 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+:3:                         :0   : 161699037530 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8 for module: 0xc9885a60
+:3:                         :0   : 161699037532 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+:3:                         :0   : 161699037539 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8 for module: 0xc98d8310
+:3:                         :0   : 161699037540 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+:3:                         :0   : 161699037542 us:  Cannot find the function: Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8 for module: 0xc98e39f0
+:3:                         :0   : 161699037549 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161699037606 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699037647 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699037687 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699038134 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699038181 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699038222 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:F1:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 32 -n 32 -k 32 --alpha 1 --lda 32 --ldb 32 --beta 0 --ldc 32 
+:3:                         :0   : 161699038307 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161699038400 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699038440 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699038478 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161699045176 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:F2:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 33 -n 17 -k 1000 --alpha 1 --lda 44 --ldb 1005 --beta 0 --ldc 36 
+:3:                         :0   : 161699045265 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161699045516 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:F3:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 64 -n 64 -k 2048 --alpha 1 --lda 64 --ldb 2048 --beta 0 --ldc 64 
+:3:                         :0   : 161699119830 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasSgemm.NN:F4:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 1024 -n 1024 -k 1024 --alpha 1 --lda 1024 --ldb 1024 --beta 0 --ldc 1024 
+:3:                         :0   : 161708444335 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161708488353 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161708488460 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161708488503 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:F5:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 32 -n 32 -k 1 --alpha 1 --lda 32 --ldb 1 --beta 0 --ldc 32 
+:3:                         :0   : 161708488769 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161708488873 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161708488928 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161708488969 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:F6:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 128 -n 96 -k 512 --alpha 1 --lda 128 --ldb 512 --beta 0 --ldc 128 
+:3:                         :0   : 161708543181 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+ATLAS-MARK push atlas:hipblasSgemm.NN:FX1:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 256 -n 256 -k 2048 --alpha 1 --lda 256 --ldb 2048 --beta 0 --ldc 256 
+:3:                         :0   : 161709894046 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161709899404 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161709899514 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:FX2:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 64 -n 64 -k 32 --alpha 1 --lda 71 --ldb 35 --beta 0 --ldc 73 
+:3:                         :0   : 161709899669 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161709899753 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161709899794 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:FX3:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 256 -n 256 -k 2048 --alpha 1 --lda 256 --ldb 2048 --beta 0 --ldc 256 
+:3:                         :0   : 161711068442 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161711072952 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161711073008 us:  ShaderName : __amd_rocclr_copyBuffer
+ATLAS-MARK push atlas:hipblasSgemm.NN:FX4:0
+ATLAS-MARK push ./rocblas-bench -f gemm -r f32_r --transposeA N --transposeB N -m 64 -n 64 -k 16 --alpha 1 --lda 69 --ldb 16 --beta 0 --ldc 67 
+:3:                         :0   : 161711073291 us:  ShaderName : Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8
+ATLAS-MARK pop 
+ATLAS-MARK pop 
+:3:                         :0   : 161711073397 us:  ShaderName : __amd_rocclr_copyBuffer
+:3:                         :0   : 161711073423 us:  ShaderName : __amd_rocclr_copyBuffer

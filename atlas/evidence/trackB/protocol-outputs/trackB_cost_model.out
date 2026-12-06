@@ -1,0 +1,65 @@
+==============================================================================
+PART A  Amendment 2 section 5.2 planning number, recomputed from its formula
+==============================================================================
+calibration records per shape = 2 x 9 x 9 x 8 = 1296
+  n =   256: 1.6777e+07 MAC/record  x 1296 = 2.1743e+10
+  n =   512: 1.3422e+08 MAC/record  x 1296 = 1.7395e+11
+  n =  1024: 1.0737e+09 MAC/record  x 1296 = 1.3916e+12
+  n =  4096: 1.5099e+08 MAC/record  x 1296 = 1.9569e+11
+  n =  8192: 5.7043e+08 MAC/record  x 1296 = 7.3927e+11
+  n = 16384: 2.2146e+09 MAC/record  x 1296 = 2.8701e+12
+  32x32x131072: 1.3422e+08 MAC/record  x 1296 = 1.7395e+11
+  32x32x131073: 1.3422e+08 MAC/record  x 1296 = 1.7395e+11
+  32x32x262144: 2.6844e+08 MAC/record  x 1296 = 3.4789e+11
+total = 6.0881e+12 exact MAC
+CPU-hours at 0.33-0.43 us/MAC = 558-727   (A2 says about 6.1e12 and 560-730: reproduced)
+share of n = 16384: 47.1%;  n = 1024: 22.9%
+
+==============================================================================
+PART B  Work the 560-730 figure leaves out (same unoptimized method)
+==============================================================================
+(1) evaluation grid, 1 seed per point: 7.6101e+11 MAC = 70-91 CPU-h
+(2) (|A||B|)_ij for rho, if computed with the same exact method: up to x2 on all of the above
+(3) Python input regeneration, 9.603e+11 entries at 0.3 us (ASSUMED): 80 CPU-h
+(3) Python input regeneration, 9.603e+11 entries at 1.0 us (ASSUMED): 267 CPU-h
+(4) boundary entries, ASSUMED ~4n entries per sampled record: 1.826e+12 MAC = 167-218 CPU-h
+=> unoptimized method, all of it: about 875-2373 CPU-h (not 560-730)
+
+==============================================================================
+PART C  Optimized methodology: work counts (exact, no throughput assumptions)
+==============================================================================
+boundary entries per n = 0: per (class, seed) matrix family over all 9 shapes: 4.6976e+09 MAC, 7.4095e+08 generated entries, 1.6210e+06 checked entries per record set
+boundary entries per n = 4: per (class, seed) matrix family over all 9 shapes: 6.1069e+09 MAC, 7.4095e+08 generated entries, 1.6210e+06 checked entries per record set
+families: calibration 72, evaluation 9; total 81
+optimized exact MAC total  = 4.9466e+11  (reduction x17.5 against Part A + B(1) + B(4))
+optimized generated entries = 6.0017e+10
+entry comparisons (18 outputs per reference entry) = 2.3634e+09
+reuse factor from sharing references across (mode, N): exactly 18 (reference does not depend on mode or N)
+
+==============================================================================
+PART D  CPU-hour projection under ASSUMED rates (to be replaced by measured rates)
+==============================================================================
+t_mac: s per exact multiply-add of the reference; c_w: factor for the (|A||B|) denominator;
+t_gen: s per generated input entry; t_cmp: s per (entry, output) comparison.  ALL ASSUMED.
+contention factor applied separately: x1 (idle host) and x2 (shared host, SMT sibling busy) ASSUMED
+  optimistic : ref     0.30 h + gen   0.03 h + cmp  0.01 h =     0.35 CPU-h  (x2 contention:     0.70)
+  central    : ref     0.86 h + gen   0.08 h + cmp  0.03 h =     0.97 CPU-h  (x2 contention:     1.95)
+  pessimistic: ref     5.50 h + gen   0.33 h + cmp  0.13 h =     5.96 CPU-h  (x2 contention:    11.92)
+  python-ref : ref   118.17 h + gen  16.67 h + cmp  0.66 h =   135.50 CPU-h  (x2 contention:   270.99)
+break-even t_mac for 100 CPU-h (central c_w, t_gen, t_cmp; x2 contention): 290 ns per exact MAC
+break-even t_mac for 100 CPU-h (no contention factor): 582 ns per exact MAC
+
+==============================================================================
+PART E  Feasibility experiment CPU budget (planned; ASSUMED rates only size the counts)
+==============================================================================
+      10 s  E0 build (cc -O2, one file)
+      30 s  E1 correctness gate vs Python Fraction reference
+     135 s  E2 exact dot throughput: 9 classes x 3 K x 5 reps x >= 0.5 s, two kernels
+       9 s  E3 generator throughput: 9 classes x 5 reps x 0.2 s
+      18 s  E4 fused sampled-row kernel: n = 16384, 1024 columns, 3 classes x 3 reps
+      14 s  E5 exhaustive n = 256 and K-block 32x32x131073: 3 classes x 3 reps
+      20 s  E6 Python Fraction reference re-measured on this host (P L183): 2 classes x 2 K x 5 reps
+      10 s  canary loop before/after every block (~40 x 0.25 s)
+  total planned about 246 CPU-s = 4.1 CPU-min; hard cap 30 CPU-min (abort rule)
+
+self CPU time: process_time 0.000 s; rusage user 0.008 s sys 0.001 s

@@ -1,0 +1,74 @@
+{
+ "schema": "atlas.x1.verifier.w_expected.v1",
+ "spec_section": "SPEC 3.2",
+ "n": 1024,
+ "c": 8,
+ "d": 4,
+ "P_c": "13741755155627516160",
+ "log2_P_over_2": 62.57520008595361,
+ "d_max": 3,
+ "exact_final_Y_d": "-37778931862957161709568",
+ "exact_final_expr": "(-128)^5 * 1024^4",
+ "log2_abs_exact": 75.0,
+ "decoded_representative": "-2846940137119785728",
+ "decoded_representative_hex": "-0x27825cf891d3a300",
+ "representative_log2_abs": 61.30411786568621,
+ "representative_int192_limbs": {
+  "l0_u64": "15599803936589765888",
+  "l1_u64": "18446744073709551615",
+  "l2_i64": "-1",
+  "l0_hex": "0xd87da3076e2c5d00",
+  "l1_hex": "0xffffffffffffffff"
+ },
+ "exact_minus_representative_over_P": "-2749",
+ "centred_residues_of_exact": {
+  "256": 0,
+  "255": -8,
+  "253": -98,
+  "251": 1,
+  "247": -8,
+  "241": -8,
+  "239": -85,
+  "233": 107
+ },
+ "steps": [
+  {
+   "step": 1,
+   "exact": "16777216",
+   "log2_abs": 24.0,
+   "in_interval": true,
+   "representative": "16777216"
+  },
+  {
+   "step": 2,
+   "exact": "-2199023255552",
+   "log2_abs": 41.0,
+   "in_interval": true,
+   "representative": "-2199023255552"
+  },
+  {
+   "step": 3,
+   "exact": "288230376151711744",
+   "log2_abs": 58.0,
+   "in_interval": true,
+   "representative": "288230376151711744"
+  },
+  {
+   "step": 4,
+   "exact": "-37778931862957161709568",
+   "log2_abs": 75.0,
+   "in_interval": false,
+   "representative": "-2846940137119785728"
+  }
+ ],
+ "certificate": {
+  "exact_outside_interval": true,
+  "representative_in_interval": true,
+  "representative_congruent": true,
+  "representative_differs_from_exact": true,
+  "closed_form_confirmed_by_exact_row_chain": true,
+  "d_equals_d_max_plus_1": true
+ },
+ "status": "CERTIFIED-NEGATIVE",
+ "note": "Every entry of Y_d has the same value. Steps 1..d_max are in the interval (C1 materialises them exactly: MIE applies); the final step is outside, so FRE must fail (flagged)."
+}

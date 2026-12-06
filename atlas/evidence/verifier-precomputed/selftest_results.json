@@ -1,0 +1,395 @@
+{
+ "schema": "atlas.x1.verifier.selftest.v1",
+ "tests": 73,
+ "failed": 0,
+ "results": [
+  {
+   "test": "dgemm exact at bound 65535x128x1024",
+   "ok": true,
+   "detail": "max |sum| = 2^33.0"
+  },
+  {
+   "test": "dgemm exact at bound 65535x65535x1024",
+   "ok": true,
+   "detail": "max |sum| = 2^42.0"
+  },
+  {
+   "test": "dgemm exact at bound 65535x128x8192",
+   "ok": true,
+   "detail": "max |sum| = 2^36.0"
+  },
+  {
+   "test": "CLS from/to Python int",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CLS add/neg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CLS equal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CLS in_interval",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "CLS mod_small for every basis modulus",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "int192 words round trip and overflow detection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "max_abs / bitlen_max",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "matmul_small exact vs Python ints",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "matmul_big exact vs Python ints",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "matmul_left_small exact vs Python ints",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "generator scalar/vector agreement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "splitmix64 anchor: RAW(1,0,0,0) = first splitmix64 output from state 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "TL C1 n=64 c=8 (pipeline model) PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, dre=PASS, flagged=False | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "TL C2 n=64 c=8 PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=N/A, flagged=False | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "TL C1 n=32 c=20 PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, dre=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "TL C1: intermediates outside the interval exist (positive control is non-trivial)",
+   "ok": true,
+   "detail": "4264 step entries outside, MIE applicable 37720"
+  },
+  {
+   "test": "W n=64 d=d_max=4 C1 (ADMITTED-F) PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, flagged=False, admission=ADMITTED-F | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "W n=64 d=d_max+1 C1 negative control: flagged, verdict PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=FAIL, flagged=True, final_representative=PASS, admission=CERTIFIED-NEGATIVE | mismatches={'fre': 4096, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "W n=64 d=d_max+1 C2 negative control: flagged, verdict PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=FAIL, flagged=True, final_representative=PASS, admission=CERTIFIED-NEGATIVE | mismatches={'fre': 4096, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "W negative control with the true (non-residue) value: NOT flagged -> verdict FAIL",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=PASS, flagged=False | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 4096}"
+  },
+  {
+   "test": "G n=128 d=8 c=c_min=9 C1 PASS (exhaustive)",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, dre=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "G n=128 d=8 C1 PASS (freivalds+rows on full step files)",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, method=freivalds+rows | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "G n=128 d=8 C1 steprows layout + freivalds+rows PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS, mie=PASS, dre=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "G n=128 d=2 C2 PASS",
+   "ok": true,
+   "detail": "verdict=PASS, fre=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "G with c = c_min - 1 (not admitted): config FAIL",
+   "ok": true,
+   "detail": "verdict=FAIL, config=FAIL | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG flipped bit (final, TL C2)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL, flagged=True | mismatches={'fre': 1, 'mie': 0, 'dre': 0, 'final_representative': 1}"
+  },
+  {
+   "test": "NEG flipped LSB (final, last entry)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 1, 'mie': 0, 'dre': 0, 'final_representative': 1}"
+  },
+  {
+   "test": "NEG flipped bit (C1 step 1, in-interval entry): MIE and DRE fail",
+   "ok": true,
+   "detail": "verdict=FAIL, mie=FAIL, dre=FAIL, fre=PASS | mismatches={'fre': 0, 'mie': 1, 'dre': 1, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG flipped bit (C1 step k, outside-interval entry): DRE fails",
+   "ok": true,
+   "detail": "verdict=FAIL, dre=FAIL, mie=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 1, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG off-by-P_c (C1 step k): congruent residues, DRE fails",
+   "ok": true,
+   "detail": "verdict=FAIL, dre=FAIL, mie=PASS, fre=PASS | mismatches={'fre': 0, 'mie': 0, 'dre': 1, 'final_representative': 0}"
+  },
+  {
+   "test": "off-by-P_c value is congruent mod every m_i (a congruence-only check would pass)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "NEG off-by-P_c (final)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL, final_representative=FAIL | mismatches={'fre': 1, 'mie': 0, 'dre': 0, 'final_representative': 1}"
+  },
+  {
+   "test": "NEG wrong limb sign (negative value zero-extended)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 1, 'mie': 0, 'dre': 0, 'final_representative': 1}"
+  },
+  {
+   "test": "NEG wrong limb sign (top limb sign flipped)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 1, 'mie': 0, 'dre': 0, 'final_representative': 1}"
+  },
+  {
+   "test": "NEG wrong limb sign (C1 step k, top limb negated)",
+   "ok": true,
+   "detail": "verdict=FAIL, dre=FAIL | mismatches={'fre': 0, 'mie': 0, 'dre': 1, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG swapped rows (final)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 128, 'mie': 0, 'dre': 0, 'final_representative': 128}"
+  },
+  {
+   "test": "NEG swapped rows (G C1 step 3)",
+   "ok": true,
+   "detail": "verdict=FAIL, mie=FAIL, dre=FAIL, fre=PASS | mismatches={'fre': 0, 'mie': 256, 'dre': 256, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG transposed output (final)",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 4010, 'mie': 0, 'dre': 0, 'final_representative': 4010}"
+  },
+  {
+   "test": "NEG wrong k (k = k_cert - 1, chain computed correctly for that k): config FAIL",
+   "ok": true,
+   "detail": "verdict=FAIL, config=FAIL | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG chain of the wrong k under the certified k: MIE/DRE fail",
+   "ok": true,
+   "detail": "verdict=FAIL, dre=FAIL | mismatches={'fre': 0, 'mie': 20634, 'dre': 34816, 'final_representative': 0}"
+  },
+  {
+   "test": "NEG flipped bit outside R16, freivalds+rows",
+   "ok": true,
+   "detail": "verdict=FAIL, fre=FAIL | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "Freivalds localises the flipped row",
+   "ok": true,
+   "detail": "[[0], [0]]"
+  },
+  {
+   "test": "NEG rows.txt not in R16 order",
+   "ok": true,
+   "detail": "verdict=FAIL, config=FAIL | mismatches={'fre': 0, 'mie': 0, 'dre': 0, 'final_representative': 0}"
+  },
+  {
+   "test": "MALFORMED final.i192 wrong size -> exit 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "MALFORMED missing step file -> exit 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "MALFORMED d != 2k -> exit 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "A w=16 A0 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=16 A1 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=16 A2 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=16 n=96 PASS via freivalds+rows",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "NEG A w=16 off-by-one in one entry",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL, mismatches=1 | mismatches=1"
+  },
+  {
+   "test": "NEG A w=16 off-by-one, freivalds+rows",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=0"
+  },
+  {
+   "test": "NEG A w=16 flipped bit",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL, mismatches=1 | mismatches=1"
+  },
+  {
+   "test": "NEG A w=16 swapped rows",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=192"
+  },
+  {
+   "test": "NEG A w=16 transposed",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=9120"
+  },
+  {
+   "test": "NEG A2 w=16 with c != SPEC minimum: config FAIL",
+   "ok": true,
+   "detail": "verdict=FAIL, config=FAIL, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=32 A0 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=32 A1 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=32 A2 n=96 PASS (Python-int reference outputs)",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "A w=32 n=96 PASS via freivalds+rows",
+   "ok": true,
+   "detail": "verdict=PASS, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "NEG A w=32 off-by-one in one entry",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL, mismatches=1 | mismatches=1"
+  },
+  {
+   "test": "NEG A w=32 off-by-one, freivalds+rows",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=0"
+  },
+  {
+   "test": "NEG A w=32 flipped bit",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL, mismatches=1 | mismatches=1"
+  },
+  {
+   "test": "NEG A w=32 swapped rows",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=192"
+  },
+  {
+   "test": "NEG A w=32 transposed",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL | mismatches=9120"
+  },
+  {
+   "test": "NEG A w=32 wrong limb sign (hi word of a negative entry zeroed)",
+   "ok": true,
+   "detail": "verdict=FAIL, exact=FAIL, mismatches=1 | mismatches=1"
+  },
+  {
+   "test": "NEG A2 w=32 with c != SPEC minimum: config FAIL",
+   "ok": true,
+   "detail": "verdict=FAIL, config=FAIL, exact=PASS | mismatches=0"
+  },
+  {
+   "test": "SPEC 4 claim: A2 c = 6 (w=16), 10 (w=32) at n = 1024 and 8192",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "PERF TL C1 n=1024 c=20 d=34 exhaustive PASS",
+   "ok": true,
+   "detail": "wall 23.7 s, cpu 92.3 s, maxrss 1458 MB, steps outside interval: 7"
+  },
+  {
+   "test": "PERF NEG n=1024 off-by-P_c in step k: DRE FAIL",
+   "ok": true,
+   "detail": "dre mismatches=1 first=500"
+  }
+ ],
+ "perf": {
+  "tl_n1024_c20_output_generation_s": 133.6,
+  "verify_c_TL_C1_n1024_c20": {
+   "wall_s": 23.7,
+   "cpu_s": 92.3,
+   "maxrss_MB": 1458,
+   "d": 34,
+   "verdict": "PASS",
+   "outside_entries_total": 5775804,
+   "mie_applicable": 28827204
+  }
+ },
+ "wall_s": 185.3,
+ "tool_sha256": {
+  "gen.py": "2ef632a1d59e61ae7a05df11a35ea3239d908e7a87df243cb75890983fef5c2b",
+  "xexact.py": "57ac4b2766e5f735cfbff052eac82d9769a4c81cd3514b7b54ff3b06b4d5cda1",
+  "certify_tl.py": "e89a68ac05f28716d841cd0aa10cd6fb970b76cc18e7b43a91a6f31e3edeb885",
+  "plan_g.py": "82d142696add058193b2a6de2381df7b031dd4e956e41adfb3bd642d1709bc8f",
+  "expected_w.py": "34505d0296a33d34e460638e2318da7f650667449e7a02e9a1fdd0dd7a93f752",
+  "verify_c.py": "71b1cd1108323c61d0f1e452d2fa942c64550457512efea7b4c0f6908addbd8d",
+  "verify_a.py": "5da599996123e8978a9aa61c351cbd5a3c4e3b1752d8939209d4121e3f18204c",
+  "selftest.py": "fce826ecfa57f91e9d4815c4f94fc1e8df4445d520ee24875beaa8715736e0bf"
+ }
+}

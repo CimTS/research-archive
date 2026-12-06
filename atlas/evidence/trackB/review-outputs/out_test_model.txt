@@ -1,0 +1,6 @@
+T1 log2P table and headroom: checked N=2..20
+T2 rounding helpers: ok
+T3 small-integer inputs exact (N=20, both modes): checked 20 x 2
+T4 random D_S-like inputs (60 x 2 modes): CRT never wrapped; max sum|A'B'|/((M-1)/2) = 0.922
+T5 CRT centring convention: ok
+FAILURES: 0

@@ -1,0 +1,63 @@
+{
+ "unset": {
+  "by_path": {
+   "hipblasDgemm.NN|hipBLASLt|no-WMMA|distinct_mains=1": 11,
+   "hipblasGemmEx.i8i32.TN|hipBLASLt|WMMA-iu8|distinct_mains=1": 21,
+   "hipblasGemmStridedBatchedEx.i8i32.TN|hipBLASLt|WMMA-iu8|distinct_mains=1": 21,
+   "hipblasSgemm.NN|hipBLASLt|no-WMMA|distinct_mains=1": 11
+  },
+  "outcomes": {
+   "PROBE-OK": 4,
+   "PASS": 48,
+   "OBSERVED-WRAP": 12
+  },
+  "helpers": {
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW1": 14,
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW4": 14,
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU8_VW1": 1,
+   "Cijk_SS_BiasS_HAS_ScaleAlphaVec_PostGSU8": 4
+  },
+  "mains_equal_q1v3_library_selection": 64,
+  "mains_equal_cpu_prediction": null,
+  "records": 64
+ },
+ "1": {
+  "by_path": {
+   "hipblasDgemm.NN|hipBLASLt|no-WMMA|distinct_mains=1": 11,
+   "hipblasGemmEx.i8i32.TN|hipBLASLt|WMMA-iu8|distinct_mains=1": 21,
+   "hipblasGemmStridedBatchedEx.i8i32.TN|hipBLASLt|WMMA-iu8|distinct_mains=1": 21,
+   "hipblasSgemm.NN|hipBLASLt|no-WMMA|distinct_mains=1": 11
+  },
+  "outcomes": {
+   "PROBE-OK": 4,
+   "PASS": 48,
+   "OBSERVED-WRAP": 12
+  },
+  "helpers": {
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW1": 14,
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW4": 14,
+   "Cijk_II_HAI_ScaleAlphaVec_PostGSU8_VW1": 1,
+   "Cijk_SS_BiasS_HAS_ScaleAlphaVec_PostGSU8": 4
+  },
+  "mains_equal_q1v3_library_selection": 64,
+  "mains_equal_cpu_prediction": null,
+  "records": 64
+ },
+ "0": {
+  "by_path": {
+   "hipblasDgemm.NN|rocBLAS|no-WMMA|distinct_mains=1": 11,
+   "hipblasGemmEx.i8i32.TN|rocBLAS|no-WMMA|distinct_mains=1": 21,
+   "hipblasGemmStridedBatchedEx.i8i32.TN|rocBLAS|no-WMMA|distinct_mains=1": 21,
+   "hipblasSgemm.NN|rocBLAS|no-WMMA|distinct_mains=1": 11
+  },
+  "outcomes": {
+   "PROBE-OK": 4,
+   "PASS": 48,
+   "OBSERVED-WRAP": 12
+  },
+  "helpers": {},
+  "mains_equal_q1v3_library_selection": null,
+  "mains_equal_cpu_prediction": 64,
+  "records": 64
+ }
+}

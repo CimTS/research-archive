@@ -1,0 +1,2 @@
+[Archive note: the referenced assessment is evidence/power/POWER-ASSESSMENT.md in this archive. The power investigation was later closed as INCONCLUSIVE; energy remains PROVISIONAL.]
+ENERGY FIGURES IN THIS SESSION ARE PROVISIONAL (2026-12-06): sensor reliability for energy integration not established; see evidence/power-investigation/POWER-ASSESSMENT.md

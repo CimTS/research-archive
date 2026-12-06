@@ -1,0 +1,54 @@
+M1  log2P and the CRT no-overflow condition (P^2 <= (M-1)/2)
+  N=12: log2 M =  94.803  log2P = 46.9017  P*u = 2^-6.10  ok=True
+  N=13: log2 M = 102.525  log2P = 50.7622  P*u = 2^-2.24  ok=True
+  N=14: log2 M = 110.161  log2P = 54.5806  P*u = 2^+1.58  ok=True
+  N=15: log2 M = 117.783  log2P = 58.3916  P*u = 2^+5.39  ok=True
+  N=16: log2 M = 125.376  log2P = 62.1878  P*u = 2^+9.19  ok=True
+  N=17: log2 M = 132.953  log2P = 65.9765  P*u = 2^+12.98  ok=True
+  N=18: log2 M = 140.453  log2P = 69.7264  P*u = 2^+16.73  ok=True
+  N=19: log2 M = 147.937  log2P = 73.4684  P*u = 2^+20.47  ok=True
+  N=20: log2 M = 155.371  log2P = 77.1857  P*u = 2^+24.19  ok=True
+
+M2  explicit input with total loss in fast mode: a = [1, 2^-80], b = [2^-80, 1]^T (K = 2)
+  N=12: shifts (46, 46)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=13: shifts (50, 50)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=14: shifts (54, 54)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=15: shifts (58, 58)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=16: shifts (62, 62)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=17: shifts (65, 65)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=18: shifts (69, 69)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=19: shifts (73, 73)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+  N=20: shifts (77, 77)  C_hat = 0.0  C = 2^-79  rho = 2^+53.00
+
+M3  power-of-two scaling invariance in the model
+  N=12: outer row/col scaling 2^[-300,300]: C_hat scales exactly: True; max rho 2^+8.43 -> 2^+8.43; inner k-scaling 2^+-40 (same exact C): max rho -> 2^+51.86
+  N=16: outer row/col scaling 2^[-300,300]: C_hat scales exactly: True; max rho 2^-2.28 -> 2^-2.28; inner k-scaling 2^+-40 (same exact C): max rho -> 2^+51.81
+
+M4  observed max rho vs rigorous per-entry bound (model), 3 x K x 3 outputs, seeded
+    class        N   K     max rho obs   max rho bound   bound/obs   violations
+    normal      12   256          257.3           5308        20.6   0
+    normal      12  1024          463.6      1.078e+04        23.3   0
+    normal      12  4096          607.6      2.105e+04        34.6   0
+    normal      16   256        0.04861         0.2401        4.94   0
+    normal      16  1024        0.02931         0.2485        8.48   0
+    normal      16  4096        0.02183         0.3533        16.2   0
+    nonneg      12   256           2170           4325        1.99   0
+    nonneg      12  1024           4135           8278           2   0
+    nonneg      12  4096           8295      1.647e+04        1.99   0
+    nonneg      16   256         0.8244          1.119        1.36   0
+    nonneg      16  1024         0.9351          1.261        1.35   0
+    nonneg      16  4096         0.9133          1.509        1.65   0
+    below-pow2  12   256           5562           5564           1   0
+    below-pow2  12  1024      1.091e+04      1.091e+04           1   0
+    below-pow2  12  4096      2.019e+04      2.019e+04           1   0
+    below-pow2  16   256         0.6319          1.162        1.84   0
+    below-pow2  16  1024         0.7321          1.318         1.8   0
+    below-pow2  16  4096         0.6573          1.579         2.4   0
+    phi4        12   256      5.836e+06      2.237e+07        3.83   0
+    phi4        12  1024      2.573e+06      1.269e+07        4.93   0
+    phi4        12  4096        1.2e+07       4.86e+07        4.05   0
+    phi4        16   256          118.9          975.6         8.2   0
+    phi4        16  1024          25.04          165.2         6.6   0
+    phi4        16  4096          26.86          214.6        7.99   0
+
+self CPU time: process_time 3.30 s; rusage user 3.31 s sys 0.01 s

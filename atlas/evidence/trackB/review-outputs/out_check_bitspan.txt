@@ -1,0 +1,14 @@
+N=20 K=256 sigma=72 fp32-origin: spread 49 tested
+N=20 K=256 sigma=72 bf16-origin: spread 65 tested
+N=20 K=256 sigma=72 full fp64: spread 20 tested
+N=18 K=256 sigma=64 fp32-origin: spread 41 tested
+N=18 K=256 sigma=64 bf16-origin: spread 57 tested
+N=18 K=256 sigma=64 full fp64: spread 12 tested
+N=16 K=256 sigma=57 fp32-origin: spread 34 tested
+N=16 K=256 sigma=57 bf16-origin: spread 50 tested
+N=16 K=256 sigma=57 full fp64: spread 5 tested
+N=14 K=256 sigma=49 fp32-origin: spread 26 tested
+N=14 K=256 sigma=49 bf16-origin: spread 42 tested
+N=12 K=256 sigma=41 fp32-origin: spread 18 tested
+N=12 K=256 sigma=41 bf16-origin: spread 34 tested
+entries 224, not RN(C): 0

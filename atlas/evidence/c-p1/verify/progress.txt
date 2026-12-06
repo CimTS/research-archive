@@ -1,0 +1,13 @@
+G-n1024-d2-c8 C1 rc=0 0s
+G-n1024-d2-c8 C2 rc=0 1s
+G-n1024-d2-c20 C1 rc=0 0s
+G-n1024-d2-c20 C2 rc=0 1s
+G-n1024-d8-c11 C1 rc=0 3s
+G-n1024-d8-c11 C2 rc=0 2s
+G-n1024-d8-c20 C1 rc=0 3s
+G-n1024-d8-c20 C2 rc=0 3s
+G-n4096-d2-c8 C1 rc=0 3s
+G-n4096-d2-c8 C2 rc=0 2s
+G-n4096-d2-c20 C1 rc=0 2s
+G-n4096-d2-c20 C2 rc=0 3s
+DONE

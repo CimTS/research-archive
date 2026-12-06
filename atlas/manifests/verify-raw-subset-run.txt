@@ -1,0 +1,16 @@
+work dir: <temporary directory>
+PASS  G-n1024-d8-c20 C2: every .i192 file equals its original run-time hash (1 files)
+PASS  G-n1024-d8-c20 C2: verdict PASS fre PASS mie N/A dre N/A flagged False equals the archived verdict
+PASS  TL-c8 C2: every .i192 file equals its original run-time hash (1 files)
+PASS  TL-c8 C2: verdict PASS fre PASS mie N/A dre N/A flagged False equals the archived verdict
+PASS  TL-c20 C2: every .i192 file equals its original run-time hash (1 files)
+PASS  TL-c20 C2: verdict PASS fre PASS mie N/A dre N/A flagged False equals the archived verdict
+PASS  W-c8 C1: every .i192 file equals its original run-time hash (4 files)
+PASS  W-c8 C1: verdict PASS fre FAIL mie PASS dre PASS flagged True equals the archived verdict
+PASS  W-c8 C2: every .i192 file equals its original run-time hash (1 files)
+PASS  W-c8 C2: verdict PASS fre FAIL mie N/A dre N/A flagged True equals the archived verdict
+PASS  G-n1024-d8-c20: C1 final output has the same original hash as the verified C2 final
+PASS  TL-c8: C1 final output has the same original hash as the verified C2 final
+PASS  TL-c20: C1 final output has the same original hash as the verified C2 final
+
+ALL RAW-SUBSET CHECKS PASSED

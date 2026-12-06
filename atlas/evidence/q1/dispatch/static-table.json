@@ -1,0 +1,1270 @@
+{
+ "tools": {
+  "llvm-objdump": {
+   "path": "Q0B/sdk/opt/rocm/core-10.2/lib/llvm/bin/llvm-objdump",
+   "sha256": "46cf5a896fc57ebbb922f8e41a9bfa7cc3e0b2197ac36a572d0ceee31c8fe61b",
+   "version": "AMD LLVM version 24.0.0git | Optimized build. | Registered Targets: | amdgcn  - legacy name for amdgpu | amdgpu  - AMDGPU gfx6+ | r600    - AMD GPUs HD2XXX-HD6XXX | spirv   - SPIR-V Logical | spirv32 "
+  },
+  "llvm-readelf": {
+   "path": "Q0B/sdk/opt/rocm/core-10.2/lib/llvm/bin/llvm-readelf",
+   "sha256": "a921c61f7e608c02c14831f0279d04bc5720cee00d54021c0f63ac65ac548114",
+   "version": "AMD LLVM version 24.0.0git | Optimized build."
+  },
+  "clang-offload-bundler": {
+   "path": "Q0B/sdk/opt/rocm/core-10.2/lib/llvm/bin/clang-offload-bundler",
+   "sha256": "0e0c1977935426bb89f50af8627b10f4574a664dcb80f10439b0b8c9241dcacf",
+   "version": "AMD clang-offload-bundler version 24.0.0git (https://github.com/ROCm/llvm-project.git bdc35841c97ff51400273b91d7bc05c96e19c2d9)"
+  }
+ },
+ "reproduce": "python3 -I scripts/kernel_isa_v4.py <names.json> <workdir> <out.json>  (llvm-objdump -d --mcpu=gfx1201 --start-address/--stop-address over the unbundled ELF)",
+ "kernels": {
+  "Cijk_Ailk_Bljk_DB_MT32x32x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW2_TT2_2_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x4a00",
+      "0x5bcc"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 838,
+     "instruction_text_sha256": "044b02c3e3cabb777e337af80fe7651790d80787da2560acd3d4d415de06ede3",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 72,
+      "v_mul_f64": 4,
+      "v_fma_f32": 0,
+      "v_mad_i32": 10,
+      "global_load": 10,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_fma_f64": [
+       "v_fma_f64 v[19:20], v[5:6], v[1:2], v[19:20]               // 000000005080: D6140013 044E0305",
+       "v_fma_f64 v[17:18], v[5:6], v[3:4], v[17:18]               // 000000005088: D6140011 04460705",
+       "v_fma_f64 v[13:14], v[7:8], v[1:2], v[13:14]               // 000000005090: D614000D 04360307",
+       "v_fma_f64 v[9:10], v[7:8], v[3:4], v[9:10]                 // 000000005098: D6140009 04260707",
+       "v_fma_f64 v[19:20], v[1:2], v[5:6], v[19:20]               // 000000005168: D6140013 044E0B01",
+       "v_fma_f64 v[17:18], v[3:4], v[5:6], v[17:18]               // 000000005170: D6140011 04460B03",
+       "v_fma_f64 v[13:14], v[1:2], v[7:8], v[13:14]               // 000000005178: D614000D 04360F01",
+       "v_fma_f64 v[9:10], v[3:4], v[7:8], v[9:10]                 // 000000005180: D6140009 04260F03"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[3:4], null, s16, v24, 0                 // 000000004D00: D6FE7C03 02023010",
+       "v_mad_co_u64_u32 v[3:4], null, v3, s18, 0                  // 000000004DC8: D6FE7C03 02002503",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s14, 0                  // 0000000056CC: D6FE7C07 02001D06",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s12, 0                  // 000000005754: D6FE7C07 02001906",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s14, 0                  // 00000000581C: D6FE7C07 02001D06",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s12, 0                  // 0000000058A4: D6FE7C07 02001906",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s14, 0                  // 000000005988: D6FE7C07 02001D06",
+       "v_mad_co_u64_u32 v[7:8], null, v6, s12, 0                  // 000000005A10: D6FE7C07 02001906"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x70                            // 000000004A00: F4002100 F8000070",
+      "s_and_b32 s3, ttmp7, 7                                     // 000000004A08: 8B038773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 000000004A0C: 8B06FF73 0000FFFF",
+      "s_and_b32 s2, ttmp7, 0xfff8                                // 000000004A14: 8B02FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_DD_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "bf547300a89dae236b844974262330e94305f2edeeac868e42ca4013f9fe0146",
+     "elf_sha256": "bf547300a89dae236b844974262330e94305f2edeeac868e42ca4013f9fe0146"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_D_B_UserArgs_MT64x64x8_SN_LDSB0_AFC0_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS1_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB0_LPMXSA0_LPMXSB0_LPM0_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR1_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT8_8_TPSN_TLDS0_TLDSM1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG8_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x2a00",
+      "0xeed8"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 7164,
+     "instruction_text_sha256": "170f70a4a14bfab0377a1fa46049a05cdffca82c49c38fd56808c76e4c42b99a",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 2240,
+      "v_mul_f64": 264,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 192
+     },
+     "excerpts": {
+      "v_fma_f64": [
+       "v_fma_f64 v[0:1], v[136:137], v[169:170], v[0:1]           // 000000004438: D6140000 04035388",
+       "v_fma_f64 v[2:3], v[138:139], v[169:170], v[2:3]           // 000000004444: D6140002 040B538A",
+       "v_fma_f64 v[4:5], v[140:141], v[169:170], v[4:5]           // 00000000444C: D6140004 0413538C",
+       "v_fma_f64 v[6:7], v[142:143], v[169:170], v[6:7]           // 000000004454: D6140006 041B538E",
+       "v_fma_f64 v[8:9], v[144:145], v[169:170], v[8:9]           // 00000000445C: D6140008 04235390",
+       "v_fma_f64 v[10:11], v[146:147], v[169:170], v[10:11]       // 000000004464: D614000A 042B5392",
+       "v_fma_f64 v[12:13], v[148:149], v[169:170], v[12:13]       // 00000000446C: D614000C 04335394",
+       "v_fma_f64 v[14:15], v[150:151], v[169:170], v[14:15]       // 000000004474: D614000E 043B5396"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 000000002A00: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 000000002A08: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 000000002A10: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 000000002A18: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_DD_DD_UA_Type_DD_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "03d3e6ef894f1510af38c4f693f6a0f7aa605cb01c456ae79f7a9fe3cbccc2b9",
+     "elf_sha256": "6db2fc42da54c47e69423ff42bb702413e77a5803bf83c1ef68e051becf6ee0e"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_SB_MT128x64x8_SN_AMAS0_BL0_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT8_4_USFGRO0_VAW1_VS1_VW1_VWB1_WG16_16_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x2e00",
+      "0x67d4"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 2728,
+     "instruction_text_sha256": "46f12e9a1afff135acb8965732ed6770aedba51d00bc7ec9ffa79baa799c063a",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 37,
+      "v_mad_i32": 69,
+      "global_load": 44,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e32 v31, v60, v65                               // 0000000036EC: 563E833C",
+       "v_fmac_f32_e32 v2, v63, v67                                // 000000003744: 5604873F",
+       "v_fmac_f32_e32 v2, v63, v67                                // 000000003AF0: 5604873F",
+       "v_fmac_f32_e32 v39, v9, v5                                 // 000000003F60: 564E0B09",
+       "v_fmac_f32_e32 v2, v12, v48                                // 000000003FDC: 5604610C",
+       "v_fmac_f32_e32 v1, s21, v6                                 // 0000000040A4: 56020C15",
+       "v_fmac_f32_e32 v1, s21, v6                                 // 0000000041E0: 56020C15",
+       "v_fmac_f32_e32 v1, s21, v6                                 // 00000000431C: 56020C15"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[5:6], null, s26, v51, 0                 // 0000000030E4: D6FE7C05 0202661A",
+       "v_mad_co_u64_u32 v[7:8], null, s26, v50, 0                 // 0000000030F4: D6FE7C07 0202641A",
+       "v_mad_co_u64_u32 v[9:10], null, s26, v49, 0                // 0000000030FC: D6FE7C09 0202621A",
+       "v_mad_co_u64_u32 v[5:6], null, v5, s36, 0                  // 0000000031D4: D6FE7C05 02004905",
+       "v_mad_co_u64_u32 v[11:12], null, v11, s36, 0               // 0000000031F4: D6FE7C0B 0200490B",
+       "v_mad_co_u64_u32 v[6:7], null, v5, s24, 0                  // 000000004028: D6FE7C06 02003105",
+       "v_mad_co_u64_u32 v[6:7], null, v5, s22, 0                  // 0000000040A8: D6FE7C06 02002D05",
+       "v_mad_co_u64_u32 v[6:7], null, v5, s24, 0                  // 000000004164: D6FE7C06 02003105"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 000000002E00: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 000000002E08: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 000000002E0C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 000000002E14: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "7b1e3afa38384e42dc5c3cdb3918639e616cf05a4e9c38da4c9f9b6f64efebba",
+     "elf_sha256": "7b1e3afa38384e42dc5c3cdb3918639e616cf05a4e9c38da4c9f9b6f64efebba"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT128x64x8_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA1_LPB1_LPMXSA0_LPMXSB0_LPMn1_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO64_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT8_8_TPSN_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC1_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG16_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x9ef00",
+      "0xac400"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 8521,
+     "instruction_text_sha256": "6a1e86a4066a7713863983f2021562bc441954b402869f9cb08e3d3bdd2ab6cb",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 130,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 180
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e64 v0, v74, s37                                // 0000000A8BA8: D52B0000 02004B4A",
+       "v_fmac_f32_e64 v1, v77, s37                                // 0000000A8BD4: D52B0001 02004B4D",
+       "v_fmac_f32_e64 v2, v80, s37                                // 0000000A8C00: D52B0002 02004B50",
+       "v_fmac_f32_e64 v3, v83, s37                                // 0000000A8C2C: D52B0003 02004B53",
+       "v_fmac_f32_e64 v4, v86, s37                                // 0000000A8C58: D52B0004 02004B56",
+       "v_fmac_f32_e64 v5, v89, s37                                // 0000000A8C84: D52B0005 02004B59",
+       "v_fmac_f32_e64 v6, v92, s37                                // 0000000A8CB0: D52B0006 02004B5C",
+       "v_fmac_f32_e64 v7, v95, s37                                // 0000000A8CDC: D52B0007 02004B5F"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 00000009EF00: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 00000009EF08: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 00000009EF10: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 00000009EF18: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "20acb8c8676114f43e9b6c092eccceda367708bde8456580f76f25c03c1f7c25",
+     "elf_sha256": "8ac21bdf3788b06fe4e1982753156e9225202a72b015d171fc196ab2652953e7"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT16x16x32_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS1_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA1_LPB1_LPMXSA0_LPMXSB0_LPMn1_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO64_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR1_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT2_2_TPSN_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC1_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG8_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x112600",
+      "0x116d00"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 3112,
+     "instruction_text_sha256": "81105cbc2e164f918454558a0e923bc36c1aaec543f8ecce021017654f87ea6c",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 10,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 76
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e64 v0, v14, s37                                // 0000001168E8: D52B0000 02004B0E",
+       "v_fmac_f32_e64 v1, v17, s37                                // 000000116914: D52B0001 02004B11",
+       "v_fmac_f32_e64 v2, v20, s37                                // 00000011693C: D52B0002 02004B14",
+       "v_fmac_f32_e64 v3, v21, s37                                // 000000116970: D52B0003 02004B15",
+       "v_fmac_f32_e64 v0, v11, s37                                // 000000116B74: D52B0000 02004B0B",
+       "v_fmac_f32_e64 v1, v16, s37                                // 000000116B98: D52B0001 02004B10",
+       "v_fmac_f32_e64 v2, v21, s37                                // 000000116BBC: D52B0002 02004B15",
+       "v_fmac_f32_e64 v3, v24, s37                                // 000000116BE0: D52B0003 02004B18"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 000000112600: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 000000112608: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 000000112610: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 000000112618: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "20acb8c8676114f43e9b6c092eccceda367708bde8456580f76f25c03c1f7c25",
+     "elf_sha256": "8ac21bdf3788b06fe4e1982753156e9225202a72b015d171fc196ab2652953e7"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT256x128x8_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS1_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA1_LPB1_LPMXSA0_LPMXSB0_LPMn1_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO64_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR1_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT16_8_TPSN_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC1_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG16_16_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x1d3800",
+      "0x1eb300"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 14718,
+     "instruction_text_sha256": "300da52e3914050443a2ccd96e8d3e49ba8a8846b05a98ba4dfdc2e4f44ff6c0",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 258,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 308
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e64 v0, v138, s37                               // 0000001E44DC: D52B0000 02004B8A",
+       "v_fmac_f32_e64 v1, v141, s37                               // 0000001E4508: D52B0001 02004B8D",
+       "v_fmac_f32_e64 v2, v144, s37                               // 0000001E4534: D52B0002 02004B90",
+       "v_fmac_f32_e64 v3, v147, s37                               // 0000001E4560: D52B0003 02004B93",
+       "v_fmac_f32_e64 v4, v150, s37                               // 0000001E458C: D52B0004 02004B96",
+       "v_fmac_f32_e64 v5, v153, s37                               // 0000001E45B8: D52B0005 02004B99",
+       "v_fmac_f32_e64 v6, v156, s37                               // 0000001E45E4: D52B0006 02004B9C",
+       "v_fmac_f32_e64 v7, v159, s37                               // 0000001E4610: D52B0007 02004B9F"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000001D3800: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000001D3808: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000001D3810: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000001D3818: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "20acb8c8676114f43e9b6c092eccceda367708bde8456580f76f25c03c1f7c25",
+     "elf_sha256": "8ac21bdf3788b06fe4e1982753156e9225202a72b015d171fc196ab2652953e7"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT32x16x16_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA1_LPB1_LPMXSA0_LPMXSB0_LPMn1_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO64_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT2_2_TPSN_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC1_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG16_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x1f2800",
+      "0x1f5f00"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 2556,
+     "instruction_text_sha256": "f819966619a457b7090c9d507aee783f6b59c319c9e94dc52c20bb80755869dc",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 10,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 36
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e64 v0, v14, s37                                // 0000001F5A70: D52B0000 02004B0E",
+       "v_fmac_f32_e64 v1, v17, s37                                // 0000001F5A9C: D52B0001 02004B11",
+       "v_fmac_f32_e64 v2, v20, s37                                // 0000001F5AC4: D52B0002 02004B14",
+       "v_fmac_f32_e64 v3, v21, s37                                // 0000001F5AF8: D52B0003 02004B15",
+       "v_fmac_f32_e64 v0, v11, s37                                // 0000001F5CFC: D52B0000 02004B0B",
+       "v_fmac_f32_e64 v1, v16, s37                                // 0000001F5D20: D52B0001 02004B10",
+       "v_fmac_f32_e64 v2, v21, s37                                // 0000001F5D44: D52B0002 02004B15",
+       "v_fmac_f32_e64 v3, v24, s37                                // 0000001F5D68: D52B0003 02004B18"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000001F2800: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000001F2808: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000001F2810: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000001F2818: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "20acb8c8676114f43e9b6c092eccceda367708bde8456580f76f25c03c1f7c25",
+     "elf_sha256": "8ac21bdf3788b06fe4e1982753156e9225202a72b015d171fc196ab2652953e7"
+    }
+   ]
+  },
+  "Cijk_Ailk_Bljk_S_B_Bias_HA_S_SAV_UserArgs_MT32x32x32_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA1_GRVWB1_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA1_LPB1_LPMXSA0_LPMXSB0_LPMn1_LRVW1_LWPMn1_MIAV0_MXLIBL_MXSFNS_MO64_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL1_PAP0_PGL0_PGR2_PLR1_PKA0_RAP0_SGROB0_SIA1_SS0_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TT4_4_TPSN_TLDS0_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC1_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG8_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x210f00",
+      "0x219a00"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 5495,
+     "instruction_text_sha256": "6a1a7ffe0811bc36de45c00c5543d5f155822db28c65187faaeeb2c3265453a6",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 34,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 164
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e64 v0, v26, s37                                // 000000218D78: D52B0000 02004B1A",
+       "v_fmac_f32_e64 v1, v29, s37                                // 000000218DA4: D52B0001 02004B1D",
+       "v_fmac_f32_e64 v2, v32, s37                                // 000000218DD0: D52B0002 02004B20",
+       "v_fmac_f32_e64 v3, v35, s37                                // 000000218DFC: D52B0003 02004B23",
+       "v_fmac_f32_e64 v4, v38, s37                                // 000000218E24: D52B0004 02004B26",
+       "v_fmac_f32_e64 v5, v39, s37                                // 000000218E58: D52B0005 02004B27",
+       "v_fmac_f32_e64 v6, v40, s37                                // 000000218E80: D52B0006 02004B28",
+       "v_fmac_f32_e64 v7, v41, s37                                // 000000218EA8: D52B0007 02004B29"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 000000210F00: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 000000210F08: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 000000210F10: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 000000210F18: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_SS_SS_HA_Bias_SAV_UA_Type_SS_Contraction_l_Ailk_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "20acb8c8676114f43e9b6c092eccceda367708bde8456580f76f25c03c1f7c25",
+     "elf_sha256": "8ac21bdf3788b06fe4e1982753156e9225202a72b015d171fc196ab2652953e7"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT128x128x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB1_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB16_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA256_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA32_LPB0_LPMXSA0_LPMXSB0_LPM0_LRVW16_LWPMn1_MIAV1_MIWT4_4_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB2_ONLL0_PAP0_PGL0_PGR2_PLR1_PKA0_RAP0_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW4_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSM1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA4_VWB4_WSGRA0_WSGRB0_WS32_WG32_4_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x3aa00",
+      "0x53200"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 16297,
+     "instruction_text_sha256": "62e506b3b31fe2858d621ec4ba4c525e2d5083c5a167aa1f878591cc936a540d",
+     "classes": {
+      "v_wmma_iu8": 448,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 457
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[182:183], v[132:133], v[0:7] neg_lo:[1,1,0]// 00000003C328: CC444000 7C0309B6",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[182:183], v[136:137], v[8:15] neg_lo:[1,1,0]// 00000003C344: CC444008 7C2311B6",
+       "v_wmma_i32_16x16x16_iu8 v[16:23], v[182:183], v[140:141], v[16:23] neg_lo:[1,1,0]// 00000003C360: CC444010 7C4319B6",
+       "v_wmma_i32_16x16x16_iu8 v[24:31], v[182:183], v[144:145], v[24:31] neg_lo:[1,1,0]// 00000003C380: CC444018 7C6321B6",
+       "v_wmma_i32_16x16x16_iu8 v[32:39], v[186:187], v[132:133], v[32:39] neg_lo:[1,1,0]// 00000003C3A0: CC444020 7C8309BA",
+       "v_wmma_i32_16x16x16_iu8 v[40:47], v[186:187], v[136:137], v[40:47] neg_lo:[1,1,0]// 00000003C3B4: CC444028 7CA311BA",
+       "v_wmma_i32_16x16x16_iu8 v[48:55], v[186:187], v[140:141], v[48:55] neg_lo:[1,1,0]// 00000003C3CC: CC444030 7CC319BA",
+       "v_wmma_i32_16x16x16_iu8 v[56:63], v[186:187], v[144:145], v[56:63] neg_lo:[1,1,0]// 00000003C3F4: CC444038 7CE321BA"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 00000003AA00: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 00000003AA08: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 00000003AA10: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 00000003AA18: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT32x32x256_MI16x16x1_SN_LDSB1_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB1_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS1_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA512_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA16_LPB0_LPMXSA0_LPMXSB0_LPM0_LRVW8_LWPMn1_MIAV1_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB16_ONLL0_PAP0_PGL0_PGR1_PLR1_PKA0_RAP0_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSM1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGRO1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG32_4_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0xb6c00",
+      "0xbc300"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 3966,
+     "instruction_text_sha256": "13ab36bed93872bf321fa682576584c87165896aee58a76045dc2ef73393cc92",
+     "classes": {
+      "v_wmma_iu8": 80,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 281
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[62:63], v[12:13], v[0:7] neg_lo:[1,1,0]// 0000000B846C: CC444000 7C02193E",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[64:65], v[14:15], v[0:7] neg_lo:[1,1,0]// 0000000B8494: CC444000 7C021D40",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[66:67], v[16:17], v[0:7] neg_lo:[1,1,0]// 0000000B84BC: CC444000 7C022142",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[68:69], v[18:19], v[0:7] neg_lo:[1,1,0]// 0000000B84E4: CC444000 7C022544",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[70:71], v[20:21], v[0:7] neg_lo:[1,1,0]// 0000000B850C: CC444000 7C022946",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[72:73], v[22:23], v[0:7] neg_lo:[1,1,0]// 0000000B8534: CC444000 7C022D48",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[74:75], v[24:25], v[0:7] neg_lo:[1,1,0]// 0000000B855C: CC444000 7C02314A",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[76:77], v[26:27], v[0:7] neg_lo:[1,1,0]// 0000000B857C: CC444000 7C02354C"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000000B6C00: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000000B6C08: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000000B6C10: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000000B6C18: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT32x64x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA8_LPB8_LPMXSA0_LPMXSB0_LPM0_LRVWn1_LWPMn1_MIAV1_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL0_PAP0_PGL0_PGR2_PLR0_PKA0_RAP0_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW2_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGRO1_USI0_VSn1_VWA2_VWB1_WSGRA0_WSGRB0_WS32_WG16_8_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0xbc300",
+      "0xc1400"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 3682,
+     "instruction_text_sha256": "94e7a18defcc5375aee25d5c409b75f9f4ae04c7c1104a08ae8705936c14614f",
+     "classes": {
+      "v_wmma_iu8": 14,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 66
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[33:34], v[24:25], v[0:7] neg_lo:[1,1,0]// 0000000BD978: CC444000 7C023121",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[33:34], v[26:27], v[8:15] neg_lo:[1,1,0]// 0000000BD9C8: CC444008 7C223521",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[35:36], v[28:29], v[0:7] neg_lo:[1,1,0]// 0000000BD9E4: CC444000 7C023923",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[35:36], v[30:31], v[8:15] neg_lo:[1,1,0]// 0000000BDA68: CC444008 7C223D23",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[33:34], v[24:25], v[0:7] neg_lo:[1,1,0]// 0000000BDAF8: CC444000 7C023121",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[33:34], v[26:27], v[8:15] neg_lo:[1,1,0]// 0000000BDB14: CC444008 7C223521",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[35:36], v[28:29], v[0:7] neg_lo:[1,1,0]// 0000000BDB24: CC444000 7C023923",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[35:36], v[30:31], v[8:15] neg_lo:[1,1,0]// 0000000BDB74: CC444008 7C223D23"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000000BC300: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000000BC308: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000000BC310: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000000BC318: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT64x16x32_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB4_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA128_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA8_LPB8_LPMXSA0_LPMXSB0_LPM0_LRVWn1_LWPMn1_MIAV1_MIWT1_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB1_ONLL0_PAP0_PGL0_PGR2_PLR0_PKA0_RAP0_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGRO1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG64_2_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0xd1500",
+      "0xd4700"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 2414,
+     "instruction_text_sha256": "a2c352389cef2718dc496f538834b3c3f98f866b3268e839f7ad4c80561b58bc",
+     "classes": {
+      "v_wmma_iu8": 7,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 46
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[21:22], v[16:17], v[0:7] neg_lo:[1,1,0]// 0000000D2B80: CC444000 7C022115",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[23:24], v[18:19], v[0:7] neg_lo:[1,1,0]// 0000000D2C14: CC444000 7C022517",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[21:22], v[16:17], v[0:7] neg_lo:[1,1,0]// 0000000D2C9C: CC444000 7C022115",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[23:24], v[18:19], v[0:7] neg_lo:[1,1,0]// 0000000D2CFC: CC444000 7C022517",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[21:22], v[16:17], v[0:7] neg_lo:[1,1,0]// 0000000D2D38: CC444000 7C022115",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[23:24], v[18:19], v[0:7] neg_lo:[1,1,0]// 0000000D2D54: CC444000 7C022517",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[20:21], v[16:17], v[0:7] neg_lo:[1,1,0]// 0000000D31EC: CC444000 7C022114"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000000D1500: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000000D1508: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000000D1510: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000000D1518: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT64x32x64_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR0_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA1_DTVB0_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS0_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA8_GRVWB8_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA0_LBSPPB128_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA0_LPB16_LPMXSA0_LPMXSB0_LPM0_LRVW8_LWPMn1_MIAV1_MIWT2_1_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA4_NLCB1_ONLL0_PAP0_PGL0_PGR2_PLR1_PKA0_RAP0_SGROB0_SIA3_SS1_SPO0_SRVW0_SSO0_SVW1_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSMn1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA1_VWB1_WSGRA0_WSGRB0_WS32_WG32_4_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0xea800",
+      "0xef900"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 3729,
+     "instruction_text_sha256": "86114aa34f7c3ff0a5bec4a3d8994ce26aa69e97faab7998a091732e918e383c",
+     "classes": {
+      "v_wmma_iu8": 56,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 161
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[21:22], v[26:27], v[0:7] neg_lo:[1,1,0]// 0000000EBE38: CC444000 7C023515",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[21:22], v[28:29], v[8:15] neg_lo:[1,1,0]// 0000000EBE7C: CC444008 7C223915",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[23:24], v[30:31], v[0:7] neg_lo:[1,1,0]// 0000000EBEA0: CC444000 7C023D17",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[23:24], v[32:33], v[8:15] neg_lo:[1,1,0]// 0000000EBF7C: CC444008 7C224117",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[21:22], v[34:35], v[0:7] neg_lo:[1,1,0]// 0000000EBF94: CC444000 7C024515",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[21:22], v[36:37], v[8:15] neg_lo:[1,1,0]// 0000000EBFA8: CC444008 7C224915",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[23:24], v[38:39], v[0:7] neg_lo:[1,1,0]// 0000000EBFC4: CC444000 7C024D17",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[23:24], v[40:41], v[8:15] neg_lo:[1,1,0]// 0000000EBFD4: CC444008 7C225117"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000000EA800: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000000EA808: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000000EA810: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000000EA818: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_HA_I_SAV_UserArgs_MT64x64x128_MI16x16x1_SN_LDSB0_AFC1_AG0_AGGSUA0_AGNTAB0_AFEM1_AFEM1_ASEM1_BL1_BS1_CD1_1_CLR1_CLS0_CADS0_DTLA0_DTLB0_DTLM0_DTVA0_DTVB1_DTVMXSA0_DTVMXSB0_DTVSM0_DPLB0_EPS1_ELFLR0_EMLLn1_FDSI0_GRPM1_GRVWA16_GRVWB16_GSUAMB_GLS0_HPLR0_ISA1201_ICIW0_IU1_IA0_K1_LDSSI0_LDSTI0_LBSPPA256_LBSPPB0_LBSPPMXSA0_LBSPPMXSB0_LBSPPM0_LPA32_LPB0_LPMXSA0_LPMXSB0_LPM0_LRVW16_LWPMn1_MIAV1_MIWT2_2_MXLIBL_MXSFNS_MO40_MGRIPM1_NTn1_NTA0_NTB0_NTC0_NTD0_NTE0_NTG0_NTMXSA0_NTMXSB0_NTM0_NTWS0_NVn1_NVA0_NVB0_NVC0_NVD0_NVE0_NVG0_NVMXSA0_NVMXSB0_NVM0_NVWS0_NEPBS0_NLCA1_NLCB4_ONLL0_PAP0_PGL0_PGR1_PLR1_PKA0_RAP0_SGROB0_SIA3_SS0_SPO0_SRVW0_SSO0_SVW16_SNLL0_SIP1_SGRO0_TDMI0_TDMIM0_TDMLWS0_TDMPLB0_TDMS0_TIN0_THn1_THA0_THB0_THC0_THD0_THE0_THG0_THMXSA0_THMXSB0_THM0_THWS0_TPSN_TLDS1_TLDSM1_ULSGRO0_USL1_USLMX0_UDFMAC0_UIOFGRO0_UPLRP0_USFGROn1_USI0_VSn1_VWA2_VWB2_WSGRA0_WSGRB0_WS32_WG32_4_1_WGMXCC1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0xef900",
+      "0xf7f00"
+     ],
+     "extent_rule": "next FUNC symbol or end of .text",
+     "instructions": 5858,
+     "instruction_text_sha256": "3bea8ba7e073f302aaa6e6fb779599a8f5065752f648cc42737b193cf5568e8e",
+     "classes": {
+      "v_wmma_iu8": 160,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 8,
+      "v_fma_f32": 0,
+      "v_mad_i32": 0,
+      "global_load": 0,
+      "buffer_load": 277
+     },
+     "excerpts": {
+      "v_wmma_iu8": [
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[36:37], v[86:87], v[0:7] neg_lo:[1,1,0]// 0000000F1004: CC444000 7C02AD24",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[40:41], v[86:87], v[8:15] neg_lo:[1,1,0]// 0000000F1020: CC444008 7C22AD28",
+       "v_wmma_i32_16x16x16_iu8 v[16:23], v[36:37], v[90:91], v[16:23] neg_lo:[1,1,0]// 0000000F1040: CC444010 7C42B524",
+       "v_wmma_i32_16x16x16_iu8 v[24:31], v[40:41], v[90:91], v[24:31] neg_lo:[1,1,0]// 0000000F105C: CC444018 7C62B528",
+       "v_wmma_i32_16x16x16_iu8 v[0:7], v[38:39], v[88:89], v[0:7] neg_lo:[1,1,0]// 0000000F1080: CC444000 7C02B126",
+       "v_wmma_i32_16x16x16_iu8 v[8:15], v[42:43], v[88:89], v[8:15] neg_lo:[1,1,0]// 0000000F109C: CC444008 7C22B12A",
+       "v_wmma_i32_16x16x16_iu8 v[16:23], v[38:39], v[92:93], v[16:23] neg_lo:[1,1,0]// 0000000F10B8: CC444010 7C42B926",
+       "v_wmma_i32_16x16x16_iu8 v[24:31], v[42:43], v[92:93], v[24:31] neg_lo:[1,1,0]// 0000000F10CC: CC444018 7C62B92A"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b32 s20, s[0:1], 0x0                                // 0000000EF900: F4000500 F8000000",
+      "s_load_b32 s22, s[0:1], 0x4                                // 0000000EF908: F4000580 F8000004",
+      "s_load_b32 s11, s[0:1], 0x8                                // 0000000EF910: F40002C0 F8000008",
+      "s_load_b32 s23, s[0:1], 0xc                                // 0000000EF918: F40005C0 F800000C"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/TensileLibrary_I8I8_II8_HA_SAV_UA_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1201.co",
+     "code_object_sha256": "9d25859abd35b1bde91acb14edc4b67ebef7a305aea78d3d0650aa526a58d5e8",
+     "elf_sha256": "a236c963b33eec086b27756b99930b96eb0bc5d36192fb153dfff78e32f7a8d3"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x53400",
+      "0x55b90"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 1778,
+     "instruction_text_sha256": "08785724e9ea1b72151e878c656b03d79cd8b7b5955ddaa494b8ab0228931b0f",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 64,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 72,
+      "global_load": 36,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v41, v3, v40, v8 neg_lo:[1,1,0]             // 000000053B34: CC164029 7C225103",
+       "v_dot4_i32_iu8 v42, v3, v8, v9 neg_lo:[1,1,0]              // 000000053B50: CC16402A 7C261103",
+       "v_dot4_i32_iu8 v43, v3, v9, v10 neg_lo:[1,1,0]             // 000000053B6C: CC16402B 7C2A1303",
+       "v_dot4_i32_iu8 v36, v3, v1, v11 neg_lo:[1,1,0]             // 000000053B88: CC164024 7C2E0303",
+       "v_dot4_i32_iu8 v30, v2, v40, v30 neg_lo:[1,1,0]            // 000000053BB0: CC16401E 7C7A5102",
+       "v_dot4_i32_iu8 v37, v2, v8, v5 neg_lo:[1,1,0]              // 000000053BB8: CC164025 7C161102",
+       "v_dot4_i32_iu8 v44, v2, v9, v6 neg_lo:[1,1,0]              // 000000053BC0: CC16402C 7C1A1302",
+       "v_dot4_i32_iu8 v45, v2, v1, v7 neg_lo:[1,1,0]              // 000000053BC8: CC16402D 7C1E0302"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[0:1], null, v0, s22, s[12:13]           // 00000005375C: D6FE7C00 00302D00",
+       "v_mad_co_u64_u32 v[2:3], null, v4, s22, s[12:13]           // 000000053764: D6FE7C02 00302D04",
+       "v_mad_co_u64_u32 v[4:5], null, v5, s24, s[14:15]           // 00000005376C: D6FE7C04 00383105",
+       "v_mad_co_u64_u32 v[6:7], null, v6, s24, s[14:15]           // 000000053774: D6FE7C06 00383106",
+       "v_mad_co_u64_u32 v[0:1], null, s6, s23, v[0:1]             // 0000000537D4: D6FE7C00 04002E06",
+       "v_mad_co_u64_u32 v[2:3], null, s6, s23, v[2:3]             // 0000000537E8: D6FE7C02 04082E06",
+       "v_mad_co_u64_u32 v[4:5], null, s6, s25, v[4:5]             // 0000000537F0: D6FE7C04 04103206",
+       "v_mad_co_u64_u32 v[6:7], null, s6, s25, v[6:7]             // 000000053800: D6FE7C06 04183206"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 000000053400: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 000000053408: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 00000005340C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 000000053414: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT32x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x50c00",
+      "0x53388"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 1776,
+     "instruction_text_sha256": "40bc7f4435ee1cc58b25363a865e98940b052821624b5ff8a43e1544b9e33bad",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 64,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 72,
+      "global_load": 36,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v45, v3, v44, v8 neg_lo:[1,1,0]             // 00000005136C: CC16402D 7C225903",
+       "v_dot4_i32_iu8 v46, v3, v8, v9 neg_lo:[1,1,0]              // 000000051388: CC16402E 7C261103",
+       "v_dot4_i32_iu8 v10, v3, v9, v10 neg_lo:[1,1,0]             // 0000000513B8: CC16400A 7C2A1303",
+       "v_dot4_i32_iu8 v11, v3, v1, v11 neg_lo:[1,1,0]             // 0000000513C0: CC16400B 7C2E0303",
+       "v_dot4_i32_iu8 v30, v2, v44, v30 neg_lo:[1,1,0]            // 0000000513E8: CC16401E 7C7A5902",
+       "v_dot4_i32_iu8 v36, v2, v8, v5 neg_lo:[1,1,0]              // 0000000513F0: CC164024 7C161102",
+       "v_dot4_i32_iu8 v37, v2, v9, v6 neg_lo:[1,1,0]              // 0000000513F8: CC164025 7C1A1302",
+       "v_dot4_i32_iu8 v47, v2, v1, v7 neg_lo:[1,1,0]              // 000000051400: CC16402F 7C1E0302"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[0:1], null, v0, s22, s[12:13]           // 000000050F5C: D6FE7C00 00302D00",
+       "v_mad_co_u64_u32 v[2:3], null, v4, s22, s[12:13]           // 000000050F64: D6FE7C02 00302D04",
+       "v_mad_co_u64_u32 v[4:5], null, v5, s24, s[14:15]           // 000000050F6C: D6FE7C04 00383105",
+       "v_mad_co_u64_u32 v[6:7], null, v6, s24, s[14:15]           // 000000050F74: D6FE7C06 00383106",
+       "v_mad_co_u64_u32 v[0:1], null, s6, s23, v[0:1]             // 000000050FD4: D6FE7C00 04002E06",
+       "v_mad_co_u64_u32 v[2:3], null, s6, s23, v[2:3]             // 000000050FE8: D6FE7C02 04082E06",
+       "v_mad_co_u64_u32 v[4:5], null, s6, s25, v[4:5]             // 000000050FF0: D6FE7C04 04103206",
+       "v_mad_co_u64_u32 v[6:7], null, s6, s25, v[6:7]             // 000000051000: D6FE7C06 04183206"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 000000050C00: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 000000050C08: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 000000050C0C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 000000050C14: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x3f200",
+      "0x41264"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 1511,
+     "instruction_text_sha256": "d8e576616a15a9edc92db87ece0ad294f6b7fdcede60ec5cd7642a2a1262d1ae",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 32,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 68,
+      "global_load": 26,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v8, v37, v3, v8 neg_lo:[1,1,0]              // 00000003F980: CC164008 7C220725",
+       "v_dot4_i32_iu8 v9, v38, v3, v9 neg_lo:[1,1,0]              // 00000003F988: CC164009 7C260726",
+       "v_dot4_i32_iu8 v10, v43, v3, v10 neg_lo:[1,1,0]            // 00000003F990: CC16400A 7C2A072B",
+       "v_dot4_i32_iu8 v3, v31, v3, v11 neg_lo:[1,1,0]             // 00000003F998: CC164003 7C2E071F",
+       "v_dot4_i32_iu8 v5, v32, v38, v5 neg_lo:[1,1,0]             // 00000003F9A0: CC164005 7C164D20",
+       "v_dot4_i32_iu8 v6, v32, v43, v6 neg_lo:[1,1,0]             // 00000003F9A8: CC164006 7C1A5720",
+       "v_dot4_i32_iu8 v7, v32, v31, v7 neg_lo:[1,1,0]             // 00000003F9B0: CC164007 7C1E3F20",
+       "v_dot4_i32_iu8 v4, v33, v37, v4 neg_lo:[1,1,0]             // 00000003F9B8: CC164004 7C124B21"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[0:1], null, v1, s22, s[12:13]           // 00000003F550: D6FE7C00 00302D01",
+       "v_mad_co_u64_u32 v[2:3], null, v3, s24, s[14:15]           // 00000003F560: D6FE7C02 00383103",
+       "v_mad_co_u64_u32 v[0:1], null, s6, s23, v[0:1]             // 00000003F5A4: D6FE7C00 04002E06",
+       "v_mad_co_u64_u32 v[2:3], null, s6, s25, v[2:3]             // 00000003F5B0: D6FE7C02 04083206",
+       "v_mad_i32_i24 v10, v12, v26, v10                           // 00000003FD5C: D60A000A 042A350C",
+       "v_mad_i32_i24 v8, v12, v2, v8                              // 00000003FD64: D60A0008 0422050C",
+       "v_mad_i32_i24 v11, v12, v15, v11                           // 00000003FD6C: D60A000B 042E1F0C",
+       "v_mad_i32_i24 v22, v3, v2, v22                             // 00000003FD74: D60A0016 045A0503"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 00000003F200: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 00000003F208: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 00000003F20C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 00000003F214: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT32x32x8_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR1_PLR0_SIA1_SU32_SUS256_SVW4_TT4_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x3c800",
+      "0x3f11c"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 1801,
+     "instruction_text_sha256": "53d7067bdfbf40cf5f7bba9d19aa86754057c820d727ecb6e6109ca81e994c85",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 64,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 72,
+      "global_load": 28,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v8, v54, v52, v8 neg_lo:[1,1,0]             // 00000003D13C: CC164008 7C226936",
+       "v_dot4_i32_iu8 v9, v57, v52, v9 neg_lo:[1,1,0]             // 00000003D144: CC164009 7C266939",
+       "v_dot4_i32_iu8 v10, v60, v52, v10 neg_lo:[1,1,0]           // 00000003D14C: CC16400A 7C2A693C",
+       "v_dot4_i32_iu8 v11, v2, v52, v11 neg_lo:[1,1,0]            // 00000003D154: CC16400B 7C2E6902",
+       "v_dot4_i32_iu8 v5, v3, v57, v5 neg_lo:[1,1,0]              // 00000003D15C: CC164005 7C167303",
+       "v_dot4_i32_iu8 v6, v3, v60, v6 neg_lo:[1,1,0]              // 00000003D164: CC164006 7C1A7903",
+       "v_dot4_i32_iu8 v7, v3, v2, v7 neg_lo:[1,1,0]               // 00000003D16C: CC164007 7C1E0503",
+       "v_dot4_i32_iu8 v4, v37, v54, v4 neg_lo:[1,1,0]             // 00000003D174: CC164004 7C126D25"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[1:2], null, v1, s22, s[12:13]           // 00000003CB40: D6FE7C01 00302D01",
+       "v_mad_co_u64_u32 v[3:4], null, v3, s24, s[14:15]           // 00000003CB50: D6FE7C03 00383103",
+       "v_mad_co_u64_u32 v[1:2], null, s6, s23, v[1:2]             // 00000003CB94: D6FE7C01 04042E06",
+       "v_mad_co_u64_u32 v[3:4], null, s6, s25, v[3:4]             // 00000003CBA4: D6FE7C03 040C3206",
+       "v_mad_i32_i24 v10, v62, v44, v10                           // 00000003D538: D60A000A 042A593E",
+       "v_mad_i32_i24 v11, v43, v44, v11                           // 00000003D540: D60A000B 042E592B",
+       "v_mad_i32_i24 v6, v45, v62, v6                             // 00000003D7A8: D60A0006 041A7D2D",
+       "v_mad_i32_i24 v7, v45, v43, v7                             // 00000003D7D8: D60A0007 041E572D"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 00000003C800: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 00000003C808: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 00000003C80C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 00000003C814: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT64x32x16_SN_AMAS2_BL1_BS1_GLVWA4_GLVWB4_GRVW4_GSU1_GSUASB_K1_LRVW4_NLCA1_NLCB1_PGR0_PLR1_SIA1_SU32_SUS256_SVW4_TT8_4_USFGROn1_VAW1_VSn1_VW4_VWB4_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x5a100",
+      "0x5e6a8"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 3111,
+     "instruction_text_sha256": "cc05e9f6ca0505ef3d7005ff594091d2fde268df90ec3478f812bff14ac13402",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 128,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 136,
+      "global_load": 62,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v9, v13, v72, v9 neg_lo:[1,1,0]             // 00000005AA3C: CC164009 7C26910D",
+       "v_dot4_i32_iu8 v10, v13, v75, v10 neg_lo:[1,1,0]           // 00000005AA94: CC16400A 7C2A970D",
+       "v_dot4_i32_iu8 v60, v13, v26, v12 neg_lo:[1,1,0]           // 00000005AAA8: CC16403C 7C32350D",
+       "v_dot4_i32_iu8 v11, v13, v82, v11 neg_lo:[1,1,0]           // 00000005AABC: CC16400B 7C2EA50D",
+       "v_dot4_i32_iu8 v4, v13, v12, v4 neg_lo:[1,1,0]             // 00000005AAD8: CC164004 7C12190D",
+       "v_dot4_i32_iu8 v80, v13, v62, v5 neg_lo:[1,1,0]            // 00000005AAF4: CC164050 7C167D0D",
+       "v_dot4_i32_iu8 v6, v13, v83, v6 neg_lo:[1,1,0]             // 00000005AB28: CC164006 7C1AA70D",
+       "v_dot4_i32_iu8 v5, v13, v27, v7 neg_lo:[1,1,0]             // 00000005AB38: CC164005 7C1E370D"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[1:2], null, v2, s22, s[12:13]           // 00000005A47C: D6FE7C01 00302D02",
+       "v_mad_co_u64_u32 v[3:4], null, v7, s22, s[12:13]           // 00000005A484: D6FE7C03 00302D07",
+       "v_mad_co_u64_u32 v[5:6], null, v8, s22, s[12:13]           // 00000005A490: D6FE7C05 00302D08",
+       "v_mad_co_u64_u32 v[7:8], null, v9, s22, s[12:13]           // 00000005A498: D6FE7C07 00302D09",
+       "v_mad_co_u64_u32 v[9:10], null, v10, s24, s[14:15]         // 00000005A4A4: D6FE7C09 0038310A",
+       "v_mad_co_u64_u32 v[11:12], null, v11, s24, s[14:15]        // 00000005A4AC: D6FE7C0B 0038310B",
+       "v_mad_co_u64_u32 v[1:2], null, s34, s25, v[1:2]            // 00000005A594: D6FE7C01 04043222",
+       "v_mad_co_u64_u32 v[3:4], null, s34, s25, v[3:4]            // 00000005A5A4: D6FE7C03 040C3222"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 00000005A100: F4002100 F8000068",
+      "s_and_b32 s2, ttmp7, 7                                     // 00000005A108: 8B028773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 00000005A10C: 8B06FF73 0000FFFF",
+      "s_and_b32 s3, ttmp7, 0xfff8                                // 00000005A114: 8B03FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_Alik_Bljk_I8II_BH_MT8x8x8_SN_AMAS0_BL1_BS1_GLVWA1_GLVWB1_GRVW1_GSU1_GSUASB_K1_LRVW1_NLCA1_NLCB1_PGR1_PLR1_SIA1_SU32_SUS256_SVW4_TT1_1_USFGROn1_VAW1_VSn1_VW1_VWB1_WG8_8_1_WGM8": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x69e00",
+      "0x6a8f4"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 517,
+     "instruction_text_sha256": "856580a2c137be7d9f11510343f694f3468050cfed37dc108722b6a88f024e16",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 4,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 8,
+      "global_load": 7,
+      "buffer_load": 0
+     },
+     "excerpts": {
+      "v_dot4_i8": [
+       "v_dot4_i32_iu8 v7, v11, v10, v7 neg_lo:[1,1,0]             // 00000006A500: CC164007 7C1E150B",
+       "v_dot4_i32_iu8 v7, v19, v18, v7 neg_lo:[1,1,0]             // 00000006A548: CC164007 7C1E2513",
+       "v_dot4_i32_iu8 v0, v0, v13, v7 neg_lo:[1,1,0]              // 00000006A67C: CC164000 7C1E1B00",
+       "v_dot4_i32_iu8 v7, v7, v14, v0 neg_lo:[1,1,0]              // 00000006A68C: CC164007 7C021D07"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[1:2], null, v0, s18, s[8:9]             // 00000006A158: D6FE7C01 00202500",
+       "v_mad_co_u64_u32 v[3:4], null, v3, s20, s[10:11]           // 00000006A16C: D6FE7C03 00282903",
+       "v_mad_co_u64_u32 v[1:2], null, s2, s19, v[1:2]             // 00000006A1B0: D6FE7C01 04042602",
+       "v_mad_co_u64_u32 v[10:11], null, s2, s21, v[3:4]           // 00000006A1C4: D6FE7C0A 040C2A02",
+       "v_mad_i32_i24 v7, v2, v1, v7                               // 00000006A7AC: D60A0007 041E0302",
+       "v_mad_co_u64_u32 v[6:7], null, v5, s16, 0                  // 00000006A7FC: D6FE7C06 02002105",
+       "v_mad_co_u64_u32 v[0:1], null, v1, s13, v[0:1]             // 00000006A870: D6FE7C00 04001B01",
+       "v_mad_co_u64_u32 v[4:5], null, v5, s14, 0                  // 00000006A878: D6FE7C04 02001D05"
+      ]
+     },
+     "first_instructions": [
+      "s_load_b64 s[4:5], s[0:1], 0x68                            // 000000069E00: F4002100 F8000068",
+      "s_and_b32 s3, ttmp7, 7                                     // 000000069E08: 8B038773",
+      "s_and_b32 s6, ttmp7, 0xffff                                // 000000069E0C: 8B06FF73 0000FFFF",
+      "s_and_b32 s2, ttmp7, 0xfff8                                // 000000069E14: 8B02FF73 0000FFF8"
+     ],
+     "code_object": "lib/rocblas/library/TensileLibrary_Type_I8I_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_fallback_gfx1201.hsaco",
+     "code_object_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd",
+     "elf_sha256": "547b9fd8bb24d245028f4f7ca8694e1a7653bc7421fee280114ca8448e04eccd"
+    }
+   ]
+  },
+  "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x169500",
+      "0x16c200"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 2086,
+     "instruction_text_sha256": "cbeeb3acff835ad343a14968a410a61a3ce3d1001de807869db6015a3eeb9207",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 36,
+      "global_load": 10,
+      "buffer_load": 152
+     },
+     "excerpts": {
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[9:10], null, ttmp9, s2, v[0:1]          // 000000169588: D6FE7C09 04000475",
+       "v_mad_co_u64_u32 v[18:19], null, v11, s7, 0                // 00000016967C: D6FE7C12 02000F0B",
+       "v_mad_co_u64_u32 v[13:14], null, v0, s5, v[18:19]          // 00000016969C: D6FE7C0D 04480B00",
+       "v_mad_co_u64_u32 v[14:15], null, v15, s5, v[14:15]         // 0000001696A8: D6FE7C0E 04380B0F",
+       "v_mad_co_u64_u32 v[11:12], null, v9, s5, 0                 // 00000016988C: D6FE7C0B 02000B09",
+       "v_mad_co_u64_u32 v[16:17], null, v10, s2, 0                // 000000169894: D6FE7C10 0200050A",
+       "v_mad_co_u64_u32 v[18:19], null, v10, s5, 0                // 00000016989C: D6FE7C12 02000B0A",
+       "v_mad_co_u64_u32 v[11:12], null, s4, v0, 0                 // 0000001698F8: D6FE7C0B 02020004"
+      ]
+     },
+     "first_instructions": [
+      "v_mov_b32_e32 v12, 0                                       // 000000169500: 7E180280",
+      "s_load_b32 s2, s[0:1], 0x84                                // 000000169504: F4000080 F8000084",
+      "s_mov_b32 s7, 0                                            // 00000016950C: BE870080",
+      "s_clause 0x5                                               // 000000169510: BF850005"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/Kernels.so-000-gfx1201.hsaco",
+     "code_object_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c",
+     "elf_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c"
+    }
+   ]
+  },
+  "Cijk_II_HAI_ScaleAlphaVec_PostGSU16_VW4": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x181700",
+      "0x185c34"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 2981,
+     "instruction_text_sha256": "47c474d4cf6a416ce789438aeffac458514c2fd1aa46257ed1a5a747ef784e02",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 49,
+      "global_load": 10,
+      "buffer_load": 152
+     },
+     "excerpts": {
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[12:13], null, ttmp9, s2, v[0:1]         // 000000181788: D6FE7C0C 04000475",
+       "v_mad_co_u64_u32 v[9:10], null, v14, s25, 0                // 00000018190C: D6FE7C09 0200330E",
+       "v_mad_co_u64_u32 v[16:17], null, v15, s2, 0                // 000000181914: D6FE7C10 0200050F",
+       "v_mad_co_u64_u32 v[18:19], null, v15, s25, 0               // 00000018191C: D6FE7C12 0200330F",
+       "v_mad_co_u64_u32 v[9:10], null, s8, v0, 0                  // 000000181974: D6FE7C09 02020008",
+       "v_mad_co_u64_u32 v[10:11], null, s8, v16, v[10:11]         // 00000018197C: D6FE7C0A 042A2008",
+       "v_mad_co_u64_u32 v[9:10], null, v16, s7, 0                 // 000000181AEC: D6FE7C09 02000F10",
+       "v_mad_co_u64_u32 v[10:11], null, v17, s7, v[10:11]         // 000000181B00: D6FE7C0A 04280F11"
+      ]
+     },
+     "first_instructions": [
+      "v_mov_b32_e32 v9, 0                                        // 000000181700: 7E120280",
+      "s_load_b32 s2, s[0:1], 0x84                                // 000000181704: F4000080 F8000084",
+      "s_mov_b32 s7, 0                                            // 00000018170C: BE870080",
+      "s_clause 0x5                                               // 000000181710: BF850005"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/Kernels.so-000-gfx1201.hsaco",
+     "code_object_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c",
+     "elf_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c"
+    }
+   ]
+  },
+  "Cijk_II_HAI_ScaleAlphaVec_PostGSU8_VW1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x16c900",
+      "0x16da80"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 905,
+     "instruction_text_sha256": "e60562e8557124b0f50f904d900026ad6aa709214182873f697ba93bbb67a126",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 0,
+      "v_mad_i32": 32,
+      "global_load": 10,
+      "buffer_load": 8
+     },
+     "excerpts": {
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[25:26], null, ttmp9, s2, v[0:1]         // 00000016C984: D6FE7C19 04000475",
+       "v_mad_co_u64_u32 v[31:32], null, v27, s7, 0                // 00000016CA54: D6FE7C1F 02000F1B",
+       "v_mad_co_u64_u32 v[33:34], null, v0, s5, v[31:32]          // 00000016CA74: D6FE7C21 047C0B00",
+       "v_mad_co_u64_u32 v[34:35], null, v17, s5, v[34:35]         // 00000016CA80: D6FE7C22 04880B11",
+       "v_mad_co_u64_u32 v[17:18], null, v25, s7, 0                // 00000016CC5C: D6FE7C11 02000F19",
+       "v_mad_co_u64_u32 v[27:28], null, v26, s2, 0                // 00000016CC64: D6FE7C1B 0200051A",
+       "v_mad_co_u64_u32 v[31:32], null, v26, s7, 0                // 00000016CC6C: D6FE7C1F 02000F1A",
+       "v_mad_co_u64_u32 v[17:18], null, s8, v0, 0                 // 00000016CCC8: D6FE7C11 02020008"
+      ]
+     },
+     "first_instructions": [
+      "v_mov_b32_e32 v28, 0                                       // 00000016C900: 7E380280",
+      "s_load_b32 s2, s[0:1], 0x84                                // 00000016C904: F4000080 F8000084",
+      "s_mov_b32 s7, 0                                            // 00000016C90C: BE870080",
+      "s_clause 0x5                                               // 00000016C910: BF850005"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/Kernels.so-000-gfx1201.hsaco",
+     "code_object_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c",
+     "elf_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c"
+    }
+   ]
+  },
+  "Cijk_SS_BiasS_HAS_ScaleAlphaVec_PostGSU8_VW1": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x35d200",
+      "0x35e37c"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 892,
+     "instruction_text_sha256": "94bb64e4f60d3bd1852836053b2be11788454170ed5a46bea368f8dd6e7eb1bc",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 3,
+      "v_mad_i32": 33,
+      "global_load": 12,
+      "buffer_load": 8
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fmac_f32_e32 v13, s15, v0                                // 00000035E058: 561A000F",
+       "v_fma_f32 v0, v13, v0, 1.0                                 // 00000035E270: D6130000 03CA010D",
+       "v_fma_f32 v0, -2.0, v0, 2.0                                // 00000035E290: D6130000 03D200F5"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[9:10], null, ttmp9, s4, v[0:1]          // 00000035D2BC: D6FE7C09 04000875",
+       "v_mad_co_u64_u32 v[20:21], null, v11, s3, 0                // 00000035D390: D6FE7C14 0200070B",
+       "v_mad_co_u64_u32 v[13:14], null, v0, s5, v[20:21]          // 00000035D3B0: D6FE7C0D 04500B00",
+       "v_mad_co_u64_u32 v[14:15], null, v15, s5, v[14:15]         // 00000035D3BC: D6FE7C0E 04380B0F",
+       "v_mad_co_u64_u32 v[11:12], null, v9, s5, 0                 // 00000035D5A4: D6FE7C0B 02000B09",
+       "v_mad_co_u64_u32 v[18:19], null, v10, s2, 0                // 00000035D5AC: D6FE7C12 0200050A",
+       "v_mad_co_u64_u32 v[20:21], null, v10, s5, 0                // 00000035D5B4: D6FE7C14 02000B0A",
+       "v_mad_co_u64_u32 v[11:12], null, s4, v0, 0                 // 00000035D610: D6FE7C0B 02020004"
+      ]
+     },
+     "first_instructions": [
+      "v_mov_b32_e32 v12, 0                                       // 00000035D200: 7E180280",
+      "s_clause 0x1                                               // 00000035D204: BF850001",
+      "s_load_b32 s4, s[0:1], 0x8c                                // 00000035D208: F4000100 F800008C",
+      "s_load_b64 s[2:3], s[0:1], 0x68                            // 00000035D210: F4002080 F8000068"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/Kernels.so-000-gfx1201.hsaco",
+     "code_object_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c",
+     "elf_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c"
+    }
+   ]
+  },
+  "Cijk_SS_BiasS_HAS_ScaleAlphaVec_PostGSU8_VW4": {
+   "status": "RESOLVED",
+   "definitions": [
+    {
+     "address_range": [
+      "0x37ad00",
+      "0x37c760"
+     ],
+     "extent_rule": "symbol size",
+     "instructions": 1383,
+     "instruction_text_sha256": "e1f3d42077ff2b026c3dc613b2a60f7806234733f5adec13eaa070615f5c20a1",
+     "classes": {
+      "v_wmma_iu8": 0,
+      "v_wmma_other": 0,
+      "v_dot4_i8": 0,
+      "v_fma_f64": 0,
+      "v_mul_f64": 0,
+      "v_fma_f32": 8,
+      "v_mad_i32": 39,
+      "global_load": 12,
+      "buffer_load": 8
+     },
+     "excerpts": {
+      "v_fma_f32": [
+       "v_fma_f32 v0, v22, v0, 1.0                                 // 00000037C120: D6130000 03CA0116",
+       "v_fma_f32 v0, -2.0, v0, 2.0                                // 00000037C140: D6130000 03D200F5",
+       "v_fma_f32 v0, v21, v0, 1.0                                 // 00000037C2FC: D6130000 03CA0115",
+       "v_fma_f32 v0, -2.0, v0, 2.0                                // 00000037C31C: D6130000 03D200F5",
+       "v_fma_f32 v0, v20, v0, 1.0                                 // 00000037C4D8: D6130000 03CA0114",
+       "v_fma_f32 v0, -2.0, v0, 2.0                                // 00000037C4F8: D6130000 03D200F5",
+       "v_fma_f32 v0, v13, v0, 1.0                                 // 00000037C654: D6130000 03CA010D",
+       "v_fma_f32 v0, -2.0, v0, 2.0                                // 00000037C674: D6130000 03D200F5"
+      ],
+      "v_mad_i32": [
+       "v_mad_co_u64_u32 v[12:13], null, ttmp9, s4, v[0:1]         // 00000037ADBC: D6FE7C0C 04000875",
+       "v_mad_co_u64_u32 v[9:10], null, v18, s26, 0                // 00000037AF14: D6FE7C09 02003512",
+       "v_mad_co_u64_u32 v[14:15], null, v19, s2, 0                // 00000037AF1C: D6FE7C0E 02000513",
+       "v_mad_co_u64_u32 v[20:21], null, v19, s26, 0               // 00000037AF24: D6FE7C14 02003513",
+       "v_mad_co_u64_u32 v[9:10], null, s8, v0, 0                  // 00000037AF7C: D6FE7C09 02020008",
+       "v_mad_co_u64_u32 v[10:11], null, s8, v14, v[10:11]         // 00000037AF84: D6FE7C0A 042A1C08",
+       "v_mad_co_u64_u32 v[9:10], null, v20, s3, 0                 // 00000037B0F0: D6FE7C09 02000714",
+       "v_mad_co_u64_u32 v[10:11], null, v21, s3, v[10:11]         // 00000037B104: D6FE7C0A 04280715"
+      ]
+     },
+     "first_instructions": [
+      "v_mov_b32_e32 v9, 0                                        // 00000037AD00: 7E120280",
+      "s_clause 0x1                                               // 00000037AD04: BF850001",
+      "s_load_b32 s4, s[0:1], 0x8c                                // 00000037AD08: F4000100 F800008C",
+      "s_load_b64 s[2:3], s[0:1], 0x68                            // 00000037AD10: F4002080 F8000068"
+     ],
+     "code_object": "lib/hipblaslt/library/gfx1201/Kernels.so-000-gfx1201.hsaco",
+     "code_object_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c",
+     "elf_sha256": "74890402572205ab8a0a944998a8d03694969bd73c3541ffb7f43bd1c8cf363c"
+    }
+   ]
+  },
+  "__amd_rocclr_copyBuffer": {
+   "status": "MISSING",
+   "definitions": []
+  },
+  "__amd_rocclr_fillBufferUnAligned": {
+   "status": "MISSING",
+   "definitions": []
+  }
+ }
+}

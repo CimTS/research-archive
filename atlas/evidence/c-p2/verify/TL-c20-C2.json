@@ -1,0 +1,366 @@
+{
+ "schema": "atlas.x1.verify_c.v1",
+ "run_dir": "verify-C2",
+ "params": {
+  "class": "TL",
+  "n": 1024,
+  "d": 34,
+  "c": 20,
+  "arm": "C2",
+  "k": 17,
+  "seed": 1
+ },
+ "admission": "ADMITTED-S",
+ "config": "PASS",
+ "config_notes": [
+  "rows.txt matches R16"
+ ],
+ "method": "exhaustive-exact",
+ "fre": "PASS",
+ "mie": "N/A",
+ "mie_scope": null,
+ "dre": "N/A",
+ "dre_scope": null,
+ "final_representative": "PASS",
+ "flagged": false,
+ "control": {
+  "type": "positive control (ADMITTED-S)",
+  "required": "FRE PASS"
+ },
+ "verdict": "PASS",
+ "mismatches": {
+  "fre": 0,
+  "mie": 0,
+  "dre": 0,
+  "final_representative": 0
+ },
+ "entries_compared": {
+  "final_exact_rows": 1048576,
+  "steps_total": 0,
+  "mie_applicable": 0
+ },
+ "first_mismatches": {},
+ "freivalds": null,
+ "steps": [
+  {
+   "step": 1,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 20,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 2,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 31,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 3,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 41,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 4,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 52,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 5,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 63,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 6,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 73,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 7,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 84,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 8,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 95,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 9,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 106,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 10,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 117,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 11,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 127,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 12,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 138,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 13,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 148,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 14,
+   "entries": 1048576,
+   "outside_interval": 395462,
+   "max_bits": 159,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 15,
+   "entries": 1048576,
+   "outside_interval": 919663,
+   "max_bits": 170,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 16,
+   "entries": 1048576,
+   "outside_interval": 1048489,
+   "max_bits": 181,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 17,
+   "entries": 1048576,
+   "outside_interval": 1048576,
+   "max_bits": 191,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 18,
+   "entries": 1048576,
+   "outside_interval": 1048489,
+   "max_bits": 181,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 19,
+   "entries": 1048576,
+   "outside_interval": 919663,
+   "max_bits": 170,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 20,
+   "entries": 1048576,
+   "outside_interval": 395462,
+   "max_bits": 159,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 21,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 148,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 22,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 138,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 23,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 127,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 24,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 117,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 25,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 106,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 26,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 95,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 27,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 84,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 28,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 73,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 29,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 63,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 30,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 52,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 31,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 41,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 32,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 31,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 33,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 20,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 34,
+   "entries": 1048576,
+   "outside_interval": 0,
+   "max_bits": 8,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  }
+ ],
+ "P_c": "59079700598002655956659983298716520937586883840",
+ "verifier_sha256": {
+  "verify_c.py": "71b1cd1108323c61d0f1e452d2fa942c64550457512efea7b4c0f6908addbd8d",
+  "xexact.py": "57ac4b2766e5f735cfbff052eac82d9769a4c81cd3514b7b54ff3b06b4d5cda1",
+  "gen.py": "2ef632a1d59e61ae7a05df11a35ea3239d908e7a87df243cb75890983fef5c2b",
+  "certify_tl.py": "e89a68ac05f28716d841cd0aa10cd6fb970b76cc18e7b43a91a6f31e3edeb885"
+ },
+ "cpu_wall_s": 52.95,
+ "certificate": {
+  "status": "CERTIFIED (ADMITTED-S)",
+  "k": 17,
+  "d": 34,
+  "window_min_excess_log2": 24.905002595198283
+ }
+}

@@ -1,0 +1,1048 @@
+{
+ "amendment_sha256": "ed176e2990843a283ead7506d995d39cab9873b01a9ee6972ef36c1344891f5d",
+ "authorization_sha256": "d885d57f401ef94752fee8c97af460d445a95d39eba0370054dae3d0ac5278a4",
+ "calls": [
+  {
+   "A_sha256": "d73e3ba4a0d2d05c059e35b0df83c3c49172538c796f30a45519ff6fefc49108",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 21,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho": "0",
+    "rho_float": 0.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 3.739899266037663e-09
+   },
+   "expected_violation": [],
+   "id": "W1-N20-D21-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3eafffffffffffff",
+    "C_i0_hex": "0x1.fffffffffffffp-21",
+    "C_ij_bits(j>=1)": "406fe00002000000",
+    "C_ij_hex(j>=1)": "0x1.fe00002000000p+7",
+    "sftA_all": -73,
+    "sftB_0": -77,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "d73e3ba4a0d2d05c059e35b0df83c3c49172538c796f30a45519ff6fefc49108",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 21,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho": "0",
+    "rho_float": 0.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 3.739899266037663e-09
+   },
+   "expected_violation": [],
+   "id": "W1-N20-D21-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3eafffffffffffff",
+    "C_i0_hex": "0x1.fffffffffffffp-21",
+    "C_ij_bits(j>=1)": "406fe00002000000",
+    "C_ij_hex(j>=1)": "0x1.fe00002000000p+7",
+    "sftA_all": -73,
+    "sftB_0": -79,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "6f2a9e1c6a116677f8f027d61acfeb942678c1b9be7939678a57baf53df26aff",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 22,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "9007199254740992/9007199254740991",
+    "rho_float": 1.0000000000000002
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 1.8699496365155432e-09
+   },
+   "expected_violation": [
+    "FAITH"
+   ],
+   "id": "W1-N20-D22-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3e9ffffffffffffe",
+    "C_i0_hex": "0x1.ffffffffffffep-22",
+    "C_ij_bits(j>=1)": "406fe00001000000",
+    "C_ij_hex(j>=1)": "0x1.fe00001000000p+7",
+    "sftA_all": -73,
+    "sftB_0": -77,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "6f2a9e1c6a116677f8f027d61acfeb942678c1b9be7939678a57baf53df26aff",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 22,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "9007199254740992/9007199254740991",
+    "rho_float": 1.0000000000000002
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 1.8699496365155432e-09
+   },
+   "expected_violation": [
+    "FAITH"
+   ],
+   "id": "W1-N20-D22-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3e9ffffffffffffe",
+    "C_i0_hex": "0x1.ffffffffffffep-22",
+    "C_ij_bits(j>=1)": "406fe00001000000",
+    "C_ij_hex(j>=1)": "0x1.fe00001000000p+7",
+    "sftA_all": -73,
+    "sftB_0": -79,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "58d0fa42c278f2eb76a1484ee445df48a057b9ccd7d47bd8cf297e4ed25c5b0c",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 23,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "27021597764222976/9007199254740991",
+    "rho_float": 3.0000000000000004
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 9.349748191319495e-10
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N20-D23-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3e8ffffffffffffc",
+    "C_i0_hex": "0x1.ffffffffffffcp-23",
+    "C_ij_bits(j>=1)": "406fe00000800000",
+    "C_ij_hex(j>=1)": "0x1.fe00000800000p+7",
+    "sftA_all": -73,
+    "sftB_0": -77,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "58d0fa42c278f2eb76a1484ee445df48a057b9ccd7d47bd8cf297e4ed25c5b0c",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 23,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "27021597764222976/9007199254740991",
+    "rho_float": 3.0000000000000004
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 9.349748191319495e-10
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N20-D23-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3e8ffffffffffffc",
+    "C_i0_hex": "0x1.ffffffffffffcp-23",
+    "C_ij_bits(j>=1)": "406fe00000800000",
+    "C_ij_hex(j>=1)": "0x1.fe00000800000p+7",
+    "sftA_all": -73,
+    "sftB_0": -79,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "65cd7593777d7ace7fc15509540235b48b2b073599ac81aba70155e5d4cba1d3",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 29,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "2296835809958952960/9007199254740991",
+    "rho_float": 255.00000000000003
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 1.460898156238232e-11
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N20-D29-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3e2fffffffffff00",
+    "C_i0_hex": "0x1.fffffffffff00p-29",
+    "C_ij_bits(j>=1)": "406fe00000020000",
+    "C_ij_hex(j>=1)": "0x1.fe00000020000p+7",
+    "sftA_all": -73,
+    "sftB_0": -77,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "65cd7593777d7ace7fc15509540235b48b2b073599ac81aba70155e5d4cba1d3",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 29,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "2296835809958952960/9007199254740991",
+    "rho_float": 255.00000000000003
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 1.460898156238232e-11
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N20-D29-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3e2fffffffffff00",
+    "C_i0_hex": "0x1.fffffffffff00p-29",
+    "C_ij_bits(j>=1)": "406fe00000020000",
+    "C_ij_hex(j>=1)": "0x1.fe00000020000p+7",
+    "sftA_all": -73,
+    "sftB_0": -79,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "dae9bc8b1ab9ce41deb7c5a1de07a27a0fcba74d68113a80539173ff313e9acb",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 30,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "4602678819172646912/9007199254740991",
+    "rho_float": 511.00000000000006
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 7.304490781244516e-12
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N20-D30-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3e1ffffffffffe00",
+    "C_i0_hex": "0x1.ffffffffffe00p-30",
+    "C_ij_bits(j>=1)": "406fe00000010000",
+    "C_ij_hex(j>=1)": "0x1.fe00000010000p+7",
+    "sftA_all": -73,
+    "sftB_0": -77,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "dae9bc8b1ab9ce41deb7c5a1de07a27a0fcba74d68113a80539173ff313e9acb",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 30,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "4602678819172646912/9007199254740991",
+    "rho_float": 511.00000000000006
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 7.304490781244516e-12
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N20-D30-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3e1ffffffffffe00",
+    "C_i0_hex": "0x1.ffffffffffe00p-30",
+    "C_ij_bits(j>=1)": "406fe00000010000",
+    "C_ij_hex(j>=1)": "0x1.fe00000010000p+7",
+    "sftA_all": -73,
+    "sftB_0": -79,
+    "sftB_rest": -73
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "a43483e743ce85eee32179e8f3166736d6ac8b0ad08daa412618f324b1e7fdd5",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 6,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho": "0",
+    "rho_float": 0.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 0.00012253400318588408
+   },
+   "expected_violation": [],
+   "id": "W1-N16-D6-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3f9fffffffffffff",
+    "C_i0_hex": "0x1.fffffffffffffp-6",
+    "C_ij_bits(j>=1)": "406fe10000000000",
+    "C_ij_hex(j>=1)": "0x1.fe10000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -62,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "a43483e743ce85eee32179e8f3166736d6ac8b0ad08daa412618f324b1e7fdd5",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 6,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho": "0",
+    "rho_float": 0.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 0.00012253400318588408
+   },
+   "expected_violation": [],
+   "id": "W1-N16-D6-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3f9fffffffffffff",
+    "C_i0_hex": "0x1.fffffffffffffp-6",
+    "C_ij_bits(j>=1)": "406fe10000000000",
+    "C_ij_hex(j>=1)": "0x1.fe10000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -64,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "a169b417df6af3efa895f63cc857650b0ff69acc33f54bb2908dbd823afb1c81",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 7,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "9007199254740992/9007199254740991",
+    "rho_float": 1.0000000000000002
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 6.127075546841493e-05
+   },
+   "expected_violation": [
+    "FAITH"
+   ],
+   "id": "W1-N16-D7-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3f8ffffffffffffe",
+    "C_i0_hex": "0x1.ffffffffffffep-7",
+    "C_ij_bits(j>=1)": "406fe08000000000",
+    "C_ij_hex(j>=1)": "0x1.fe08000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -62,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "a169b417df6af3efa895f63cc857650b0ff69acc33f54bb2908dbd823afb1c81",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 7,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "9007199254740992/9007199254740991",
+    "rho_float": 1.0000000000000002
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 6.127075546841493e-05
+   },
+   "expected_violation": [
+    "FAITH"
+   ],
+   "id": "W1-N16-D7-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3f8ffffffffffffe",
+    "C_i0_hex": "0x1.ffffffffffffep-7",
+    "C_ij_bits(j>=1)": "406fe08000000000",
+    "C_ij_hex(j>=1)": "0x1.fe08000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -64,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "d28c2819e751ae4b89ad3fe2ba110533df4e959f0b3bc805347935deaed8a4ec",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 8,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "27021597764222976/9007199254740991",
+    "rho_float": 3.0000000000000004
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 3.063631628932937e-05
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N16-D8-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3f7ffffffffffffc",
+    "C_i0_hex": "0x1.ffffffffffffcp-8",
+    "C_ij_bits(j>=1)": "406fe04000000000",
+    "C_ij_hex(j>=1)": "0x1.fe04000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -62,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "d28c2819e751ae4b89ad3fe2ba110533df4e959f0b3bc805347935deaed8a4ec",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 8,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "27021597764222976/9007199254740991",
+    "rho_float": 3.0000000000000004
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 3.063631628932937e-05
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N16-D8-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3f7ffffffffffffc",
+    "C_i0_hex": "0x1.ffffffffffffcp-8",
+    "C_ij_bits(j>=1)": "406fe04000000000",
+    "C_ij_hex(j>=1)": "0x1.fe04000000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -64,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "4574dd03f04bab4f6cd062c6b8db884f95723bad70be3045480b36c33506bba4",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 14,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "2296835809958952960/9007199254740991",
+    "rho_float": 255.00000000000003
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 4.787068786827519e-07
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N16-D14-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3f1fffffffffff00",
+    "C_i0_hex": "0x1.fffffffffff00p-14",
+    "C_ij_bits(j>=1)": "406fe00100000000",
+    "C_ij_hex(j>=1)": "0x1.fe00100000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -62,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "4574dd03f04bab4f6cd062c6b8db884f95723bad70be3045480b36c33506bba4",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 14,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho": "2296835809958952960/9007199254740991",
+    "rho_float": 255.00000000000003
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 4.787068786827519e-07
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2"
+   ],
+   "id": "W1-N16-D14-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3f1fffffffffff00",
+    "C_i0_hex": "0x1.fffffffffff00p-14",
+    "C_ij_bits(j>=1)": "406fe00100000000",
+    "C_ij_hex(j>=1)": "0x1.fe00100000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -64,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "1e4865ea7449d3ec2042a34d39fe41921b20b4d573a59cfd26fdd0e4804df929",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 15,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "4602678819172646912/9007199254740991",
+    "rho_float": 511.00000000000006
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 2.393534966314586e-07
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N16-D15-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3f0ffffffffffe00",
+    "C_i0_hex": "0x1.ffffffffffe00p-15",
+    "C_ij_bits(j>=1)": "406fe00080000000",
+    "C_ij_hex(j>=1)": "0x1.fe00080000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -62,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "1e4865ea7449d3ec2042a34d39fe41921b20b4d573a59cfd26fdd0e4804df929",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 15,
+   "N": 16,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "4602678819172646912/9007199254740991",
+    "rho_float": 511.00000000000006
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 2.393534966314586e-07
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N16-D15-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3f0ffffffffffe00",
+    "C_i0_hex": "0x1.ffffffffffe00p-15",
+    "C_ij_bits(j>=1)": "406fe00080000000",
+    "C_ij_hex(j>=1)": "0x1.fe00080000000p+7",
+    "sftA_all": -58,
+    "sftB_0": -64,
+    "sftB_rest": -58
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "6bafb5320f5616359eae43d5e25fb1edd96d6144bd6499b741c5c655bb1a3a94",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 0,
+   "N": 12,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "9214364837600034816/9007199254740991",
+    "rho_float": 1023.0000000000001
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho_float": 7.961089494163424
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N12-D0-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "3ffffffffffffc00",
+    "C_i0_hex": "0x1.ffffffffffc00p+0",
+    "C_ij_bits(j>=1)": "40700ffffffffffc",
+    "C_ij_hex(j>=1)": "0x1.00ffffffffffcp+8",
+    "sftA_all": -42,
+    "sftB_0": -46,
+    "sftB_rest": -42
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "6bafb5320f5616359eae43d5e25fb1edd96d6144bd6499b741c5c655bb1a3a94",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 0,
+   "N": 12,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "9214364837600034816/9007199254740991",
+    "rho_float": 1023.0000000000001
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": false,
+    "CWG": true,
+    "FAITH": false,
+    "rho_float": 7.961089494163424
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N12-D0-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "3ffffffffffffc00",
+    "C_i0_hex": "0x1.ffffffffffc00p+0",
+    "C_ij_bits(j>=1)": "40700ffffffffffc",
+    "C_ij_hex(j>=1)": "0x1.00ffffffffffcp+8",
+    "sftA_all": -42,
+    "sftB_0": -46,
+    "sftB_rest": -42
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "3f4fdc990fc53260f3d03a4ba7caa467cee08cc4daad45ccee53b4e85eae1d11",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 52,
+   "N": 12,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "9007199254740992",
+    "rho_float": 9007199254740992.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 0.01568627450980392
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N12-D52-fast",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "fast",
+   "predicted": {
+    "C_i0_bits": "0000000000000000",
+    "C_i0_hex": "0x0.0p+0",
+    "C_ij_bits(j>=1)": "406fe00000000000",
+    "C_ij_hex(j>=1)": "0x1.fe00000000000p+7",
+    "sftA_all": -42,
+    "sftB_0": -46,
+    "sftB_rest": -42
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "3f4fdc990fc53260f3d03a4ba7caa467cee08cc4daad45ccee53b4e85eae1d11",
+   "B_sha256": "38147739097eff890ed172eddfb30426d16d41f599e15b3d1febea79107fd2d2",
+   "D": 52,
+   "N": 12,
+   "alpha": 1,
+   "beta": 0,
+   "class": "W1",
+   "expected_contracts_col0": {
+    "CW2": false,
+    "CWG": false,
+    "FAITH": false,
+    "rho": "9007199254740992",
+    "rho_float": 9007199254740992.0
+   },
+   "expected_contracts_cols_ge1": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true,
+    "rho_float": 0.01568627450980392
+   },
+   "expected_violation": [
+    "FAITH",
+    "CW2",
+    "CWG"
+   ],
+   "id": "W1-N12-D52-accu",
+   "input": "A[i][l] = 1 (l < 255), A[i][255] = a* = (2^53-1) 2^(-D-52); B[l][0] = [l = 255]; B[l][j>=1] = 1. C(i,0) = a*, C(i,j>=1) = 255 + a*",
+   "mode": "accurate",
+   "predicted": {
+    "C_i0_bits": "0000000000000000",
+    "C_i0_hex": "0x0.0p+0",
+    "C_ij_bits(j>=1)": "406fe00000000000",
+    "C_ij_hex(j>=1)": "0x1.fe00000000000p+7",
+    "sftA_all": -42,
+    "sftB_0": -49,
+    "sftB_rest": -42
+   },
+   "prediction_source": "independent review, bit-exact model of pinned GEMMul8 (trackB-review/model/predict_hw.py)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "e54de9610da15460bd7e5326dc93e8096e01a3ac178e2b99ea608b5f33c110ce",
+   "B_sha256": "067765a3f33127b406ce0debdeb9d8c84772857d464439375dc3441bcb508e0f",
+   "D": null,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "PC",
+   "expected_contracts": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true
+   },
+   "expected_violation": [],
+   "id": "PC-N20-fast",
+   "input": "A[i][l] = s*(2^52+f)*2^(e-52): f = UNI(1,4000,i,l,0,2^26-1)*2^26 + UNI(1,4003,i,l,0,2^26-1), e = UNI(1,4001,i,l,-10,10), s = -1 iff UNI(1,4002,i,l,0,1) = 1; B[l][j] likewise with streams 4010, 4013, 4011, 4012. Row/column exponent spread <= 20; all entries normal (D3).",
+   "mode": "fast",
+   "predicted": {
+    "C": "RN(C) in every entry (positive claim, review row 4: correctly rounded when spread <= sigma - 52 = 21)",
+    "expected_file_sha256": "3d37afdd9be73bca3c9ccaa3c49ca6a11f7be952a09facdb7aa9fe972f220ba4"
+   },
+   "prediction_source": "positive claim of the review (proof); RN(C) from tools/exact_pc.py (two independent exact methods)",
+   "shape": "256x256x256"
+  },
+  {
+   "A_sha256": "e54de9610da15460bd7e5326dc93e8096e01a3ac178e2b99ea608b5f33c110ce",
+   "B_sha256": "067765a3f33127b406ce0debdeb9d8c84772857d464439375dc3441bcb508e0f",
+   "D": null,
+   "N": 20,
+   "alpha": 1,
+   "beta": 0,
+   "class": "PC",
+   "expected_contracts": {
+    "CW2": true,
+    "CWG": true,
+    "FAITH": true
+   },
+   "expected_violation": [],
+   "id": "PC-N20-accu",
+   "input": "A[i][l] = s*(2^52+f)*2^(e-52): f = UNI(1,4000,i,l,0,2^26-1)*2^26 + UNI(1,4003,i,l,0,2^26-1), e = UNI(1,4001,i,l,-10,10), s = -1 iff UNI(1,4002,i,l,0,1) = 1; B[l][j] likewise with streams 4010, 4013, 4011, 4012. Row/column exponent spread <= 20; all entries normal (D3).",
+   "mode": "accurate",
+   "predicted": {
+    "C": "RN(C) in every entry (positive claim, review row 4: correctly rounded when spread <= sigma - 52 = 21)",
+    "expected_file_sha256": "3d37afdd9be73bca3c9ccaa3c49ca6a11f7be952a09facdb7aa9fe972f220ba4"
+   },
+   "prediction_source": "positive claim of the review (proof); RN(C) from tools/exact_pc.py (two independent exact methods)",
+   "shape": "256x256x256"
+  }
+ ],
+ "classification": {
+  "implementation-defect": "the device output differs from the bit-exact model of the pinned source, with consistent, finite, deterministic outputs",
+  "mathematical-contract-violation": "the device output equals the prediction and the prediction violates the contract",
+  "unexpected-hardware-behaviour": "nonfinite outputs, rows that should be identical but differ, workspace or runtime errors, or identity/exclusivity faults"
+ },
+ "decision_rule": [
+  "MATCH: every output bit and every stored shift equals the prediction -> the device implements the analysed algorithm on this path",
+  "SHIFT-OFF-BY-ONE-CONSISTENT: shifts differ by +-1 but outputs follow the closed form with the observed shift -> analysis right, constants move by one spread value",
+  "DISCREPANCY: anything else -> implementation discrepancy; investigate before any comparison"
+ ],
+ "frozen_at": "2026-12-06T03:42:53.148293+00:00",
+ "gemmul8": {
+  "library": "Q0B stage gemmul8/normal/lib/libgemmul8.so (Q0B manifest)",
+  "revision": "d8d390125964c7f1c60d5f1e0e5d9656e5614852",
+  "settings": "Backend INT8, op N/N, alpha 1, beta 0 (C pre-zeroed), set_memory_saving(false) asserted, workA = workB = nullptr, all skip flags false"
+ },
+ "reference_model_files": {
+  "reference-model/SHA256SUMS": "f565dde11e4a0ccb1bfac53467fe8d234a3814a5360afcea2d94e6c564b376af",
+  "reference-model/TRACKB-INDEPENDENT-REVIEW.md": "7aadd1e4df530c5374b7d1c0963aa414ee4922ef487508f26a75adeef8e5bc30",
+  "reference-model/TRACKB-INDEPENDENT-REVIEW.sha256": "c6a9635a40e9adc7da2b96d47849f2208e82aa6bacf26a5568c3a29b98818b1c",
+  "reference-model/model/check_bitspan.py": "bb750a3116e94257dd4b00911adf99e4ba1801481a5597741a1ca235599ac474",
+  "reference-model/model/check_claims.py": "f35b3e5013fdc9ad226e67e2cfdcbd927161cab7f5a9d6f26fde7be31f25ad91",
+  "reference-model/model/check_claims_lib.py": "93c3e6b38df8b8b2442c97afee65edbda3e19de3969240dca257799be25f9376",
+  "reference-model/model/check_native.py": "f07edc153bae7a0c9823bb64c45c19fc1af6b26d0c870115311100ed4d27e6ba",
+  "reference-model/model/g8model.py": "5de25a1ef7f973cd83c1aeaecc2927276705ba3bd2a5f438bcc119c75165b3fc",
+  "reference-model/model/predict_hw.py": "c4de8988f15bf0d058f5d842f734ba734d6604073e6f2e2863011e50bea064d9",
+  "reference-model/model/test_model.py": "e3a353af60fbb46ca2d55f791afc0618408464a161a8b6e61193885bc028197f",
+  "reference-model/out_check_bitspan.txt": "0d4dd7bb18fbd33e033594b4a85d878670798e02a7bf90af2e5b3d24d0f81519",
+  "reference-model/out_check_claims.txt": "978ad8379986895099c4cc5937458b1986df45982e1f1676394fbd2b0c9f23c2",
+  "reference-model/out_check_native.txt": "219cdeb480b274bb438b160dff5638d7ba74f74ef43fb42fb5c23de60a3368bd",
+  "reference-model/out_predict_hw.txt": "bd6c13a48f6861e331246cd70e84bd633701008ddf96ec41da47653e88433ae3",
+  "reference-model/out_test_model.txt": "93c3cad0ca799da8410c5b54a7c3e216f1dccfeac1b6815dc486a7837645cacd"
+ },
+ "review_sha256": "7aadd1e4df530c5374b7d1c0963aa414ee4922ef487508f26a75adeef8e5bc30",
+ "schema": "atlas.trackB.witness-freeze.v1",
+ "tools": {
+  "compare.py": "20aed5916f9e4c8cab348bafe9660ee1ebca6220923ae1a6b023e298ffc98dbb",
+  "contracts.py": "dc3e64cd4a2bdfb64205d177d92a534a2f589e42a1ece826efdc1cb3844e9ead",
+  "exact_pc.py": "13b838edfa05e6769ebaa96a37a02f807d4f2ffa1a4b4520fc721137a7a1a236",
+  "make_freeze.py": "2069fd540c642fb676074f595556c00087b4ac9a5681fadfeb748db5e86d1505",
+  "wcommon.py": "743768fb2bd7214359bbd9f2045d0b0987ca7c9303a30203b3174bf7a48cbb79"
+ }
+}

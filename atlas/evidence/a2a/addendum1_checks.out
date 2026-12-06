@@ -1,0 +1,324 @@
+
+==============================================================================
+T0  Identity of the original report; timing and energy arithmetic
+==============================================================================
+[ok] T0 original A2A-report.md sha256 unchanged (equals the EVIDENCE-MANIFEST entry) :: e227fec5e80376e0b82b1a48e540de79d9a53f23b02447a2e3e9e341c4af488f
+[ok] T0 original report has 687 lines :: 688 split items
+   line 610: - **Wall time:** about 2026-12-05 21:10 → 21:40 (UTC) for the main thread, about 30 minutes. Two parallel paper-reading agents ran inside that window for about 2–3 minutes each.
+[ok] T0 harness run time 1,104,856 ms = 18 min 24.856 s = 18.41 min (not 'about 30 minutes')
+   21:10:44 + 1104.856 s = 21:29:08.856 UTC; manifest written 21:28:24
+[ok] T0 21:10:44 + run time ends before 21:30, consistent with the hand-back 21:10-21:28 and the 21:28:24 manifest
+   line 605: | Energy | ≤ 300 W TBP × 4 h ≈ 1.2 kWh upper bound |
+   line 642: - ≤ 4 GPU-hours, ≤ 1.5 kWh, ≤ 8 CPU cores, ≤ 16 GB host RAM, ≤ 26 GB VRAM peak;
+[ok] T0 300 W x 4 h = 1.2 kWh (section 8) but section 9 requests 1.5 kWh: internal inconsistency
+
+==============================================================================
+T1  Full-range INT8 chain bounds (Y = X*M1*...*Md, d GEMMs, d+1 INT8 factors per path)
+==============================================================================
+   line 572: - A chain of d products of n×n INT8 matrices has |Y| ≤ (127n)^d · 127 in the worst case. So log2 B_d ≈ d·(7+log2 n) + 7, and the depth before reconstruction or rescaling is forced is roughly d_max ≈ (log2(P/2) − 7)/(7 + log2 n).
+[ok] T1 exhaustive: products of 1 factors in [-128,127] span exactly (-128, 127)
+[ok] T1 exhaustive: products of 2 factors in [-128,127] span exactly (-16256, 16384)
+[ok] T1 exhaustive: products of 3 factors in [-4,3] span exactly (-64, 48)
+[ok] T1 exhaustive: products of 4 factors in [-4,3] span exactly (-192, 256)
+[ok] T1 exhaustive: products of 5 factors in [-4,3] span exactly (-1024, 768)
+[ok] T1 exhaustive: products of 6 factors in [-2,1] span exactly (-32, 64)
+[ok] T1 exhaustive chain extremes, alphabet [-2,1], n=2, d=1: entry range = (-4, 8)
+[ok] T1 exhaustive chain extremes, alphabet [-2,1], n=1, d=3: entry range = (-8, 16)
+[ok] T1 exhaustive chain extremes, alphabet [-4,3], n=1, d=2: entry range = (-64, 48)
+[ok] T1 n=1 d=0: all -128 gives -128 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=1 d=0: original bound (127n)^d*127 = 127 is EXCEEDED by |-128|
+[ok] T1 n=1 d=1: all -128 gives 16384 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=1 d=1: original bound (127n)^d*127 = 16129 is EXCEEDED by |16384|
+[ok] T1 n=1 d=2: all -128 gives -2097152 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=1 d=2: original bound (127n)^d*127 = 2048383 is EXCEEDED by |-2097152|
+[ok] T1 n=1 d=3: all -128 gives 268435456 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=1 d=3: original bound (127n)^d*127 = 260144641 is EXCEEDED by |268435456|
+[ok] T1 n=1 d=4: all -128 gives -34359738368 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=1 d=4: original bound (127n)^d*127 = 33038369407 is EXCEEDED by |-34359738368|
+[ok] T1 n=2 d=0: all -128 gives -128 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=2 d=0: original bound (127n)^d*127 = 127 is EXCEEDED by |-128|
+[ok] T1 n=2 d=1: all -128 gives 32768 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=2 d=1: original bound (127n)^d*127 = 32258 is EXCEEDED by |32768|
+[ok] T1 n=2 d=2: all -128 gives -8388608 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=2 d=2: original bound (127n)^d*127 = 8193532 is EXCEEDED by |-8388608|
+[ok] T1 n=2 d=3: all -128 gives 2147483648 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=2 d=3: original bound (127n)^d*127 = 2081157128 is EXCEEDED by |2147483648|
+[ok] T1 n=2 d=4: all -128 gives -549755813888 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=2 d=4: original bound (127n)^d*127 = 528613910512 is EXCEEDED by |-549755813888|
+[ok] T1 n=3 d=0: all -128 gives -128 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=3 d=0: original bound (127n)^d*127 = 127 is EXCEEDED by |-128|
+[ok] T1 n=3 d=1: all -128 gives 49152 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=3 d=1: original bound (127n)^d*127 = 48387 is EXCEEDED by |49152|
+[ok] T1 n=3 d=2: all -128 gives -18874368 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=3 d=2: original bound (127n)^d*127 = 18435447 is EXCEEDED by |-18874368|
+[ok] T1 n=3 d=3: all -128 gives 7247757312 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=3 d=3: original bound (127n)^d*127 = 7023905307 is EXCEEDED by |7247757312|
+[ok] T1 n=3 d=4: all -128 gives -2783138807808 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=3 d=4: original bound (127n)^d*127 = 2676107921967 is EXCEEDED by |-2783138807808|
+[ok] T1 n=5 d=0: all -128 gives -128 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=5 d=0: original bound (127n)^d*127 = 127 is EXCEEDED by |-128|
+[ok] T1 n=5 d=1: all -128 gives 81920 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=5 d=1: original bound (127n)^d*127 = 80645 is EXCEEDED by |81920|
+[ok] T1 n=5 d=2: all -128 gives -52428800 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=5 d=2: original bound (127n)^d*127 = 51209575 is EXCEEDED by |-52428800|
+[ok] T1 n=5 d=3: all -128 gives 33554432000 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign +; X=127, M=-128 attains the other end
+[ok] T1 n=5 d=3: original bound (127n)^d*127 = 32518080125 is EXCEEDED by |33554432000|
+[ok] T1 n=5 d=4: all -128 gives -21474836480000 = (-128)^(d+1) n^d; |Y|max = 128^(d+1) n^d attained with sign -; X=127, M=-128 attains the other end
+[ok] T1 n=5 d=4: original bound (127n)^d*127 = 20648980879375 is EXCEEDED by |-21474836480000|
+   Exact attainable interval of every entry of Y (full-range INT8):
+     d odd  (d+1 even): [-127*128^d*n^d, +128^(d+1)*n^d]   (max magnitude attained on the + side)
+     d even (d+1 odd) : [-128^(d+1)*n^d, +127*128^d*n^d]   (max magnitude attained on the - side)
+   127 is the right constant only for operands restricted to [-127,127] (e.g. centered residues of odd
+   moduli <= 255, |r| <= 127); modulus 256 stored centered in int8 admits -128.
+
+   d_max = largest number of GEMMs d such that every entry of Y is uniquely decodable (exact integers).
+   columns: sym128 = |Y|<=floor((P-1)/2) | mrc = [-P/2,P/2-1] | crt = (-P/2,P/2] | asym = size<=P | sym127 = original bound | formula = floor((log2(P/2)-7)/(7+log2 n))
+
+   first 8 GEMMul8 moduli, log2 P = 63.575
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |      7    7    7    7 |      7       -
+        2 |      6    6    6    6 |      6       6
+        8 |      5    5    5    5 |      5       5
+       16 |      5    5    5    5 |      5       5
+       64 |      4    4    4    4 |      4       4
+      256 |      3    3    3    3 |      3       3
+     1024 |      3    3    3    3 |      3       3
+     4096 |      2    2    2    2 |      2       2
+     8192 |      2    2    2    2 |      2       2
+    16384 |      2    2    2    2 |      2       2
+
+   first 10 GEMMul8 moduli, log2 P = 79.241
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     10   10   10   10 |     10       -
+        2 |      8    8    8    8 |      8       8
+        8 |      7    7    7    7 |      7       7
+       16 |      6    6    6    6 |      6       6
+       64 |      5    5    5    5 |      5       5
+      256 |      4    4    4    4 |      4       4
+     1024 |      4    4    4    4 |      4       4
+     4096 |      3    3    3    3 |      3       3
+     8192 |      3    3    3    3 |      3       3
+    16384 |      3    3    3    3 |      3       3
+
+   first 12 GEMMul8 moduli, log2 P = 94.803
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     12   12   12   12 |     12       -
+        2 |     10   10   10   10 |     10      10
+        8 |      8    8    8    8 |      8       8
+       16 |      7    7    7    7 |      7       7
+       64 |      6    6    6    6 |      6       6
+      256 |      5    5    5    5 |      5       5
+     1024 |      5    5    5    5 |      5       5
+     4096 |      4    4    4    4 |      4       4
+     8192 |      4    4    4    4 |      4       4
+    16384 |      4    4    4    4 |      4       4
+
+   first 14 GEMMul8 moduli, log2 P = 110.161
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     14   14   14   14 |     14       -
+        2 |     12   12   12   12 |     12      12
+        8 |     10   10   10   10 |     10      10
+       16 |      9    9    9    9 |      9       9
+       64 |      7    7    7    7 |      7       7
+      256 |      6    6    6    6 |      6       6
+     1024 |      6    6    6    6 |      6       6
+     4096 |      5    5    5    5 |      5       5
+     8192 |      5    5    5    5 |      5       5
+    16384 |      4    4    4    4 |      4       4
+
+   first 15 GEMMul8 moduli, log2 P = 117.783
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     15   15   15   15 |     15       -
+        2 |     13   13   13   13 |     13      13
+        8 |     10   10   10   10 |     10      10
+       16 |      9    9    9    9 |      9       9
+       64 |      8    8    8    8 |      8       8
+      256 |      7    7    7    7 |      7       7
+     1024 |      6    6    6    6 |      6       6
+     4096 |      5    5    5    5 |      5       5
+     8192 |      5    5    5    5 |      5       5
+    16384 |      5    5    5    5 |      5       5
+
+   first 16 GEMMul8 moduli, log2 P = 125.376
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     16   16   16   16 |     16       -
+        2 |     14   14   14   14 |     14      14
+        8 |     11   11   11   11 |     11      11
+       16 |     10   10   10   10 |     10      10
+       64 |      9    9    9    9 |      9       9
+      256 |      7    7    7    7 |      7       7
+     1024 |      6    6    6    6 |      6       6
+     4096 |      6    6    6    6 |      6       6
+     8192 |      5    5    5    5 |      5       5
+    16384 |      5    5    5    5 |      5       5
+
+   first 18 GEMMul8 moduli, log2 P = 140.453
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     18   18   18   18 |     18       -
+        2 |     16   16   16   16 |     16      16
+        8 |     13   13   13   13 |     13      13
+       16 |     12   12   12   12 |     12      12
+       64 |     10   10   10   10 |     10      10
+      256 |      8    8    8    8 |      8       8
+     1024 |      7    7    7    7 |      7       7
+     4096 |      6    6    6    6 |      6       6
+     8192 |      6    6    6    6 |      6       6
+    16384 |      6    6    6    6 |      6       6
+
+   first 19 GEMMul8 moduli, log2 P = 147.937
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     19   19   19   19 |     20       -
+        2 |     17   17   17   17 |     17      17
+        8 |     13   13   13   13 |     14      13
+       16 |     12   12   12   12 |     12      12
+       64 |     10   10   10   10 |     10      10
+      256 |      9    9    9    9 |      9       9
+     1024 |      8    8    8    8 |      8       8
+     4096 |      7    7    7    7 |      7       7
+     8192 |      6    6    6    6 |      7       6
+    16384 |      6    6    6    6 |      6       6
+
+   first 20 GEMMul8 moduli, log2 P = 155.371
+        n | sym128  mrc  crt asym | sym127 formula
+        1 |     21   21   21   21 |     21       -
+        2 |     18   18   18   18 |     18      18
+        8 |     14   14   14   14 |     14      14
+       16 |     13   13   13   13 |     13      13
+       64 |     11   11   11   11 |     11      11
+      256 |      9    9    9    9 |      9       9
+     1024 |      8    8    8    8 |      8       8
+     4096 |      7    7    7    7 |      7       7
+     8192 |      7    7    7    7 |      7       7
+    16384 |      7    7    7    7 |      7       7
+[ok] T1 d_max ordering sym128 <= {mrc, crt} <= asym, and asym gains at most one GEMM, for every table entry
+
+   Tabulated (k, n, d_max with 127, d_max with 128) where the original's 127 bound overstates the depth:
+     (19, 1, 20, 19)
+     (19, 8, 14, 13)
+     (19, 8192, 7, 6)
+   Wider search k=2..20, n=1..4999 and n=2^13..2^19: 308 (k, n) pairs where 127 gives one GEMM too many;
+   examples: (2, 2, 1, 0), (3, 2, 2, 1), (3, 505, 1, 0), (3, 506, 1, 0), (3, 507, 1, 0), (3, 508, 1, 0), ..., (19, 1, 20, 19), (19, 8, 14, 13), (19, 53, 11, 10), (19, 128, 10, 9), (19, 375, 9, 8), (19, 376, 9, 8), (19, 377, 9, 8), (19, 1441, 8, 7), (19, 1442, 8, 7), (19, 1443, 8, 7), (19, 1444, 8, 7), (19, 1445, 8, 7), (19, 1446, 8, 7), (19, 1447, 8, 7), (19, 1448, 8, 7), (19, 1449, 8, 7), (19, 1450, 8, 7), (19, 1451, 8, 7), (19, 1452, 8, 7), (19, 1453, 8, 7), (19, 8192, 7, 6)
+[ok] T1 the 127 bound overstates d_max by exactly one GEMM in some cases and never by more; tabulated example k=19: n=8 -> 127 gives 14, exact full-range 13; n=8192 -> 127 gives 7, exact 6 :: 308 pairs
+   original approximation formula vs exact sym128 in the tables: 0 mismatches []
+[ok] T1 report line 573: c=20, n=1024 -> d_max = 8 (confirmed, every convention)
+[ok] T1 report line 574: c=20, n=8 -> d_max = 14, not 'about 15' (15 fails in every convention, also with 127)
+   line 574: - For n=8: about 15.
+
+   Sweep: every line of the original report containing '127', classified
+     line  26: correct: maximum of two signed int8 digits (positive side)
+     line  93: correct: operand pair attaining the K=23 collision
+     line 141: correct: full signed INT8 range with product range [-16256, 16384]
+     line 142: correct: centered residues of odd moduli <= 255
+     line 151: correct: centered residues (2609.27831's case)
+     line 154: 127 correct (carried residue of an odd modulus); the printed sum is wrong, see T4
+     line 155: correct
+     line 159: correct: residues mod 255 of 2^31 and -2^31
+     line 182: correct: Karatsuba middle-operand range
+     line 239: correct: centered residues
+     line 474: no INT8 content (the digit string is part of a paper line number)
+     line 488: no INT8 content (the digit string is part of a paper line number)
+     line 572: WRONG for full-range INT8 operands: must be (128n)^d*128; see T1
+[ok] T1 sweep: every '127' line classified; only line 572 needs 128 :: lines [26, 93, 141, 142, 151, 154, 155, 159, 182, 239, 474, 488, 572]
+[ok] T1 S9 prototype operands are drawn from [-127,127] (randint(-127,127), choice((-127,127))), never -128 :: see scripts/atlas_bounds_check.py S9; the prototype never exercised -128
+
+==============================================================================
+T2  Pure ring chains: only the FINAL value must lie in the decoding interval
+==============================================================================
+   line 53: - A minimal **exact-integer** residue chain tests the core deferred-reconstruction hypothesis with no floating point. My CPU prototype shows exactness, the silent-overflow failure mode, and that exact
+   line 221: **Exact-integer residue chain (S9, CPU).** Basis: the first 8 GEMMul8 moduli, log2 P = 63.58. INT8 matrices, INT32 accumulation with wrap modelled, and centered re-reduction after every product.
+   line 222: - **Depths 2–4:** a single final CRT reproduces the exact big-integer chain.
+   line 223: - **When the final magnitude exceeds P/2 (depth 8 here):** reconstruction is **silently wrong**; nothing signals the error.
+   line 224: - **Intermediates may exceed P:** a unimodular pair with intermediate 7·2^70 ≫ P still returns the exact final vector. This illustrates the audit's §5: only the final interval must be unique when noth
+   line 462: - Required: an exact match with the big-integer chain whenever 2·max|Y| < P. The planner must *reject* configurations with 2·B_d ≥ P, where B_d is the a-priori bound ∏ (row-sum norms) · max|X|, becaus
+   line 581: - My CPU prototype (S9) demonstrates the full logic: persistent residues, exact single CRT, silent failure past P, exact centered Garner base extension, and exact rescaling.
+[ok] T2 INT8 unimodular chain (40 x U then 40 x U^-1, all entries INT8), basis [256, 255] (P=65280): peak intermediate 1875875483507023973 = 2^60.7 exceeds P/2 by 2^45.7; final recovered exactly
+[ok] T2 contrast: forward-only chain, final value outside the interval: every out-of-interval entry decodes to a wrong value that is still inside the interval (silent), and congruent mod P
+[ok] T2 full-range chain X*J(-128)^8 (peak |entry| = 2^77.0 vs P/2 = 2^62.6 for the first 8 moduli), then *D and +X (add/subtract): final == X recovered exactly
+[ok] T2 exact-integer C1 (decode to an exact integer after every GEMM, re-reduce) on the same unimodular chain: 65 intermediate decodes are wrong integers, yet the final is exact (decoded values stay congruent mod P)
+   => For additions and multiplications only, intermediates may exceed or wrap the interval with no harm.
+      A silent wrong answer occurs exactly when the FINAL value (or a value that is materialised, rounded,
+      compared or base-extended - see T3) lies outside the decoding interval.
+
+==============================================================================
+T3  Per-point requirements: rescale, base extension, nonlinear operations
+==============================================================================
+[ok] T3 exact-division rescale by a basis modulus q=251: for 4000 true values with |V| up to 1000 P, the residues after RnsDrop equal those of (V - [V]_q)/q of the TRUE V modulo P/q -> no interval requirement at the rescale point
+[ok] T3 base extension (centered Garner, 256 first) from [256, 255] to 253, exhaustive over V in [-P, P]: correct exactly for V in [-P/2, P/2-1] = [-32640, 32639]
+[ok] T3 rescale by q=251 then restore q by base extension from [256, 255, 253]: correct iff the rescaled value lies in [-P'/2, P'/2-1], i.e. iff V in [-P/2-125, P/2-1-125] (an interval of exactly P values)
+[ok] T3 sign: V = P/2+1 (just outside) decodes to a NEGATIVE value; ReLU(decoded) = 0 != V; max(V, 1) decoded = 1
+[ok] T3 no single residue channel determines the sign: each channel has a positive and a negative value with equal residue -> sign/compare/ReLU/max need cross-channel information
+[ok] T3 floor division by D=7 (not a basis divisor, P=65280 not divisible by 7): V and V+P have identical residues but floor(V/7) and floor((V+P)/7) differ mod P -> needs V mod D, i.e. base extension, i.e. V in the interval
+
+==============================================================================
+T4  INT32 accumulator boundary vectors (valid exact cases vs deliberately overflowing negative controls)
+==============================================================================
+   line 141: | signed INT8 [−128,127] | [−16256, 16384] | **131071** (2^17 overflows: 2^17·2^14 = 2^31) |
+   line 154: - With centered residues |r| ≤ 127 this is safe: 127 + 2^17·16129 = 2,113,994,879 ≤ 2^31−1, a margin of 33,423,232.
+   line 524: - Correctness against a CPU reference: exact for i8→i32 including K = 131071/131072 boundary tests, and the §4-B bounds for FP64/FP32.
+
+   vector                                                               exact sum  fits      wrap(2^32)        saturate
+   V1 full-range (-128)(-128), K=131071                                2147467264  True      2147467264      2147467264
+   N1 full-range (-128)(-128), K=131072 [NEG. CONTROL]                 2147483648 False     -2147483648      2147483647
+   V2 mixed (-128)(127), K=131072                                     -2130706432  True     -2130706432     -2130706432
+   V3 mixed (-128)(127), K=132104 = floor(2^31/16256)                 -2147482624  True     -2147482624     -2147482624
+   N2 mixed (-128)(127), K=132105 [NEG. CONTROL]                      -2147498880 False      2147468416     -2147483648
+   V4 centered 127*127, K=133144                                       2147479576  True      2147479576      2147479576
+   N3 centered 127*127, K=133145 [NEG. CONTROL]                        2147495705 False     -2147471591      2147483647
+   V5 centered (-127)(127), K=133144                                  -2147479576  True     -2147479576     -2147479576
+   N4 centered (-127)(127), K=133145 [NEG. CONTROL]                   -2147495705 False      2147471591     -2147483648
+   V6 unsigned 255*255 into int32, K=33025                             2147450625  True      2147450625      2147450625
+   N5 unsigned 255*255 into int32, K=33026 [NEG. CONTROL]              2147515650 False     -2147451646      2147483647
+   V7 GEMMul8 later block: carried +127, then 2^17 x 127*127           2114060415  True      2114060415      2114060415
+   V8 GEMMul8 later block: carried -127, then 2^17 x (-127)(127)      -2114060415  True     -2114060415     -2114060415
+   N6 2^17 block with full-range (-128)(-128) [NEG. CONTROL]           2147483648 False     -2147483648      2147483647
+   D1 partial overflow, final in range: 2^17 x 16384 then 2^17 x (-16256)        16777216  True        16777216        16777215
+[ok] T4 valid vectors: exact sum and every partial sum fit int32 (wrap and saturate both return the exact value)
+[ok] T4 negative controls exceed int32: wrap and saturate both give a value different from the exact sum
+[ok] T4 full-range K=131072 control: exact 2^31 -> wrap -2^31, saturate 2^31-1
+[ok] T4 negative-side limit for (-128)(127): floor(2^31/16256) = 132104; K=131072 and 132104 valid, 132105 not
+[ok] T4 centered |r|<=127 limit 133144 on both signs; unsigned-into-signed limit 33025
+[ok] T4 discriminating vector D1: partial sum peaks at 2^31 (overflow) but the exact final 16,777,216 fits; wrap returns it exactly (Z/2^32 is a ring), saturation in this order returns 16,777,215
+   With guaranteed two's-complement wrap, the requirement weakens to 'final sum in range' (same ring argument
+   as T2); with saturation every partial sum matters and the result depends on accumulation order. The
+   worst-case safe-K values are unchanged (their partial sums are monotone). Which one the hardware or the
+   library path does is UNVERIFIED until the hardware phase.
+
+   K=131072 control, residues of exact 2^31 / wrapped -2^31 / saturated 2^31-1 per GEMMul8 modulus:
+   256:0/0/255  255:128/127/127  253:167/86/166  251:187/64/186  247:193/54/192  241:128/113/127  239:55/184/54  233:4/229/3  229:195/34/194  227:88/139/87  223:115/108/114  217:2/215/1  211:131/80/130  199:23/176/22  197:44/153/43  193:54/139/53  191:169/22/168  181:98/83/97  179:63/116/62  173:48/125/47
+[ok] T4 wrapped sum is still correct mod 256 (2^31 = -2^31 = 0 mod 256) but saturated is not (255)
+[ok] T4 wrapped sum is wrong mod every odd GEMMul8 modulus (e.g. mod 255: 128 vs 127)
+[ok] T4 127 + 2^17*16129 = 2,114,060,415 (the report's line 154 prints 2,113,994,879, which is 65,536 too small); margin to 2^31-1 = 33,423,232 (the report's margin is right)
+[ok] T4 GEMMul8 HIP mod_small (Barrett with floor(2^32/p) + center_reduced; mod-255 byte-sum path) returns a congruent value with |r| <= (p-1)/2 <= 127 for every odd modulus on 32k boundary-dense and random int32 inputs
+   Note: for p = 256 center_reduced yields [-127, 128] (not [-128,127]); 256 is exempt from K-blocking, so the
+   carried-offset bound only concerns odd moduli. The analytic reason the Barrett path stays centered: the
+   quotient error of floor(2^32/p) is < 1/2 for |a| <= 2^31, so the remainder is in (-p/2, 3p/2).
+
+==============================================================================
+T5  Other re-checks of the original's numbers
+==============================================================================
+   line 462: - Required: an exact match with the big-integer chain whenever 2·max|Y| < P. The planner must *reject* configurations with 2·B_d ≥ P, where B_d is the a-priori bound ∏ (row-sum norms) · max|X|, because overflow is silent (§1.8).
+[ok] T5 line 462: 'prod(row-sum norms) * max|X|' is NOT a valid bound for Y = X*M1*...*Md (right multiplication): counterexample n=4 gives |Y| = 64516 > 16129
+[ok] T5 valid replacements: max|X| * prod ||M_k||_1 (max column sum) or ||X||_inf * prod ||M_k||_inf (row sums of X too)
+[ok] T5 both replacement bounds hold on 300 random full-range INT8 chains
+   (2610.05059 multiplies on the LEFT, A_i x, where max|x| * row-sum norm is valid [P2610.05059 653-656, 719-725].)
+   line 600: | Track A / C device memory | Below 5 GB for n ≤ 8192 |
+[ok] T5 line 600 contradicts the original's own script output: Track A int64 at n=8192 = 1.074 + 4.027 + 1.074 GB = 6.174 GB > 5 GB
+[ok] T5 line 600 Track C was never computed; c=20, n=8192, current+operator residues (int8) plus all-channel int32 products = 8.05 GB > 5 GB (see Q0/scripts/q0_memory_plan.py for the full model)
+   line 642: - ≤ 4 GPU-hours, ≤ 1.5 kWh, ≤ 8 CPU cores, ≤ 16 GB host RAM, ≤ 26 GB VRAM peak;
+[ok] T5 line 642 '<= 26 GB VRAM' vs line 599 rule (>= 20% headroom of 32e9 B -> 25.6e9 B): 26 > 25.6 (minor)
+[ok] T5 actual VRAM per card (inventory) 34,208,743,424 B: 80% = 27,366,994,739 B (floor)
+   line 601: | CPU reference | 0.33–0.43 µs per exact multiply-add (measured on the research host, single core): 512³ ≈ 1 min, 1024³ ≈ 6–8 min, sampled 4096-entry checks at K=4096 ≈ 10 s |
+[ok] T5 line 601: 4096 sampled entries at K=4096 = 1.678e+07 multiply-adds = 5.6-7.2 s (confirmed); the 4 full rows + 4 full columns of line 437 add 44-58 s (uncosted)
+[ok] T5 line 414: an FP64 dot product of int16 values is exact for K <= 2^23 (|partial sums| <= 2^53 are all representable); the report's K < 2^23 is safe but one value conservative
+   line 222/244 depth convention: S9 'depth' counts MATRICES (depth 2 = one GEMM); section 7 d counts GEMMs.
+[ok] T5 S9 'depth-8 chain' = 7 GEMMs in section-7 terms (terminology inconsistency, results unaffected)
+[ok] T5 '99 checks' (line 23) includes 4 check(..., True) labels whose substance is enforced elsewhere (loop asserts at S5/S9, and S3 w=64 minimality) :: atlas_bounds_check.py lines 249, 342, 589, 599
+[ok] T5 confirmed: log2 P = 63.58 (8 moduli, line 221), 117.78 (15, line 571), 155.37 (20, line 571), 140.453 (18, line 120)
+[ok] T5 confirmed: lcm(1..256) has 363 bits, log2 = 362.8278 (line 114)
+[ok] T5 confirmed: K=22 witness 360448 -> -360272; K=23 collision 363088 / -357632 differ by 720720 (lines 91-93)
+[ok] T5 confirmed: safe-K table lines 141-148 (131071, 133144, 33025, 66051, 33286, 33554431, 43826196, 65793)
+[ok] T5 confirmed: 512^3 ~ 1 min, 1024^3 ~ 6-8 min at 0.331-0.432 us per multiply-add (line 601)
+[ok] T5 GEMMul8 table.hpp INT8 real moduli equal the list used here
+[ok] T5 confirmed: 2^(2*log2P) <= (P-1)/2 for N=2..20 (line 212); the smallest margin (~1.5e-7 in log2 units) is about a million times the double-precision error of these log2 values (~1e-13) :: min margin in log2 units = 1.474e-07
+
+ALL 98 CHECKS PASSED. Python 3.14.10. No hardware was used.

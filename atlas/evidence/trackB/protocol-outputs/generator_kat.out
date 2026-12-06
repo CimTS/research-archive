@@ -1,0 +1,55 @@
+KAT 1: H(seed, cls, mat, row, col, stream)
+   H(0, 0, 0, 0, 0, 0) = 0x94a0292e4c3e2ae7
+   H(1000000, 2, 0, 3, 7, 0) = 0x0c211f61691f9ac6
+   H(2000028, 9, 1, 0, 16383, 4) = 0x927dcfc7fc720c6e
+   H(3000007, 250, 2, 5, 9, 2) = 0x7aee0d802eb6667c
+
+KAT 2: generated entries (bit patterns, hex), seed 1000000 and 2000000; K = 9 (odd) for the paired classes
+   pos-d0          seed 1000000: A(0,0) 3ff80800c995c6dc A(1,4) 3ff21e710bf2d10c A(2,8) 3ff55ebf09d95c1b | B(0,0) 3ff1ea5fb67d9f71 B(4,1) 3ff99015ae804d2f B(8,2) 3ff817de2e0b605d
+   pos-d0          seed 2000000: A(0,0) 3ff67ee4e1638f86 A(1,4) 3ff71470aaf83118 A(2,8) 3ff47e8479789556 | B(0,0) 3ff887ee20cf6799 B(4,1) 3ffde0e1cf613c36 B(8,2) 3ff4538db8377862
+   sgn-d0          seed 1000000: A(0,0) bff0ba726de104cc A(1,4) 3fff4aa5b9fd2354 A(2,8) 3ff1b65f93456dfe | B(0,0) bffbfe11a590d9a5 B(4,1) 3ff3041d41a9e150 B(8,2) 3ff58622afe6108b
+   sgn-d0          seed 2000000: A(0,0) 3ffe04053b2bc6dc A(1,4) 3ff079058a06d053 A(2,8) bff9306be903c523 | B(0,0) bff37cd154828ab4 B(4,1) bff4d88cb911599d B(8,2) 3ff497bb12f1062d
+   sgn-d8          seed 1000000: A(0,0) 3ff2630a7a209800 A(1,4) 400653a9a16692f3 A(2,8) bfe997efd42a154c | B(0,0) 40354135014a5805 B(4,1) c03fa17dc1139bf8 B(8,2) c0208b0c35789d93
+   sgn-d8          seed 2000000: A(0,0) bfebf575aeb7bb10 A(1,4) 3fcc56b69ab200bb A(2,8) c01fc1ab41c6ca1a | B(0,0) 3fe5cd641cb50736 B(4,1) c02ce3e01afd8993 B(8,2) bfca5566e309155e
+   sgn-d24         seed 1000000: A(0,0) 3ff61de58d412836 A(1,4) 408797daa3e25173 A(2,8) c05a6c405f8adefb | B(0,0) 4002ab0ad0f2afd2 B(4,1) 3fee6a95ccc16d0f B(8,2) 3f658a782e79dda0
+   sgn-d24         seed 2000000: A(0,0) 3fdfd20fe958f17c A(1,4) bf7c48682ba7595d A(2,8) 408da59f99c01da5 | B(0,0) 3fb131cb2a8d0e98 B(4,1) c0761f1551d9c2f4 B(8,2) c0062b99f68d0114
+   sgn-d52         seed 1000000: A(0,0) 3efb349a855f3643 A(1,4) 3f728b4b46356c2d A(2,8) 418be78aaa454852 | B(0,0) c114452493714188 B(4,1) bf85e0c310e5ba82 B(8,2) bf9c0d6ed20e7118
+   sgn-d52         seed 2000000: A(0,0) bffccc9619c479f9 A(1,4) bfb9057c33658cc8 A(2,8) bef706fc7abb9b5d | B(0,0) be894e9e7aa1fb81 B(4,1) 41026ea2029b1f81 B(8,2) 401ac6516ce0be8e
+   adv-d4          seed 1000000: A(0,0) bfeffffffffffbc3 A(1,4) 400ffffffffffd25 A(2,8) 401ffffffffffa93 | B(0,0) bfeffffffffffaa7 B(4,1) bfdfffffffffff83 B(8,2) 3feffffffffff937
+   adv-d4          seed 2000000: A(0,0) 3feffffffffff85b A(1,4) 3feffffffffffe91 A(2,8) 401ffffffffffd4d | B(0,0) c01ffffffffff89f B(4,1) bfeffffffffff9b5 B(8,2) c00ffffffffffdf1
+   cancel30-d0     seed 1000000: A(0,0) bff97bee4e896d11 A(1,4) 3ff21fb95142ac81 A(2,8) 0000000000000000 | B(0,0) 3ff4a51899fdae06 B(4,1) 3ff6001a4125207b B(8,2) bff8b9b8e4405c0c
+   cancel30-d0     seed 2000000: A(0,0) 3ff3bcd1394f9a48 A(1,4) bffb91affaf8d977 A(2,8) 0000000000000000 | B(0,0) bff2252d8b055a5a B(4,1) bff5f84ef762386f B(8,2) 3fff7b0743fa6e79
+   sparse-d0       seed 1000000: A(0,0) 0000000000000000 A(1,4) 3ff057d5221ff13b A(2,8) 0000000000000000 | B(0,0) 3ff9ffc2aecd5354 B(4,1) bff8aa023145efb8 B(8,2) 0000000000000000
+   sparse-d0       seed 2000000: A(0,0) bff094de78a68002 A(1,4) 0000000000000000 A(2,8) 0000000000000000 | B(0,0) 0000000000000000 B(4,1) 3ffe8548482ae07c B(8,2) 0000000000000000
+   outer300-d0     seed 1000000: A(0,0) d090ba726de104cc A(1,4) 33bf4aa5b9fd2354 A(2,8) 34b1b65f93456dfe | B(0,0) d28bfe11a590d9a5 B(4,1) 33a3041d41a9e150 B(8,2) 3b858622afe6108b
+   outer300-d0     seed 2000000: A(0,0) 3dfe04053b2bc6dc A(1,4) 357079058a06d053 A(2,8) bf09306be903c523 | B(0,0) bb437cd154828ab4 B(4,1) aee4d88cb911599d B(8,2) 45b497bb12f1062d
+   X-wide200       seed 1000000: A(0,0) c06e78e721b1dcb9 A(1,4) c578acd17f553d09 A(2,8) bca41961ee5570e6 | B(0,0) c388408d9bf5e5d6 B(4,1) c46e958b0e9f61d9 B(8,2) 40ae501dd28b0f50
+   X-wide200       seed 2000000: A(0,0) c4613cf949deae08 A(1,4) 4291fc626919c33e A(2,8) c0338b05f3dff6d4 | B(0,0) bfd556186c48f49e B(4,1) c135772ff6bdd91f B(8,2) 43952f0760f91c2e
+   X-cancel-exact  seed 1000000: A(0,0) 3ff992b98139b97a A(1,4) 3ffb59746e69220c A(2,8) 0000000000000000 | B(0,0) 3ff5c6eeb740369a B(4,1) bff51f38e06a8a42 B(8,2) bff16325533e0292
+   X-cancel-exact  seed 2000000: A(0,0) bffe30aefdd6ec72 A(1,4) bff54bd1a6908c90 A(2,8) 0000000000000000 | B(0,0) bff08dba8a5b11c4 B(4,1) bffd7904dc2f979a B(8,2) bff605b8844fa3bb
+   X-cancel-deep   seed 1000000: A(0,0) 3ff6ff44f5841dd6 A(1,4) 3ff7de497884ba72 A(2,8) 0000000000000000 | B(0,0) bff8ef41fddd7b45 B(4,1) bffa1a23a5c51996 B(8,2) 3ff4fabc88ded003
+   X-cancel-deep   seed 2000000: A(0,0) bffb7219aeb71ccc A(1,4) 3ff0edfcf14b3a8f A(2,8) 0000000000000000 | B(0,0) bff8ce484fd9721c B(4,1) bff6a4d993513559 B(8,2) 3fffa6fe158ad212
+   X-underflow     seed 1000000: A(0,0) a005969b07d74e4f A(1,4) a0098bdec6976c5a A(2,8) 1f7a3edcde7497ed | B(0,0) 9e386ad85b721f84 B(4,1) 9db8ae1bb70d8000 B(8,2) 9e70eb6f89b2ba5e
+   X-underflow     seed 2000000: A(0,0) 20085c8d6581aab2 A(1,4) 9d26652ac1ef8616 A(2,8) a03e12bf7bbaf8a6 | B(0,0) 9f917e9e63ae2734 B(4,1) 9ebac4dc6417480e B(8,2) 9d9e8c5e94d556ad
+   X-subnormal-in  seed 1000000: A(0,0) bfff152c94cd3d9f A(1,4) bff9c9db4b57734f A(2,8) bff09c97ff0654f7 | B(0,0) bffc77dba801f56e B(4,1) 000554dffb080175 B(8,2) bff6831a77636bc9
+   X-subnormal-in  seed 2000000: A(0,0) 3ff452daa7e90aa5 A(1,4) bff1aa032c33e899 A(2,8) bffdf771c51d4fa8 | B(0,0) 00018197dafb6293 B(4,1) 3ff6326b2fa0b3bd B(8,2) bff9d97bd1f35ca1
+   X-overflow-edge seed 1000000: A(0,0) 5f4a2faa6807bf0d A(1,4) e05dfd94de0dd46a A(2,8) df7a17144f1525fc | B(0,0) 603fbdff65708a0d B(4,1) dfd14cf5a0bdccc2 B(8,2) 5f549aa3b3030699
+   X-overflow-edge seed 2000000: A(0,0) 600e27f8c7ce624f A(1,4) 6028ddb1afaa5eb6 A(2,8) 60588e9a79427fd0 | B(0,0) df42b5ff27198d8c B(4,1) 601be2a08cfc10b1 B(8,2) 5f7d44f6d229f526
+   X-special       seed 1000000: A(0,0) bff6a0dfe2907450 A(1,4) bff2e429f301ac03 A(2,8) bffb80a57084cf71 | B(0,0) 3ff137a212008629 B(4,1) bff4d4e6d56be76b B(8,2) bfff8dcc359811ac
+   X-special       seed 2000000: A(0,0) bff33785dae7600f A(1,4) 3ff14e0a8ab36b43 A(2,8) 3ff5ddf7cb3ed5c2 | B(0,0) 3ff9819b985039fd B(4,1) bffe578075a9165f B(8,2) bff2551722cabd14
+
+KAT 3: witnesses
+   W1(D=24): a* = 3e7fffffffffffff; W2(156): A(0,1) = 3630000000000000
+
+KAT 4: sampled-entry sets (rows, columns, block row, uniform count, |union|, sha256 of sorted entries)
+   sgn-d0 seed 1000000 n 4096: rows [1654, 100, 3841, 1729] cols [518, 114, 2594, 2534] block row 4 uniform 4096 |union| 53151 sha256 14259eed091e7539d2c357487d302ada3bdfcec8b13e1eef48cf564461fc737e
+   sgn-d52 seed 2000028 n 4096: rows [2658, 3302, 2105, 306] cols [697, 1970, 3950, 1310] block row 12 uniform 4096 |union| 53113 sha256 b31b5f38e2dcfd0b1077517a94bf97b4d02dd346a81b8636d0ac282774f2539d
+
+Self-checks (16 x 256 x 16 per class, seeds 1000000 and 2000000; K = 257 also for paired classes)
+   cancel30-d0: (|A||B|)_00 / |C_00| = 4.34e+11
+   sparse-d0: zero rows of A among 16: 0; zero fraction 0.527
+   X-cancel-exact: (|A||B|)_00 / |C_00| = inf
+   X-cancel-deep: (|A||B|)_00 / |C_00| = 1.54e+17
+
+SELF-CHECKS PASS
+CPU: user 0.803 s, sys 0.010 s

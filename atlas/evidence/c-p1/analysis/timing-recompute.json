@@ -1,0 +1,568 @@
+{
+ "evaluator_sha256": "621d946a88b70741cd5da0a0e9d7eb192aa5f176e3054bdc919179730921f05b",
+ "script_sha256": "9aa73ae1f319e567966f6203b91a0f0f066f695c2f2c68d34955ad4a31a6ff08",
+ "independent_ranks": {
+  "16": 2,
+  "24": 5,
+  "32": 7,
+  "48": 13,
+  "64": 20,
+  "96": 33,
+  "128": 46
+ },
+ "frozen_ranks": {
+  "16": 2,
+  "24": 5,
+  "32": 7,
+  "48": 13,
+  "64": 20,
+  "96": 33,
+  "128": 46
+ },
+ "ranks_agree": true,
+ "points": {
+  "G-n1024-d2-c20": {
+   "amortized": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.5122357499610283",
+     "U": "0.5134028543717799",
+     "median": "0.5126258611720714",
+     "half_width": "0.0005835522053758146",
+     "stopping_look_blocks": 16,
+     "schedules_used": 2,
+     "B_final": 100,
+     "r1_per_schedule": [
+      "0.514000011284976",
+      "0.016666436489760822"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.5122357499610283",
+     "hi": "0.5134028543717799",
+     "median": "0.5126258611720714",
+     "look": 16,
+     "sched": 2,
+     "r1": "0.016666436489760822"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.51223574996102827..0.5134028543717799",
+     "ratio_median": "0.51262586117207143"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.5134028543717799,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.0071540559874847531",
+     "C2_unit_s_median": "0.0036698175099445507",
+     "units_each": 4800,
+     "schedule_medians": [
+      0.5126178866436546,
+      0.5126258611720714
+     ],
+     "all_blocks_min": 0.5115029345139885,
+     "all_blocks_max": 0.513969688511984,
+     "all_blocks_n": 32,
+     "saving_per_chain_ms": 3.4842384775402024
+    }
+   },
+   "cold-operand": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.5234796489440865",
+     "U": "0.5241485970156787",
+     "median": "0.5239348041076748",
+     "half_width": "0.00033447403579611734",
+     "stopping_look_blocks": 16,
+     "schedules_used": 4,
+     "B_final": 400,
+     "r1_per_schedule": [
+      "-0.5357893560849384",
+      "0.30062962935199633",
+      "-0.22303602439096443",
+      "-0.1027039447049876"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.5234796489440865",
+     "hi": "0.5241485970156787",
+     "median": "0.5239348041076748",
+     "look": 16,
+     "sched": 4,
+     "r1": "-0.1027039447049876"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.5234796489440865..0.52414859701567873",
+     "ratio_median": "0.52393480410767479"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.5241485970156787,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.0073454329976812005",
+     "C2_unit_s_median": "0.0038469319988507777",
+     "units_each": 24000,
+     "schedule_medians": [
+      0.5227403019603287,
+      0.5237570784033507,
+      0.5240312626007599,
+      0.5239348041076748
+     ],
+     "all_blocks_min": 0.5218724776192146,
+     "all_blocks_max": 0.5245881139403992,
+     "all_blocks_n": 64,
+     "saving_per_chain_ms": 3.4985009988304228
+    }
+   }
+  },
+  "G-n1024-d2-c8": {
+   "amortized": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.5283284872035661",
+     "U": "0.5295221814636243",
+     "median": "0.5289760942340378",
+     "half_width": "0.00059684713002911",
+     "stopping_look_blocks": 16,
+     "schedules_used": 2,
+     "B_final": 100,
+     "r1_per_schedule": [
+      "-0.4438789979890711",
+      "0.020567760533324715"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.5283284872035661",
+     "hi": "0.5295221814636243",
+     "median": "0.5289760942340378",
+     "look": 16,
+     "sched": 2,
+     "r1": "0.020567760533324715"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.52832848720356607..0.52952218146362429",
+     "ratio_median": "0.5289760942340378"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.5295221814636243,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.0018055250111501664",
+     "C2_unit_s_median": "0.0009552950068609789",
+     "units_each": 4800,
+     "schedule_medians": [
+      0.5292253469228902,
+      0.5289760942340378
+     ],
+     "all_blocks_min": 0.5278573274479972,
+     "all_blocks_max": 0.5302777934936217,
+     "all_blocks_n": 32,
+     "saving_per_chain_ms": 0.8502300042891875
+    }
+   },
+   "cold-operand": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.5465717700706776",
+     "U": "0.5477606207316552",
+     "median": "0.5472923712231814",
+     "half_width": "0.0005944253304888125",
+     "stopping_look_blocks": 16,
+     "schedules_used": 1,
+     "B_final": 50,
+     "r1_per_schedule": [
+      "-0.13794846752721224"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.5465717700706776",
+     "hi": "0.5477606207316552",
+     "median": "0.5472923712231814",
+     "look": 16,
+     "sched": 1,
+     "r1": "-0.13794846752721224"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.54657177007067759..0.54776062073165521",
+     "ratio_median": "0.54729237122318142"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.5477606207316552,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.0018831109919119626",
+     "C2_unit_s_median": "0.0010296850086888298",
+     "units_each": 1600,
+     "schedule_medians": [
+      0.5472923712231814
+     ],
+     "all_blocks_min": 0.5465460456566007,
+     "all_blocks_max": 0.547875081872392,
+     "all_blocks_n": 16,
+     "saving_per_chain_ms": 0.8534259832231328
+    }
+   }
+  },
+  "G-n1024-d8-c11": {
+   "amortized": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.24800536876104978",
+     "U": "0.24865021244668895",
+     "median": "0.24832798596156833",
+     "half_width": "0.0003224218428195813",
+     "stopping_look_blocks": 16,
+     "schedules_used": 2,
+     "B_final": 100,
+     "r1_per_schedule": [
+      "0.4599661629154081",
+      "0.024788526891860427"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.24800536876104978",
+     "hi": "0.24865021244668895",
+     "median": "0.24832798596156833",
+     "look": 16,
+     "sched": 2,
+     "r1": "0.024788526891860427"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.24800536876104978..0.24865021244668895",
+     "ratio_median": "0.24832798596156833"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.24865021244668895,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.012697593003395014",
+     "C2_unit_s_median": "0.0031533885048702359",
+     "units_each": 4800,
+     "schedule_medians": [
+      0.2479370003780965,
+      0.24832798596156833
+     ],
+     "all_blocks_min": 0.24723834423519547,
+     "all_blocks_max": 0.24879194720555153,
+     "all_blocks_n": 32,
+     "saving_per_chain_ms": 9.544204498524778
+    }
+   },
+   "cold-operand": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.26851340254010253",
+     "U": "0.2689693186770473",
+     "median": "0.26863395084754815",
+     "half_width": "0.00022795806847239475",
+     "stopping_look_blocks": 16,
+     "schedules_used": 3,
+     "B_final": 200,
+     "r1_per_schedule": [
+      "-0.25678195911948604",
+      "-0.387801114969601",
+      "0.055764003630984965"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.26851340254010253",
+     "hi": "0.2689693186770473",
+     "median": "0.26863395084754815",
+     "look": 16,
+     "sched": 3,
+     "r1": "0.055764003630984965"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.26851340254010253..0.26896931867704732",
+     "ratio_median": "0.26863395084754815"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.2689693186770473,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.013107432998367585",
+     "C2_unit_s_median": "0.0035281345044495538",
+     "units_each": 11200,
+     "schedule_medians": [
+      0.26893562504570906,
+      0.2685013595173532,
+      0.26863395084754815
+     ],
+     "all_blocks_min": 0.26801510192723665,
+     "all_blocks_max": 0.2691701408744249,
+     "all_blocks_n": 48,
+     "saving_per_chain_ms": 9.579298493918031
+    }
+   }
+  },
+  "G-n1024-d8-c20": {
+   "amortized": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.22001138784980817",
+     "U": "0.22070606313123223",
+     "median": "0.2204567297652243",
+     "half_width": "0.0003473376407120282",
+     "stopping_look_blocks": 16,
+     "schedules_used": 1,
+     "B_final": 50,
+     "r1_per_schedule": [
+      "0.17879498440839417"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.22001138784980817",
+     "hi": "0.22070606313123223",
+     "median": "0.2204567297652243",
+     "look": 16,
+     "sched": 1,
+     "r1": "0.17879498440839417"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.22001138784980817..0.22070606313123223",
+     "ratio_median": "0.22045672976522429"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.22070606313123223,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.030744013507501222",
+     "C2_unit_s_median": "0.0067549550003604963",
+     "units_each": 1600,
+     "schedule_medians": [
+      0.2204567297652243
+     ],
+     "all_blocks_min": 0.21994907405866018,
+     "all_blocks_max": 0.22074011097623228,
+     "all_blocks_n": 16,
+     "saving_per_chain_ms": 23.989058507140726
+    }
+   },
+   "cold-operand": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.2356923858450353",
+     "U": "0.23601844597697016",
+     "median": "0.23591735555537283",
+     "half_width": "0.0001630300659674344",
+     "stopping_look_blocks": 16,
+     "schedules_used": 2,
+     "B_final": 100,
+     "r1_per_schedule": [
+      "0.39142799603096445",
+      "-0.1611072019790965"
+     ],
+     "target_fraction": "0.02",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.2356923858450353",
+     "hi": "0.23601844597697016",
+     "median": "0.23591735555537283",
+     "look": 16,
+     "sched": 2,
+     "r1": "-0.1611072019790965"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.2356923858450353..0.23601844597697016",
+     "ratio_median": "0.23591735555537283"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.23601844597697016,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.031457372504519299",
+     "C2_unit_s_median": "0.0074130040156887844",
+     "units_each": 4800,
+     "schedule_medians": [
+      0.235518183147588,
+      0.23591735555537283
+     ],
+     "all_blocks_min": 0.23486677877366996,
+     "all_blocks_max": 0.23604270393150178,
+     "all_blocks_n": 32,
+     "saving_per_chain_ms": 24.044368488830514
+    }
+   }
+  },
+  "G-n4096-d2-c8": {
+   "amortized": {
+    "frozen": {
+     "status": "NON-CONVERGED-AUTOCORRELATION",
+     "Lo": "0.6358991425577718",
+     "U": "0.6363216625304022",
+     "median": "0.6360778244320098",
+     "half_width": "0.00021125998631521536",
+     "stopping_look_blocks": 16,
+     "schedules_used": 4,
+     "B_final": 400,
+     "r1_per_schedule": [
+      "0.42128464873538696",
+      "-0.25194260129130125",
+      "-0.5638764085100181",
+      "-0.36303076919473926"
+     ],
+     "target_fraction": "0.01",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "NON-CONVERGED-AUTOCORRELATION",
+     "lo": "0.6358991425577718",
+     "hi": "0.6363216625304022",
+     "median": "0.6360778244320098",
+     "look": 16,
+     "sched": 4,
+     "r1": "-0.36303076919473926"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "NON-CONVERGED-AUTOCORRELATION",
+     "ci": "0..0",
+     "ratio_median": "0"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.6363216625304022,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.03676992749387864",
+     "C2_unit_s_median": "0.023360581501037814",
+     "units_each": 24000,
+     "schedule_medians": [
+      0.6358722404253124,
+      0.6358655015065847,
+      0.6359600937009796,
+      0.6360778244320098
+     ],
+     "all_blocks_min": 0.6347700743922713,
+     "all_blocks_max": 0.6367908209149733,
+     "all_blocks_n": 64,
+     "saving_per_chain_ms": 13.409345992840827
+    }
+   },
+   "cold-operand": {
+    "frozen": {
+     "status": "CONVERGED",
+     "Lo": "0.6454609088982051",
+     "U": "0.6464922199745347",
+     "median": "0.6460582214981345",
+     "half_width": "0.0005156555381647943",
+     "stopping_look_blocks": 16,
+     "schedules_used": 2,
+     "B_final": 100,
+     "r1_per_schedule": [
+      "-0.3180139375725556",
+      "-0.1733582373773812"
+     ],
+     "target_fraction": "0.01",
+     "blocks_ignored_after_stop": 0,
+     "ranks": "2..15",
+     "method": "distribution-free median CI of block statistics; Bonferroni alpha/28 per look over 7 looks x 4 schedules (Amendment 2 \u00a74)"
+    },
+    "independent": {
+     "status": "CONVERGED",
+     "lo": "0.6454609088982051",
+     "hi": "0.6464922199745347",
+     "median": "0.6460582214981345",
+     "look": 16,
+     "sched": 2,
+     "r1": "-0.1733582373773812"
+    },
+    "frozen_vs_independent_agree": true,
+    "online": {
+     "status": "CONVERGED",
+     "ci": "0.64546090889820507..0.64649221997453465",
+     "ratio_median": "0.64605822149813452"
+    },
+    "online_status_agrees": true,
+    "online_ci_agrees": true,
+    "u_upper_bound": 0.6464922199745347,
+    "u_below_1": true,
+    "descriptive": {
+     "C1_unit_s_median": "0.037684670503949746",
+     "C2_unit_s_median": "0.02430742398428265",
+     "units_each": 4800,
+     "schedule_medians": [
+      0.6456717153004952,
+      0.6460582214981345
+     ],
+     "all_blocks_min": 0.6448109287542396,
+     "all_blocks_max": 0.646651824614811,
+     "all_blocks_n": 32,
+     "saving_per_chain_ms": 13.377246519667096
+    }
+   }
+  }
+ },
+ "void": {
+  "G-n4096-d2-c20": {
+   "exit_status": "143",
+   "timing_records": 0,
+   "status": "VOID (interrupted block; not a C-P1 point)"
+  }
+ }
+}

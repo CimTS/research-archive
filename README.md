@@ -6,6 +6,7 @@ This archive preserves completed investigations, their evidence and the question
 | Investigation | Question | Disposition |
 |---|---|---|
 | [Clockwork](clockwork/README.md) | Can stock LLVM recover aligned GPU output addresses while preserving the signed-index contract? | **REAL** independent scientific review. Address investigation **COMPLETE**. Engineering candidate **SUPERSEDED** for tested Linux non-wrapping release builds. Windows/wrapping semantics and True16 dependencies **OPEN**. Physical performance **UNVERIFIED**. |
+| [Atlas](atlas/README.md) | Can persistent INT8 residues replace per-operation reconstruction in exact chained matrix products on RDNA4, and what accuracy guarantees can FP64 emulation give? | **PARTIAL — EXPERIMENTAL CAMPAIGN SUSPENDED.** Track C exactness verified on hardware for tested configurations; up to ≈4.5× faster than the implemented per-step reconstruction baseline (single-session pilot). Track B universal-accuracy hypothesis refuted analytically, **UNVERIFIED** on hardware. Track A **NOT EXECUTED**. Power telemetry **OPEN** (inconclusive); energy provisional. |
 
 ## How to read a disposition
 

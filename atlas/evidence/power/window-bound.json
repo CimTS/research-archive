@@ -1,0 +1,86 @@
+{
+ "G-n1024-d2-c20": {
+  "spikes_above_330": 0
+ },
+ "G-n1024-d2-c8": {
+  "spikes_above_330": 0
+ },
+ "G-n1024-d8-c11": {
+  "spikes_above_330": 0
+ },
+ "G-n1024-d8-c20": {
+  "spikes_above_330": 0
+ },
+ "G-n4096-d2-c20": {
+  "spikes_above_330": 42,
+  "neighbour_max_W": 225.0,
+  "required_slice_mean_power_W": {
+   "W=0.25s": {
+    "min": 277,
+    "median": 371,
+    "max": 641
+   },
+   "W=0.5s": {
+    "min": 555,
+    "median": 743,
+    "max": 1281
+   },
+   "W=1.0s": {
+    "min": 1109,
+    "median": 1485,
+    "max": 2563
+   },
+   "W=2.0s": {
+    "min": 2218,
+    "median": 2970,
+    "max": 5126
+   },
+   "W=5.0s": {
+    "min": 5546,
+    "median": 7426,
+    "max": 12814
+   }
+  },
+  "largest_spike": {
+   "W_reported": 454.0,
+   "prev": 220.0,
+   "next": 166.0
+  }
+ },
+ "G-n4096-d2-c8": {
+  "spikes_above_330": 27,
+  "neighbour_max_W": 237.0,
+  "required_slice_mean_power_W": {
+   "W=0.25s": {
+    "min": 255,
+    "median": 299,
+    "max": 417
+   },
+   "W=0.5s": {
+    "min": 510,
+    "median": 599,
+    "max": 833
+   },
+   "W=1.0s": {
+    "min": 1019,
+    "median": 1198,
+    "max": 1666
+   },
+   "W=2.0s": {
+    "min": 2038,
+    "median": 2396,
+    "max": 3333
+   },
+   "W=5.0s": {
+    "min": 5096,
+    "median": 5990,
+    "max": 8331
+   }
+  },
+  "largest_spike": {
+   "W_reported": 384.0,
+   "prev": 210.0,
+   "next": 186.0
+  }
+ }
+}

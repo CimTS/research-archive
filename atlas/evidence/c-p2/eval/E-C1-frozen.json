@@ -1,0 +1,43 @@
+{
+ "evaluator_sha256": "621d946a88b70741cd5da0a0e9d7eb192aa5f176e3054bdc919179730921f05b",
+ "amendment2_sha256": "83a73d4c463ad4aad7ffc368c4f768567a6df37b8a01c79c10047917a3fec968",
+ "freeze_file_sha256": "e9a9fc5fe3601f64b1ae9e2c7d3f021027edf6feb4fd52ec754ee4bd3b0a23e4",
+ "shim_sha256": "d7a6e56be800fa056c421cf99990633ac8575559afb207976440e3cd70b3d76e",
+ "shim_note": "E-C1 computed by the frozen evaluate_c source executed verbatim up to the E-C2 section (C-P1 incomplete: power suspension, owner power ruling 1)",
+ "frozen_lines": [
+  632,
+  669
+ ],
+ "decisions": {
+  "E-C1": {
+   "inputs": {
+    "tl": {
+     "c=8,C1": {
+      "fre": "PASS",
+      "mie": "PASS",
+      "dre": "PASS"
+     },
+     "c=8,C2": {
+      "fre": "PASS"
+     },
+     "c=20,C1": {
+      "fre": "PASS",
+      "mie": "PASS",
+      "dre": "PASS"
+     },
+     "c=20,C2": {
+      "fre": "PASS"
+     }
+    },
+    "w_negative_flagged": true,
+    "file": {
+     "file": "c_pilot.json",
+     "sha256": "0b4cbd54d03cfa5b46574ded21f64e65016b6859e68a92bde398b478222ac384"
+    }
+   },
+   "value": true,
+   "consequence": "Track C timing may expand (E-C2, E-C3)"
+  }
+ },
+ "flags": []
+}

@@ -1,0 +1,819 @@
+[
+ {
+  "file": "code/x1/scripts/run_cp1.sh",
+  "redactions": {
+   "R3 -> <research-root>": 1,
+   "R6 -> <target-host>": 2
+  }
+ },
+ {
+  "file": "code/x1/scripts/run_ap.sh",
+  "redactions": {
+   "R3 -> <research-root>": 1,
+   "R6 -> <target-host>": 2
+  }
+ },
+ {
+  "file": "code/x1/scripts/assemble_pilots.py",
+  "redactions": {
+   "R3 -> <research-root>": 1
+  }
+ },
+ {
+  "file": "code/x1/scripts/eval_c_shim.py",
+  "redactions": {
+   "R3 -> <research-root>": 1
+  }
+ },
+ {
+  "file": "code/x1/scripts/eval_ec1_only.py",
+  "redactions": {
+   "R3 -> <research-root>": 1
+  }
+ },
+ {
+  "file": "code/x1/scripts/recompute_cp1_timing.py",
+  "redactions": {
+   "R3 -> <research-root>": 1
+  }
+ },
+ {
+  "file": "code/x1/tests/safety_x1.py",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 5,
+   "RC2 PCI: <gpu-pci>": 4
+  }
+ },
+ {
+  "file": "code/q1/scripts/safety_strace_v4.py",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "P1 -> 81985529216486895": 1,
+   "P2 -> 1311768467463790320": 1,
+   "RC2 PCI: <gpu-pci>": 5,
+   "RC2 PCI: <other-gpu-pci>": 1,
+   "RC2 PCI-location: (1, 256, 1111,": 1,
+   "RC2 PCI-location: (2, 512, 2222,": 1
+  }
+ },
+ {
+  "file": "evidence/q1/analysis.json",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/eval/decisions.json",
+  "redactions": {
+   "R8 -> <redacted-device-uuid-hex>": 3,
+   "RC2 PCI: <gpu-pci>": 3
+  }
+ },
+ {
+  "file": "evidence/q1/eval/q1/0.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/eval/q1/1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/eval/q1/unset.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/0-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/0-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/0-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/1-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/1-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/1-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/unset-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/unset-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1/target-runs/unset-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c20/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c20/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c20/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c8/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c8/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/TL-c8/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/W-c8/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/W-c8/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2/runs/W-c8/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/driver.log",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 6,
+   "RC2 UTC: fn": 12
+  }
+ },
+ {
+  "file": "evidence/c-p1/verify/run_verify.sh",
+  "redactions": {
+   "R3 -> <research-root>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c20/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c20/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c20/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c8/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c8/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d2-c8/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c11/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c11/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c11/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c20/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c20/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n1024-d8-c20/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c20/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c20/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c20/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c8/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c8/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p1/runs/G-n4096-d2-c8/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/c-p2-refused-attempt/device/TL-c8/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2-refused-attempt/device/TL-c8/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2-refused-attempt/device/TL-c8/stderr.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1
+  }
+ },
+ {
+  "file": "evidence/c-p2-refused-attempt/device/TL-c8/run/q1style.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/analysis.json",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 10,
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/eval/decisions.json",
+  "redactions": {
+   "R8 -> <redacted-device-uuid-hex>": 3,
+   "RC2 PCI: <gpu-pci>": 3
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/eval/q1/0.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/eval/q1/1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/eval/q1/unset.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/0-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 11,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/0-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/0-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/1-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 11,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/1-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/1-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/1-plain/stderr.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 5
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/unset-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 11,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/unset-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/unset-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v2/target/unset-plain/stderr.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 5
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/analysis.json",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/dispatch/frozen-builder-0/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/dispatch/frozen-builder-1/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/dispatch/frozen-builder-unset/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/eval/decisions.json",
+  "redactions": {
+   "R8 -> <redacted-device-uuid-hex>": 3,
+   "RC2 PCI: <gpu-pci>": 3
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/eval/q1/0.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/eval/q1/1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/eval/q1/unset.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/0-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/0-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/0-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/1-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/1-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/1-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/unset-plain/command.txt",
+  "redactions": {
+   "R1 -> <target>/project-atlas": 13,
+   "R2 -> <target-home>": 1,
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/unset-plain/preflight.txt",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 1,
+   "R9 -> kfd_gpu_id=<redacted>": 1,
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/q1-history/q1-v3/target/unset-plain/q1.jsonl",
+  "redactions": {
+   "R7 -> GPU-<redacted-device-uuid>": 2,
+   "R8 -> <redacted-device-uuid-hex>": 1,
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "PUBLICATION-MANIFEST.md",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "protocol/PROTOCOL-AMENDMENT-1.md",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 2,
+   "RC2 PCI: <other-gpu-pci>": 1
+  }
+ },
+ {
+  "file": "protocol/PROTOCOL-AMENDMENT-4.md",
+  "redactions": {
+   "RC2 PCI: <other-gpu-pci>": 1
+  }
+ },
+ {
+  "file": "code/x1/launcher/atlas-x1-preflight.sh",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "code/evaluator/test_atlas_pilot_evaluator.py",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 2,
+   "RC2 PCI: <other-gpu-pci>": 1
+  }
+ },
+ {
+  "file": "code/evaluator/test_atlas_pilot_evaluator_v2.py",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 2,
+   "RC2 PCI: <other-gpu-pci>": 1
+  }
+ },
+ {
+  "file": "code/q1/src/atlas_identity_preload.cpp",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "code/q1/src/atlas_q1.cpp",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/power/POWER-ASSESSMENT.md",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1
+  }
+ },
+ {
+  "file": "evidence/power/firmware-versions-readonly.txt",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 2
+  }
+ },
+ {
+  "file": "evidence/power/passive-observation/RESULT.txt",
+  "redactions": {
+   "RC2 PCI: <gpu-pci>": 1,
+   "RC2 OPS: busy 0 % in every sample: no GPU workload occurred during the window.": 1,
+   "RC2 OPS: No load occurred, so no comparison under load is possible from this window.": 1
+  }
+ },
+ {
+  "file": "protocol/A2A-report.md",
+  "redactions": {
+   "RC2 UTC: T21:10Z": 1,
+   "RC2 UTC:  (UTC)": 1,
+   "RC2 UTC: fn": 2,
+   "RC2 REF: ROCm Optimization Guide, RDNA4 dense WMMA builtins (saved copy)": 5,
+   "RC2 REF: AMD Radeon AI PRO R9700 product page (saved copy)": 3,
+   "RC2 REF: AMD Radeon RX 9070 XT product page (saved copy)": 1,
+   "RC2 REF: ROCm GPU architecture specifications (saved copy)": 1,
+   "RC2 REF: [E private input-package check]": 1,
+   "RC2 REF: Input-package identity: archive sha256": 1
+  }
+ },
+ {
+  "file": "protocol/A2A-ADDENDUM-1.md",
+  "redactions": {
+   "RC2 UTC:  (UTC)": 1,
+   "RC2 UTC: fn": 19,
+   "RC2 UTC: \\1 UTC": 1
+  }
+ },
+ {
+  "file": "evidence/a2a/addendum1_checks.out",
+  "redactions": {
+   "RC2 UTC:  (UTC)": 1,
+   "RC2 UTC: fn": 10,
+   "RC2 UTC: \\1 UTC": 1
+  }
+ },
+ {
+  "file": "METHODOLOGY.md",
+  "redactions": {
+   "RC2 OPS: For each authorized window, the GPU was allocated exclusively to this project, the allocation was verified by the checks in \u00a73.7, and the GPU was released afterwards": 1
+  }
+ },
+ {
+  "file": "RESOURCES.md",
+  "redactions": {
+   "RC2 OPS: This is the time the GPU was allocated exclusively to this project.": 1
+  }
+ }
+]

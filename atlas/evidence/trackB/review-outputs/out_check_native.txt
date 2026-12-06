@@ -1,0 +1,5 @@
+FAITH witness: C exact representable: True  native: 0x1.0000000000000p-52  exact: 0x1.0000000000001p-52  rho= 2.2204460492503128e-16
+CW2 witness K=256: rho = 255.0000  (CW2 needs <= 2; CWG threshold ~256)
+CW2 witness K=4096: rho = 4095.0000  (CW2 needs <= 2; CWG threshold ~4096)
+subnormal partial sum: fma result 0x0.0000000000400p-1022  exact 0x0.0000000000400p-1022  subnormal: True
+max S in D_S: K*2^960 with K=2^18+1 -> 978.0000055034343 < 1024

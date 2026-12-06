@@ -1,0 +1,9 @@
+Read-only, from the kernel log of the current boot on the target host (2026-12-06), device <gpu-pci>:
+kernel release: 7.0.0-44-generic
+amdgpu <gpu-pci>: smu driver if version = 0x0000002e, smu fw if version = 0x00000033, smu fw program = 0, smu fw version = 0x00684c00 (104.76.0)
+Notes:
+- smu fw version 0x00684c00 < 0x00685000, the threshold in mainline smu_v14_0_2_ppt.c below which the energy accumulator is
+  left "unavailable" (PUBLIC-SOURCES-RDNA4-PPT.md §1). This explains the unavailable gpu_metrics energy counter.
+- The driver's SMU interface version (0x2e) differs from the firmware's (0x33). The metrics-table layout the driver assumes may
+  therefore differ from the firmware's. This is a CANDIDATE mechanism for misread telemetry fields; it is NOT verified and is
+  not evidence either way.

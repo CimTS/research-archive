@@ -1,0 +1,12 @@
+APPROVED by the project owner (2026-12-06): MIT licensing for original Atlas research material.
+
+The original material in this directory (atlas/) is licensed under the MIT License of this repository (../LICENSE), copyright (c) 2026 CimTS. This covers:
+  - all documents in atlas/ and atlas/protocol/, except text quoted from third parties;
+  - all code in atlas/code/ (implementation, independent verifier, frozen evaluator, Track B model and tools, analysis scripts);
+  - all evidence files in atlas/evidence/ and atlas/manifests/, including the raw device-output subset in atlas/evidence/raw-subset/.
+
+Not covered. These keep their own terms, and no ownership of them is claimed (see ATTRIBUTION.md):
+  - GEMMul8: its licence notice and the numeric constants reproduced from it (MIT, Copyright (c) 2025- RIKEN R-CCS);
+  - names, version strings, hashes and identifiers of third-party software and hardware, recorded in the evidence for identification only;
+  - cited publications and vendor documentation, which are not redistributed;
+  - trademarks, which belong to their owners.

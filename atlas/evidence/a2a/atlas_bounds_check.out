@@ -1,0 +1,249 @@
+
+==============================================================================
+S1  Dot-product extrema (exact, attainable) and output widths
+==============================================================================
+signed operands: product range [-q(q-1), q^2] with q=2^(w-1); unsigned [0,(2^w-1)^2]
+  w     K |                                     signed [L,H] sbits |               unsigned H ubits | signed-unsigned mixed sbits
+  4     1 | [-56, 64]                                             8 |                      225    8 |    8
+  4  1024 | [-57344, 65536]                                      18 |                   230400   18 |   18
+[ok] S1 signed w=4 K=1024 minimal signed output width = 18 (A1 said 18)
+[ok] S1 w=4 K=1024 extrema attained by (-q)(-q) and (-q)(q-1)
+  8     1 | [-16256, 16384]                                      16 |                    65025   16 |   16
+  8  1024 | [-16646144, 16777216]                                26 |                 66585600   26 |   26
+[ok] S1 signed w=8 K=1024 minimal signed output width = 26 (A1 said 26)
+[ok] S1 w=8 K=1024 extrema attained by (-q)(-q) and (-q)(q-1)
+ 16     1 | [-1073709056, 1073741824]                            32 |               4294836225   32 |   32
+ 16  1024 | [-1099478073344, 1099511627776]                      42 |            4397912294400   42 |   42
+[ok] S1 signed w=16 K=1024 minimal signed output width = 42 (A1 said 42)
+[ok] S1 w=16 K=1024 extrema attained by (-q)(-q) and (-q)(q-1)
+ 32     1 | [-4611686016279904256, 4611686018427387904]          64 |     18446744065119617025   64 |   64
+ 32  1024 | [-4722366480670621958144, 4722366482869645213696]    74 |  18889465922682487833600   74 |   74
+[ok] S1 signed w=32 K=1024 minimal signed output width = 74 (A1 said 74)
+[ok] S1 w=32 K=1024 extrema attained by (-q)(-q) and (-q)(q-1)
+ 64     1 | [-85070591730234615856620279821087277056, 85070591730234615865843651857942052864]  128 | 340282366920938463426481119284349108225  128 |  128
+ 64  1024 | [-87112285931760246637179166536793371705344, 87112285931760246646623899502532662132736]  138 | 348449143727040986548716666147173486822400  138 |  138
+[ok] S1 signed w=64 K=1024 minimal signed output width = 138 (A1 said 138)
+[ok] S1 w=64 K=1024 extrema attained by (-q)(-q) and (-q)(q-1)
+Note: H=K*q^2 is attained, so the width is necessary as well as sufficient for full-range inputs.
+Note: 2w+ceil(log2 K) is always sufficient; it is exact for power-of-two K and can exceed the exact
+      width by one bit otherwise, e.g.:
+   w=8 K=3: exact signed width 17 vs 2w+ceil(log2K)=18
+   w=8 K=5: exact signed width 18 vs 2w+ceil(log2K)=19
+   w=8 K=1000: exact signed width 25 vs 2w+ceil(log2K)=26
+[ok] S1 2w+ceil(log2 K) >= exact signed width for all w in {4,8,16,32,64}, K in 1..4096; equality at powers of two
+
+==============================================================================
+S2  RNS capacity: centered vs asymmetric; 4-bit channels (moduli <= 16)
+==============================================================================
+[ok] S2 lcm(1..16) = 720720 :: log2=19.459079355
+[ok] S2 [16,9,5,7,11,13] pairwise coprime, product = lcm(1..16)
+[ok] S2 every subset-lcm of {2..16} divides 720720 (sampled exhaustively over singletons/pairs/triples)
+   INT8 K=21: [-341376,344064] size=685441  centered(sym M>2H)=True  centered(best even-M convention)=True  asymmetric=True
+   INT8 K=22: [-357632,360448] size=718081  centered(sym M>2H)=False  centered(best even-M convention)=False  asymmetric=True
+   INT8 K=23: [-373888,376832] size=750721  centered(sym M>2H)=False  centered(best even-M convention)=False  asymmetric=False
+[ok] S2 K=21 centered decoding works
+[ok] S2 K=22 asymmetric interval [-357632,360448] fits (size 718081 <= 720720)
+[ok] S2 K=22 centered decoding fails even with the favourable even-M convention
+[ok] S2 K=22 witness: 22*(-128)^2=360448 decodes centered to -360272 (wrong)
+[ok] S2 K=23 collision witness: 363088 and -357632 are attainable K=23 INT8 dot products
+[ok] S2 K=23 witness difference = 720720, same residue mod every m in 1..16
+[ok] S2 K=23 pigeonhole: interval size 750721 > 720720 so no decoding rule over moduli<=16 is injective
+[ok] S2 INT16 product collision: 0 and 720*1001 = 720720 (both factors are int16)
+[ok] S2 INT4 K=1024: H=65536, centered needs M>131072
+[ok] S2 five 4-bit moduli [16,13,11,9,7] give 144144 > 131072 (sufficient)
+[ok] S2 four moduli <=16 give at most lcm<=16^4=65536 < 122881 = interval size -> 4 impossible even asymmetric
+[ok] S2 best lcm of any 4 moduli <= 16 (exhaustive) :: max lcm of 4 = 34320
+   => 5 channels is minimal for INT4 K=1024 (A1's 6 was sufficient, not minimal; audit's 5 confirmed).
+   INT4xINT4: largest K decodable from a full 4-bit residue tuple: centered 5630, asymmetric 6005
+   INT8xINT8: largest K decodable from a full 4-bit residue tuple: centered 21, asymmetric 22
+
+==============================================================================
+S3  8-bit channels: lcm(1..256), INT64 K=1024, other widths
+==============================================================================
+[ok] S3 lcm(1..256) bit_length 363, log2 = 362.8278 (Gemini's '~2^365' overstated) :: log2=362.827805049
+   greedy descending pairwise-coprime moduli <=256: count=49, log2(prod)=341.877
+   first 20: [256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217, 211, 199, 197, 193, 191, 181, 179, 173]
+[ok] S3 audit's 18-modulus list = greedy prefix and pairwise coprime :: log2(prod)=140.452911
+[ok] S3 INT64 K=1024 exact interval: H=2^136, size = 2^137 - 2^73 + 1
+[ok] S3 18 channels satisfy centered (P18 > 2^137)
+[ok] S3 17 channels cannot satisfy centered: any 17 moduli <=256 have lcm <= product <= 256^17 = 2^136 < 2^137
+[ok] S3 17 channels cannot satisfy ASYMMETRIC either: 2^136 < 2^137-2^73+1
+   The lower-bound argument is valid without pairwise coprimality: the CRT capacity of any channel set is
+   lcm(m_i) <= prod(m_i) <= 256^c. Coprimality only matters for achieving lcm = product (sufficiency).
+   Caveat: '<=256' must be the contract; it rests on 8-bit residue storage, not on INT8 dot-product hardware.
+
+  w | centered: lower bound  prefix-construction | asymmetric: lower bound  prefix-construction | A1
+  4 |                      3                    3 |                       3                    3 | 3
+[ok] S3 w=4: greedy prefix meets the 256^c lower bound (minimal) for centered
+  8 |                      4                    4 |                       4                    4 | 4
+[ok] S3 w=8: greedy prefix meets the 256^c lower bound (minimal) for centered
+ 16 |                      6                    6 |                       6                    6 | 6
+[ok] S3 w=16: greedy prefix meets the 256^c lower bound (minimal) for centered
+ 32 |                     10                   10 |                      10                   10 | 10
+[ok] S3 w=32: greedy prefix meets the 256^c lower bound (minimal) for centered
+ 64 |                     18                   18 |                      18                   18 | 19
+[ok] S3 w=64: greedy prefix meets the 256^c lower bound (minimal) for centered
+[ok] S3 A1's 19 channels for w=64 is not minimal; 18 suffice and are necessary
+
+==============================================================================
+S4  INT32 accumulation: safe K, signedness, residue storage, wrap counterexample
+==============================================================================
+   signed INT8 full range [-128,127]                    product [-16256,16384]  safe K = 131071
+   centered residues |r|<=127 (odd m<=255)              product [-16129,16129]  safe K = 133144
+   residues of m=256 stored [-128,127]                  product [-16256,16384]  safe K = 131071
+   unsigned residues [0,255] into SIGNED int32          product [0,65025]  safe K = 33025
+   unsigned residues [0,254] (m<=255) into signed int32 product [0,64516]  safe K = 33286
+   signed INT4 [-8,7]                                   product [-56,64]  safe K = 33554431
+   centered 4-bit residues |r|<=7 (m<=15)               product [-49,49]  safe K = 43826196
+   signed x unsigned INT8 (mixed limbs)                 product [-32640,32385]  safe K = 65793
+[ok] S4 signed INT8: K=131071 safe, 131072 overflows (131072*16384 = 2^31)
+[ok] S4 unsigned INT8 into signed int32: K=33025
+[ok] S4 signed INT4: K=33554431
+[ok] S4 centered residues |r|<=127: K=133144 (2609.27831 states 133146 - off by 2)
+[ok] S4 unsigned [0,255] into UINT32 accumulator: K=66051
+[ok] S4 GEMMul8 K-block 2^17 is safe for |r|<=127: first block 2^17*16129 < 2^31
+[ok] S4 GEMMul8 later blocks: |carried residue|<=127 + 2^17*16129 <= 2^31-1 :: margin=33423232
+[ok] S4 GEMMul8 K-block 2^17 would NOT be safe for full-range [-128,127] inputs (2^17*16384 = 2^31)
+[ok] S4 2^32 mod 255 = 1, so wrap changes residues mod 255
+[ok] S4 counterexample: true 2^31 wraps to -2^31; residues mod 255 differ (128 vs 127)
+[ok] S4 wrap mod 2^32 preserves residues exactly for m | 2^32 (e.g. 256) - why GEMMul8 skips K-blocking for 256
+[ok] S4 for every odd m in 3..255, 2^32 mod m != 0 (wrap corrupts residues)
+
+==============================================================================
+S5  Positional limbs: signedness, balanced digits, schoolbook and Karatsuba widths
+==============================================================================
+   int16 as 2 signed 8-bit digits (radix 2^8): covers [-32896,32639] -> full range? False; 3 digits? True
+[ok] S5 int16 cannot be written with 2 signed int8 digits (top values missing)
+   int16 as 4 signed 4-bit digits (radix 2^4): covers [-34952,30583] -> full range? False; 5 digits? True
+[ok] S5 int16 cannot be written with 4 signed int4 digits (top values missing)
+   int32 as 4 signed 8-bit digits (radix 2^8): covers [-2155905152,2139062143] -> full range? False; 5 digits? True
+[ok] S5 int32 cannot be written with 4 signed int8 digits (top values missing)
+   int32 as 8 signed 4-bit digits (radix 2^4): covers [-2290649224,2004318071] -> full range? False; 9 digits? True
+[ok] S5 int32 cannot be written with 8 signed int4 digits (top values missing)
+   int64 as 8 signed 8-bit digits (radix 2^8): covers [-9259542123273814144,9187201950435737471] -> full range? False; 9 digits? True
+[ok] S5 int64 cannot be written with 8 signed int8 digits (top values missing)
+   int64 as 16 signed 4-bit digits (radix 2^4): covers [-9838263505978427528,8608480567731124087] -> full range? False; 17 digits? True
+[ok] S5 int64 cannot be written with 16 signed int4 digits (top values missing)
+[ok] S5 witness: 32767 > 127*256+127 = 32639 (max of two signed int8 digits)
+   => With a signed-only INT8 GEMM (rocBLAS gemm_ex supports i8 x i8 -> i32 only), w=8n signed operands
+      need either (a) unsigned low limbs [0,255] (not expressible as HIP_R_8I), (b) an offset/bias trick:
+      x = 256*h + (l-128) + 128 with rank-1 correction terms, or (c) one extra balanced digit ((n+1)^2 products).
+[ok] S5 offset trick verified on 2000 random int16 pairs: a*b = 4 signed-int8 products + linear corrections
+
+   schoolbook product counts n^2 (n = ceil(w/b)), INT8 and INT4 limbs:
+     w= 4: INT8 limbs   1   INT4 limbs    1
+     w= 8: INT8 limbs   1   INT4 limbs    4
+     w=16: INT8 limbs   4   INT4 limbs   16
+     w=32: INT8 limbs  16   INT4 limbs   64
+     w=64: INT8 limbs  64   INT4 limbs  256
+
+   Karatsuba (one level) middle operand (a1 + a0) / (a1 - a0) ranges:
+     8-bit limbs, signed hi + unsigned lo   : (-128, 382) needs 10 signed bits (> 8)
+[ok] S5 Karatsuba middle term with 8-bit limbs (signed hi + unsigned lo) does not fit int8
+     8-bit limbs, signed hi - unsigned lo   : (-383, 127) needs 10 signed bits (> 8)
+[ok] S5 Karatsuba middle term with 8-bit limbs (signed hi - unsigned lo) does not fit int8
+     8-bit limbs, balanced + balanced       : (-256, 254) needs 9 signed bits (> 8)
+[ok] S5 Karatsuba middle term with 8-bit limbs (balanced + balanced) does not fit int8
+     4-bit limbs, signed hi + unsigned lo   : (-8, 22) needs 6 signed bits (> 4)
+[ok] S5 Karatsuba middle term with 4-bit limbs (signed hi + unsigned lo) does not fit int4
+     4-bit limbs, signed hi - unsigned lo   : (-23, 7) needs 6 signed bits (> 4)
+[ok] S5 Karatsuba middle term with 4-bit limbs (signed hi - unsigned lo) does not fit int4
+     4-bit limbs, balanced + balanced       : (-16, 14) needs 5 signed bits (> 4)
+[ok] S5 Karatsuba middle term with 4-bit limbs (balanced + balanced) does not fit int4
+   => 3-pass INT4 Karatsuba for INT8 is NOT expressible on INT4 hardware without a wider (>=5-6 bit)
+      middle operand or 3-bit limbs; 'three passes' requires an INT8 (or wider) middle pass.
+
+==============================================================================
+S6  Conditional peak-ratio model (vendor peaks, R9700 product page; NOT measurements)
+==============================================================================
+   1 INT4 pass(es) per INT8-equivalent product -> ideal relative rate 2 of one INT8 pass
+   2 INT4 pass(es) per INT8-equivalent product -> ideal relative rate 1 of one INT8 pass
+   3 INT4 pass(es) per INT8-equivalent product -> ideal relative rate 2/3 of one INT8 pass
+   4 INT4 pass(es) per INT8-equivalent product -> ideal relative rate 1/2 of one INT8 pass
+   RDNA4 builtin table (rocm-handbook): iu8 16x16x16 = 8192 ops/8 cycles, iu4 16x16x16 = 8192 ops/8 cycles,
+   iu4 16x16x32 = 16384 ops/8 cycles. The 2x INT4 peak exists only for the K=32 iu4 form; with the
+   16x16x16 iu4 form, 4 INT4 passes = 0.25 of one INT8 pass. All ratios assume equal utilisation, no packing,
+   conversion, memory or reduction overhead - a conditional model, not architectural dominance.
+[ok] S6 4 INT4 passes vs 1 INT8 at vendor peaks = 1/2
+
+==============================================================================
+S7  Hierarchical LUT exactness (constructive) and storage cost
+==============================================================================
+[ok] S7 8x8 unsigned multiply via 4x4 LUT: exhaustive 65536 cases exact (4 lookups each)
+[ok] S7 16x16 unsigned via 4x4 LUT: 200002 random+edge cases exact (16 lookups each)
+[ok] S7 signed int8 multiply via the same unsigned LUT + correction: exhaustive exact
+   single full table for w=4: 2^8 entries x 8 bits = 256 bytes; composed: 1 lookups of a 256-byte table + adds
+   single full table for w=8: 2^16 entries x 16 bits = 131072 bytes; composed: 4 lookups of a 256-byte table + adds
+   single full table for w=16: 2^32 entries x 32 bits = 17179869184 bytes; composed: 16 lookups of a 256-byte table + adds
+   => exactness is not the obstacle; cost (lookups, routing, adds, carry handling) is.
+
+==============================================================================
+S8  GEMMul8 / Ozaki-II tables (parsed from pinned source if path given)
+==============================================================================
+   INT8 real moduli (20): [256, 255, 253, 251, 247, 241, 239, 233, 229, 227, 223, 217, 211, 199, 197, 193, 191, 181, 179, 173]
+[ok] S8 GEMMul8 INT8 real moduli = greedy descending pairwise-coprime prefix of length 20
+[ok] S8 GEMMul8 first 18 real moduli = audit's 18-modulus list
+[ok] S8 GEMMul8 INT8 complex moduli pairwise coprime :: [241, 233, 229, 221, 205, 197, 193, 181, 173, 157, 149, 137, 113, 109, 101, 97, 89, 73, 61, 53]
+[ok] S8 every prime factor of every complex modulus is 1 mod 4 (so sqrt(-1) exists, as the 2M method needs)
+     N       log2 P    table log2P  exact log2(P-1)/2-0.5  check: 2^(2*log2P) <= (P-1)/2
+     2    15.994353    7.497165203            7.497165668  round-down-match=True bound=True
+[ok] S8 log2P[2] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     3    23.977347   11.488673210           11.488673462  round-down-match=True bound=True
+[ok] S8 log2P[3] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     4    31.948891   15.474444389           15.474445283  round-down-match=True bound=True
+[ok] S8 log2P[4] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     5    39.897258   19.448627472           19.448628899  round-down-match=True bound=True
+[ok] S8 log2P[5] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     6    47.810147   23.405073166           23.405073567  round-down-match=True bound=True
+[ok] S8 log2P[6] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     7    55.711014   27.355506897           27.355506971  round-down-match=True bound=True
+[ok] S8 log2P[7] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     8    63.575200   31.287599564           31.287600043  round-down-match=True bound=True
+[ok] S8 log2P[8] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+     9    71.414404   35.207199097           35.207201937  round-down-match=True bound=True
+[ok] S8 log2P[9] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    10    79.240952   39.120475769           39.120476181  round-down-match=True bound=True
+[ok] S8 log2P[10] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    11    87.041852   43.020923615           43.020926131  round-down-match=True bound=True
+[ok] S8 log2P[11] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    12    94.803403   46.901699066           46.901701747  round-down-match=True bound=True
+[ok] S8 log2P[12] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    13   102.524503   50.762248993           50.762251341  round-down-match=True bound=True
+[ok] S8 log2P[13] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    14   110.161127   54.580562592           54.580563651  round-down-match=True bound=True
+[ok] S8 log2P[14] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    15   117.783179   58.391586304           58.391589561  round-down-match=True bound=True
+[ok] S8 log2P[15] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    16   125.375636   62.187816620           62.187818080  round-down-match=True bound=True
+[ok] S8 log2P[16] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    17   132.953065   65.976531982           65.976532494  round-down-match=True bound=True
+[ok] S8 log2P[17] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    18   140.452911   69.726448059           69.726455437  round-down-match=True bound=True
+[ok] S8 log2P[18] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    19   147.936727   73.468360901           73.468363326  round-down-match=True bound=True
+[ok] S8 log2P[19] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+    20   155.371355   77.185676575           77.185677440  round-down-match=True bound=True
+[ok] S8 log2P[20] equals float32 round-down of log2(P-1)/2 - 0.5 and implies |a'.b'| <= (P-1)/2
+   Meaning (fast mode, calc_sft): row/col shifts make ||a'_i||_2, ||b'_j||_2 <= 2^log2P, so by
+   Cauchy-Schwarz |c'_ij| <= 2^(2 log2P) <= (P-1)/2 : the exact integer product is inside the centered
+   CRT range. This relies on the device-side directed rounding in calc_sft (not verified here).
+   N=14: log2(P/2) = 109.161; N=15: log2 P = 117.783; N=20: log2 P = 155.371
+   greedy pool size 49, log2 prod 341.88 (2610.05059 says 49 / ~2^342; the pinned GEMMul8 table holds 20)
+[ok] S8 2608.06812: doubled-E2M1 value set covers every residue mod 13
+
+==============================================================================
+S9  Minimal exact-integer residue chain (Track C prototype; CPU, exact)
+==============================================================================
+   basis: [256, 255, 253, 251, 247, 241, 239, 233], log2 P = 63.58
+   depth 2: max|exact|=2^14.9, persistent residues, ONE reconstruction -> exact=True
+[ok] S9 depth-2 chain: persistent residues + single CRT = exact integer result
+   depth 3: max|exact|=2^22.4, persistent residues, ONE reconstruction -> exact=True
+[ok] S9 depth-3 chain: persistent residues + single CRT = exact integer result
+   depth 4: max|exact|=2^30.2, persistent residues, ONE reconstruction -> exact=True
+[ok] S9 depth-4 chain: persistent residues + single CRT = exact integer result
+[ok] S9 depth-8 chain exceeds P: reconstruction is silently wrong (no error signal)
+[ok] S9 intermediate 2^70*7 exceeds P=2^~63 yet final [5,7] is recovered exactly (ring homomorphism)
+[ok] S9 centered Garner MRC with 256 first: 3000 random signed values recovered and base-extended exactly
+[ok] S9 rescale by dropped modulus q: (v-[v]_q)/q exact and residue-local after broadcasting [v]_q
+
+ALL 99 CHECKS PASSED. Python 3.14.10. No hardware was used.

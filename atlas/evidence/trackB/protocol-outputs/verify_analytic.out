@@ -1,0 +1,21 @@
+V1  Theorem 1 brute force (W2(delta), symmetric CRT as in crt_tree.hpp centered_double)
+   M=       105 delta=  5: 2^delta > floor(M/2): False; min over shifts of max rel. error: trunc 0, floor 0, ceil 0, rne 0
+   M=       105 delta=  6: 2^delta > floor(M/2): True; min over shifts of max rel. error: trunc 0.82, floor 0.82, ceil 0.281, rne 0.82
+   M=      1001 delta=  8: 2^delta > floor(M/2): False; min over shifts of max rel. error: trunc 0, floor 0, ceil 0, rne 0
+   M=      1001 delta=  9: 2^delta > floor(M/2): True; min over shifts of max rel. error: trunc 0.978, floor 0.978, ceil 0.281, rne 0.978
+   M=     65280 delta= 14: 2^delta > floor(M/2): False; min over shifts of max rel. error: trunc 0, floor 0, ceil 0, rne 0
+   M=     65280 delta= 15: 2^delta > floor(M/2): True; min over shifts of max rel. error: trunc 0.996, floor 0.996, ceil 0, rne 0.996
+   M=  16515840 delta= 22: 2^delta > floor(M/2): False; min over shifts of max rel. error: trunc 0, floor 0, ceil 0, rne 0
+   M=  16515840 delta= 23: 2^delta > floor(M/2): True; min over shifts of max rel. error: trunc 0.984, floor 0.984, ceil 0.00293, rne 0.984
+   V1 PASS: for trunc, floor and rne, loss (rel. error >= 1/2, rho >= 2^52) exactly when 2^delta > floor(M/2); otherwise exact for some shifts (all four roundings).  Upward rounding (ceil) is NOT covered: its minima above show wrap-around coincidences can defeat this witness.
+V2  Lemma A on random instances (fast-mode shift model; exact arithmetic)
+   2304 entries with S > 0; 828 in the exact regime (q = 0), all equal to RN(C): yes; max rho/bound = 0.9933
+   V2 PASS
+V3  Witness W1(D): one row [1 x (K-1), a*], a* = (2^53 - 1) 2^(-D-52); B column e_k0
+   V3 PASS: rho_W matches (2^L - 1) 2^53/(2^53 - 1), L = 52 + D - s, and s <= floor(log2P - 0.5 log2(K - 1)) in every case
+V4  max_ratio rounding: evaluator ceil_log2 on repr(RU(rho)) vs exact ceil(log2 rho)
+   20000 values: RU mismatches 0; RN mismatches 4983 (RN is not safe, RU is)
+   V4 PASS
+
+ALL PASS
+CPU: user 2.416 s, sys 0.003 s

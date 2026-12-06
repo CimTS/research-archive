@@ -1,0 +1,10 @@
+
+rocblaslt error: Cannot read "<target>/project-atlas/q0b/atlas-q0b/rt/opt/rocm/core-10.2/lib/hipblaslt/library/TensileLibrary_lazy_gfx1201.dat" (or .zlib variant): No such file or directory
+
+rocblaslt error: Could not load "<target>/project-atlas/q0b/atlas-q0b/rt/opt/rocm/core-10.2/lib/hipblaslt/library/TensileLibrary_lazy_gfx1201.dat"
+hipModuleLoad failed: <target>/project-atlas/q0b/atlas-q0b/rt/opt/rocm/core-10.2/lib/hipblaslt/library/Kernels.so-000-gfx1201.hsaco
+ error: file not found
+hipModuleLoad failed: <target>/project-atlas/q0b/atlas-q0b/rt/opt/rocm/core-10.2/lib/hipblaslt/library/Kernels.so-000-gfx1201-xnack-.hsaco
+ error: file not found
+hipModuleLoad failed: <target>/project-atlas/q0b/atlas-q0b/rt/opt/rocm/core-10.2/lib/hipblaslt/library/Kernels.so-000-gfx1201-xnack+.hsaco
+ error: file not found

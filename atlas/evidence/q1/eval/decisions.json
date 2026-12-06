@@ -1,0 +1,908 @@
+{
+ "amendment2_sha256": "83a73d4c463ad4aad7ffc368c4f768567a6df37b8a01c79c10047917a3fec968",
+ "constants": {
+  "B_initial": 50,
+  "R_max": 3,
+  "energy_ranks_no_restart": {
+   "12": "2..11",
+   "16": "3..14",
+   "24": "6..19",
+   "8": "1..8"
+  },
+  "looks": [
+   16,
+   24,
+   32,
+   48,
+   64,
+   96,
+   128
+  ],
+  "per_look_alpha": "1/560",
+  "r1_threshold": "0.2",
+  "ranks": {
+   "128": "46..83",
+   "16": "2..15",
+   "24": "5..20",
+   "32": "7..26",
+   "48": "13..36",
+   "64": "20..45",
+   "96": "33..64"
+  },
+  "s_cal_min": 8,
+  "seed_ranges": {
+   "calibration": [
+    1000000,
+    1999999
+   ],
+   "evaluation": [
+    2000000,
+    2999999
+   ]
+  },
+  "tau_safety_factor": 4
+ },
+ "decisions": {
+  "E-Q1": {
+   "consequence": "Tracks use only the (path, backend setting) pairs listed in qualified_paths, and only for operand types and layouts that were supported and passed; non-core restrictions are listed per path. K limits: no-wrap limits for every path.",
+   "inputs": [
+    {
+     "backend_setting": "0",
+     "binary_sha256": "c402a4541c3d5859be93173485b072040fb8e98a1cc78e48deaaf21c79154ed0",
+     "chain_head": "fa46d81180fbbd0f880b9df0ff0e709603641cc38102070ca9673c0868923356",
+     "file": "q1/0.jsonl",
+     "hip_pci": "<gpu-pci>",
+     "records": 72,
+     "sha256": "95050000016dd0f3a8cf49f48ca37d83a86ea1db9f156d02ffa53ab6723ae44b",
+     "suite_sha256": "1d140a1638dd76f115779e393fc6acd0f21ac7d96b5d5a1b8a518ae4b30356d7",
+     "uuid": "<redacted-device-uuid-hex>"
+    },
+    {
+     "backend_setting": "1",
+     "binary_sha256": "c402a4541c3d5859be93173485b072040fb8e98a1cc78e48deaaf21c79154ed0",
+     "chain_head": "98e2181a7e9fadd5bbd37d2210af441cef7a16ddf8f062e7b06a54d3d4be4bdd",
+     "file": "q1/1.jsonl",
+     "hip_pci": "<gpu-pci>",
+     "records": 72,
+     "sha256": "d1f9042df4479209b0999ef7e8e5b534994024c6aa2b35993a11340eba2d261f",
+     "suite_sha256": "1d140a1638dd76f115779e393fc6acd0f21ac7d96b5d5a1b8a518ae4b30356d7",
+     "uuid": "<redacted-device-uuid-hex>"
+    },
+    {
+     "backend_setting": "unset",
+     "binary_sha256": "c402a4541c3d5859be93173485b072040fb8e98a1cc78e48deaaf21c79154ed0",
+     "chain_head": "041e261e43e7c2e892d04c778422d80e23142b91f48cbffacaa778fb91b519a4",
+     "file": "q1/unset.jsonl",
+     "hip_pci": "<gpu-pci>",
+     "records": 72,
+     "sha256": "9a0faad633ce2089d2142d11d32882315874010755606b8e9d56d7b7f46c611b",
+     "suite_sha256": "1d140a1638dd76f115779e393fc6acd0f21ac7d96b5d5a1b8a518ae4b30356d7",
+     "uuid": "<redacted-device-uuid-hex>"
+    }
+   ],
+   "k_limits_initial_A_and_C": {
+    "limits_K": {
+     "(-128)(127)": 132104,
+     "centred |r|<=127": 133144,
+     "full-range (-128)(-128)": 131071
+    },
+    "rule": "no-wrap limits only (Amendment 2 \u00a72); wrap-consistent observations are L-claims and never license K beyond these limits in the initial Track A and C experiments"
+   },
+   "qualified_paths": [
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=0",
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=1",
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=unset",
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=0",
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=1",
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=unset",
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=0",
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=1",
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=unset",
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=0",
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=1",
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=unset"
+   ],
+   "value": {
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=0": {
+     "backend_setting": "0",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasDgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    },
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=1": {
+     "backend_setting": "1",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasDgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    },
+    "hipblasDgemm.NN|ROCBLAS_USE_HIPBLASLT=unset": {
+     "backend_setting": "unset",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasDgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    },
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=0": {
+     "backend_setting": "0",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=1": {
+     "backend_setting": "1",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasGemmEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=unset": {
+     "backend_setting": "unset",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=0": {
+     "backend_setting": "0",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmStridedBatchedEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=1": {
+     "backend_setting": "1",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmStridedBatchedEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasGemmStridedBatchedEx.i8i32.TN|ROCBLAS_USE_HIPBLASLT=unset": {
+     "backend_setting": "unset",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "final_outcomes": {
+      "D1": "OBSERVED-WRAP",
+      "N1": "OBSERVED-WRAP",
+      "N2": "OBSERVED-WRAP",
+      "N3": "OBSERVED-WRAP",
+      "N4": "OBSERVED-WRAP",
+      "N5": "UNSUPPORTED-DOC",
+      "N6": "OBSERVED-WRAP",
+      "PROBE": "PROBE-OK",
+      "R1": "PASS",
+      "R2": "PASS",
+      "R3": "PASS",
+      "R4": "PASS",
+      "R5": "PASS",
+      "R6": "PASS",
+      "R7": "PASS",
+      "RES-N1": "OBSERVED-WRAP",
+      "V1": "PASS",
+      "V2": "PASS",
+      "V3": "PASS",
+      "V4": "PASS",
+      "V5": "PASS",
+      "V6": "UNSUPPORTED-DOC",
+      "V7": "PASS",
+      "V8": "PASS"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 14,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 1
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {
+      "D1": {
+       "classification_consistent": true,
+       "observed": "16777216",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N1": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N2": {
+       "classification_consistent": true,
+       "observed": "2147468416",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N3": {
+       "classification_consistent": true,
+       "observed": "-2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N4": {
+       "classification_consistent": true,
+       "observed": "2147471591",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "N5": {
+       "observed": "unsigned int8 inputs: absent from hipblasGemmEx supported-type table (hipblas.h:23825-23838; hipblas.cpp:33381-33383 NOT_SUPPORTED); Amendment 1 s3.1",
+       "outcome": "UNSUPPORTED-DOC"
+      },
+      "N6": {
+       "classification_consistent": true,
+       "observed": "-2147483648",
+       "outcome": "OBSERVED-WRAP"
+      },
+      "RES-N1": {
+       "observed": "mod256 correct; odd moduli correct 0/19",
+       "outcome": "OBSERVED-WRAP"
+      }
+     },
+     "path": "hipblasGemmStridedBatchedEx.i8i32.TN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": [
+      "V6: UNSUPPORTED-DOC"
+     ]
+    },
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=0": {
+     "backend_setting": "0",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasSgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    },
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=1": {
+     "backend_setting": "1",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasSgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    },
+    "hipblasSgemm.NN|ROCBLAS_USE_HIPBLASLT=unset": {
+     "backend_setting": "unset",
+     "counts": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "final_outcomes": {
+      "F1": "PASS",
+      "F2": "PASS",
+      "F3": "PASS",
+      "F4": "PASS",
+      "F5": "PASS",
+      "F6": "PASS",
+      "FX1": "PASS",
+      "FX2": "PASS",
+      "FX3": "PASS",
+      "FX4": "PASS",
+      "PROBE": "PROBE-OK"
+     },
+     "harness_summary": {
+      "fail": 0,
+      "invalid": 0,
+      "pass": 10,
+      "qualified": true,
+      "unsupported_api": 0,
+      "unsupported_doc": 0
+     },
+     "harness_summary_agrees": true,
+     "observations_L_claims_only": {},
+     "path": "hipblasSgemm.NN",
+     "probe": "PROBE-OK",
+     "qualified": true,
+     "qualified_before_summary_check": true,
+     "reasons": [],
+     "restrictions_noncore": []
+    }
+   }
+  }
+ },
+ "evaluator": "atlas-pilot-evaluator/2 (PROTOCOL-AMENDMENT-2 + PROTOCOL-AMENDMENT-3)",
+ "evaluator_sha256": "621d946a88b70741cd5da0a0e9d7eb192aa5f176e3054bdc919179730921f05b",
+ "flags": [],
+ "freeze_file_sha256": "76cbd92dad6fc21f97ecbeb2454484b0cc2fb8266f8ccde835fe2bb41950ca11",
+ "predicates_evaluated": [
+  "E-Q1"
+ ]
+}

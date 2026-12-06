@@ -1,0 +1,17 @@
+work dir: <temporary directory>
+PASS  generator known-answer file equals the archived kat.json
+PASS  Track B review model and outputs match the review's own SHA256SUMS
+PASS  TL certificate c=8 reproduced
+PASS  TL certificate c=20 reproduced
+PASS  G admission plan reproduced (c_min 8/11/8/13)
+PASS  W negative-control expectation reproduced
+PASS  verifier self-test (25 PASS lines)
+PASS  C-P1 timing decisions: frozen = independent = online, equal to archive
+PASS  E-C1 = TRUE by the frozen evaluator
+PASS  Track B model predictions byte-identical to the archived review output
+PASS  Track B witness freeze (inputs, predictions, contract verdicts) reproduced
+PASS  power telemetry statistics reproduced
+PASS  averaging-window bound reproduced
+PASS  element-arithmetic test vectors reproduced
+
+ALL CPU REPRODUCTION CHECKS PASSED

@@ -1,0 +1,91 @@
+{
+ "schema": "atlas.x1.verify_c.v1",
+ "run_dir": "verify-C1",
+ "params": {
+  "class": "G",
+  "n": 4096,
+  "d": 2,
+  "c": 20,
+  "arm": "C1",
+  "k": null,
+  "seed": 1
+ },
+ "admission": "ADMITTED-F",
+ "config": "PASS",
+ "config_notes": [
+  "rows.txt matches R16"
+ ],
+ "method": "freivalds+rows",
+ "fre": "PASS",
+ "mie": "PASS",
+ "mie_scope": "rows(R16)",
+ "dre": "PASS",
+ "dre_scope": "rows(R16)",
+ "final_representative": "PASS",
+ "flagged": false,
+ "control": {
+  "type": "exactness test",
+  "required": "FRE PASS, MIE PASS, DRE PASS"
+ },
+ "verdict": "PASS",
+ "mismatches": {
+  "fre": 0,
+  "mie": 0,
+  "dre": 0,
+  "final_representative": 0
+ },
+ "entries_compared": {
+  "final_exact_rows": 65536,
+  "steps_total": 65536,
+  "mie_applicable": 65536
+ },
+ "first_mismatches": {},
+ "freivalds": [
+  {
+   "vector": 0,
+   "stream": 13,
+   "pass": true,
+   "mismatching_rows": 0,
+   "first_rows": []
+  },
+  {
+   "vector": 1,
+   "stream": 14,
+   "pass": true,
+   "mismatching_rows": 0,
+   "first_rows": []
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "entries": 65536,
+   "outside_interval": 0,
+   "max_bits": 15,
+   "mie_applicable": 65536,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  },
+  {
+   "step": 2,
+   "entries": 65536,
+   "outside_interval": 0,
+   "max_bits": 22,
+   "mie_applicable": 0,
+   "mie_mismatch": 0,
+   "dre_mismatch": 0
+  }
+ ],
+ "P_c": "59079700598002655956659983298716520937586883840",
+ "verifier_sha256": {
+  "verify_c.py": "71b1cd1108323c61d0f1e452d2fa942c64550457512efea7b4c0f6908addbd8d",
+  "xexact.py": "57ac4b2766e5f735cfbff052eac82d9769a4c81cd3514b7b54ff3b06b4d5cda1",
+  "gen.py": "2ef632a1d59e61ae7a05df11a35ea3239d908e7a87df243cb75890983fef5c2b",
+  "certify_tl.py": "e89a68ac05f28716d841cd0aa10cd6fb970b76cc18e7b43a91a6f31e3edeb885"
+ },
+ "cpu_wall_s": 2.21,
+ "plan": {
+  "log2_B": 30.053442367153657,
+  "c_min": 8
+ }
+}

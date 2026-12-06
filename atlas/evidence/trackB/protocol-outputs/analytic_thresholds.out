@@ -1,0 +1,63 @@
+GEMMul8 INT8 real, pinned revision: moduli product and log2P
+ N   log2(M_N)    log2P_N (table.hpp)   2*log2P+1 (check ~ log2 M)   Theorem-1 delta_min = floor(log2((M-1)/2))+1
+12     94.8034     46.90170               94.8034                    94
+13    102.5245     50.76225              102.5245                    102
+14    110.1611     54.58056              110.1611                    110
+15    117.7832     58.39159              117.7832                    117
+16    125.3756     62.18782              125.3756                    125
+17    132.9531     65.97653              132.9531                    132
+18    140.4529     69.72645              140.4529                    140
+19    147.9367     73.46836              147.9367                    147
+20    155.3714     77.18568              155.3714                    155
+
+Contract U2 (rho <= 2): per (N, K): sigma, sW, D_meet = largest exponent spread with PROVEN MEET, D_fail = smallest spread with PROVEN FAIL (witness W1).  Spreads strictly between are OPEN.
+  N               256             512            1024            4096            8192           16384          131072          131073          262144
+ 12   none/0    [41,42] none/0    [41,42] none/0    [40,41] none/0    [39,40] none/0    [39,40] none/0    [38,39] none/0    [37,38] none/0    [37,38] none/0    [36,37]
+ 13   none/0    [45,46] none/0    [45,46] none/0    [44,45] none/0    [43,44] none/0    [43,44] none/0    [42,43] none/0    [41,42] none/0    [41,42] none/0    [40,41]
+ 14   none/0    [49,50] none/0    [49,50] none/0    [48,49] none/0    [47,48] none/0    [47,48] none/0    [46,47] none/0    [45,46] none/0    [45,46] none/0    [44,45]
+ 15      1/4    [53,54]    0/3    [52,53]    0/3    [52,53] none/2    [51,52] none/1    [50,51] none/1    [50,51] none/0    [48,49] none/0    [48,49] none/0    [48,49]
+ 16      5/8    [57,58]    4/7    [56,57]    4/7    [56,57]    3/6    [55,56]    2/5    [54,55]    2/5    [54,55]    0/3    [52,53]    0/3    [52,53]    0/3    [52,53]
+ 17      8/11   [60,61]    8/11   [60,61]    7/10   [59,60]    6/9    [58,59]    6/9    [58,59]    5/8    [57,58]    4/7    [56,57]    4/7    [56,57]    3/6    [55,56]
+ 18     12/15   [64,65]   12/15   [64,65]   11/14   [63,64]   10/13   [62,63]   10/13   [62,63]    9/12   [61,62]    8/11   [60,61]    8/11   [60,61]    7/10   [59,60]
+ 19     16/19   [68,69]   15/18   [67,68]   15/18   [67,68]   14/17   [66,67]   13/16   [65,66]   13/16   [65,66]   11/14   [63,64]   11/14   [63,64]   11/14   [63,64]
+ 20     20/23   [72,73]   19/22   [71,72]   19/22   [71,72]   18/21   [70,71]   17/20   [69,70]   17/20   [69,70]   15/18   [67,68]   15/18   [67,68]   15/18   [67,68]
+  cell = D_meet/D_fail[sigma,sW]
+
+Contract G (rho <= K/(1-Ku)): per (N, K): sigma, sW, D_meet = largest exponent spread with PROVEN MEET, D_fail = smallest spread with PROVEN FAIL (witness W1).  Spreads strictly between are OPEN.
+  N               256             512            1024            4096            8192           16384          131072          131073          262144
+ 12   none/0    [41,42] none/0    [41,42] none/0    [40,41] none/1    [39,40] none/2    [39,40] none/2    [38,39]    0/4    [37,38]    0/4    [37,38]    0/4    [36,37]
+ 13   none/3    [45,46]    0/4    [45,46]    0/4    [44,45]    1/5    [43,44]    2/6    [43,44]    2/6    [42,43]    4/8    [41,42]    4/8    [41,42]    4/8    [40,41]
+ 14      3/7    [49,50]    4/8    [49,50]    4/8    [48,49]    5/9    [47,48]    6/10   [47,48]    6/10   [46,47]    8/12   [45,46]    8/12   [45,46]    8/12   [44,45]
+ 15      7/11   [53,54]    7/11   [52,53]    8/12   [52,53]    9/13   [51,52]    9/13   [50,51]   10/14   [50,51]   11/15   [48,49]   11/15   [48,49]   12/16   [48,49]
+ 16     11/15   [57,58]   11/15   [56,57]   12/16   [56,57]   13/17   [55,56]   13/17   [54,55]   14/18   [54,55]   15/19   [52,53]   15/19   [52,53]   16/20   [52,53]
+ 17     14/18   [60,61]   15/19   [60,61]   15/19   [59,60]   16/20   [58,59]   17/21   [58,59]   17/21   [57,58]   19/23   [56,57]   19/23   [56,57]   19/23   [55,56]
+ 18     18/22   [64,65]   19/23   [64,65]   19/23   [63,64]   20/24   [62,63]   21/25   [62,63]   21/25   [61,62]   23/27   [60,61]   23/27   [60,61]   23/27   [59,60]
+ 19     22/26   [68,69]   22/26   [67,68]   23/27   [67,68]   24/28   [66,67]   24/28   [65,66]   25/29   [65,66]   26/30   [63,64]   26/30   [63,64]   27/31   [63,64]
+ 20     26/30   [72,73]   26/30   [71,72]   27/31   [71,72]   28/32   [70,71]   28/32   [69,70]   29/33   [69,70]   30/34   [67,68]   30/34   [67,68]   31/35   [67,68]
+  cell = D_meet/D_fail[sigma,sW]
+
+Exact regime (C^ = RN(C), meets F, U2 and G):  D <= sigma - 52
+  N        256      512     1024     4096     8192    16384   131072   131073   262144
+ 12       none     none     none     none     none     none     none     none     none
+ 13       none     none     none     none     none     none     none     none     none
+ 14       none     none     none     none     none     none     none     none     none
+ 15          1        0        0     none     none     none     none     none     none
+ 16          5        4        4        3        2        2        0        0        0
+ 17          8        8        7        6        6        5        4        4        3
+ 18         12       12       11       10       10        9        8        8        7
+ 19         16       15       15       14       13       13       11       11       11
+ 20         20       19       19       18       17       17       15       15       15
+
+Supported-domain strata of the protocol (D <= 0, 8, 24, 52): status per (N, K) for U2 and G
+  M = PROVEN MEET for every input of the stratum; F = PROVEN FAIL (witness W1 lies in the stratum); O = OPEN (empirical)
+  U2 D<= 0: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:MMMOOOFFF N16:MMMMMMMMM N17:MMMMMMMMM N18:MMMMMMMMM N19:MMMMMMMMM N20:MMMMMMMMM
+  U2 D<= 8: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:FFFFFFFFF N16:FFFFFFFFF N17:MMOOOFFFF N18:MMMMMMMMO N19:MMMMMMMMM N20:MMMMMMMMM
+  U2 D<=24: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:FFFFFFFFF N16:FFFFFFFFF N17:FFFFFFFFF N18:FFFFFFFFF N19:FFFFFFFFF N20:FFFFFFFFF
+  U2 D<=52: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:FFFFFFFFF N16:FFFFFFFFF N17:FFFFFFFFF N18:FFFFFFFFF N19:FFFFFFFFF N20:FFFFFFFFF
+  G D<= 0: N12:FFFOOOMMM N13:OMMMMMMMM N14:MMMMMMMMM N15:MMMMMMMMM N16:MMMMMMMMM N17:MMMMMMMMM N18:MMMMMMMMM N19:MMMMMMMMM N20:MMMMMMMMM
+  G D<= 8: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFOOOMMM N15:OOMMMMMMM N16:MMMMMMMMM N17:MMMMMMMMM N18:MMMMMMMMM N19:MMMMMMMMM N20:MMMMMMMMM
+  G D<=24: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:FFFFFFFFF N16:FFFFFFFFF N17:FFFFFFFFF N18:FFFFOOOOO N19:OOOMMMMMM N20:MMMMMMMMM
+  G D<=52: N12:FFFFFFFFF N13:FFFFFFFFF N14:FFFFFFFFF N15:FFFFFFFFF N16:FFFFFFFFF N17:FFFFFFFFF N18:FFFFFFFFF N19:FFFFFFFFF N20:FFFFFFFFF
+  (letters in K order: 256,512,1024,4096,8192,16384,131072,131073,262144)
+
+CPU: user 0.729 s, sys 0.000 s

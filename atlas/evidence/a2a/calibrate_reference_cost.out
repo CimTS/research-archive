@@ -1,0 +1,5 @@
+exponent range narrow [-1,1]  K=  256: 0.345 us per exact multiply-add
+exponent range narrow [-1,1]  K= 4096: 0.332 us per exact multiply-add
+exponent range wide (2^+-300)  K=  256: 0.432 us per exact multiply-add
+exponent range wide (2^+-300)  K= 4096: 0.431 us per exact multiply-add
+self-check ok; CPU only, single core, CPython 3.14.10

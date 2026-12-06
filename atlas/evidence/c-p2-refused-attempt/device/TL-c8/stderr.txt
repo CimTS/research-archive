@@ -1,0 +1,2 @@
+atlas_x: identity rejected: ROCR_VISIBLE_DEVICES GPU-<redacted-device-uuid> is not the expected card's KFD unique id (unknown)
+atlas_x: identity rejected: sysfs device directory for expected PCI address not found

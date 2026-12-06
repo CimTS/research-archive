@@ -1,0 +1,5 @@
+Passive read-only observation, card <gpu-pci>, after release (owner power ruling 1). Only sysfs reads; no GPU work issued.
+20-min sampler (~0.12 s): 9,696 samples over 1,199 s. busy 0 % in every sample: no GPU workload occurred during the window.
+Power 9-11 W (median 10 W). Cap 210 W throughout. Fan 1,527-1,542 RPM. Junction max 20 C.
+10 s burst read (~4 ms spacing, idle): 2,241 reads, value changed 1,005 times. The reported value refreshes in <= ~4 ms.
+No load occurred, so no comparison under load is possible from this window.

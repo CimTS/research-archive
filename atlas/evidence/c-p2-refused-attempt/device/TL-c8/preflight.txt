@@ -1,0 +1,15 @@
+q1_manifest=ok
+q0b_manifest=ok
+q0b_manifest_identity=ok
+allocated_pci=<gpu-pci>
+vendor=0x1002
+device=0x7551
+power1_cap_uw=210000000
+busy=0
+vram_used=59936768
+rocr_visible_devices=1
+rocr_visible_devices_uuid=GPU-<redacted-device-uuid>
+kfd_gpu_id=<redacted>
+other_kfd_processes_on_gpu=0
+kfd_process_table_verifiable=1
+fs_free_fraction=0.3190

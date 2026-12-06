@@ -1,0 +1,153 @@
+{
+ "schema": "atlas.x1.verifier.kat.v1",
+ "spec_section": "SPEC 1",
+ "kat": [
+  {
+   "expr": "RAW(1, 0, 0, 0)",
+   "value": 16294208416658607535,
+   "hex": "0xe220a8397b1dcdaf"
+  },
+  {
+   "expr": "RAW(1, 1, 0, 1)",
+   "value": 62654667206561001,
+   "hex": "0xde98167e5e0ce9"
+  },
+  {
+   "expr": "UNI(1, 1, 5, 7, -128, 127)",
+   "value": 13,
+   "hex": null
+  },
+  {
+   "expr": "UNI(1, 11, 3, 4, -32768, 32767)",
+   "value": -21011,
+   "hex": null
+  },
+  {
+   "expr": "UNI(1, 12, 9, 9, -2^31, 2^31-1)",
+   "value": -940492748,
+   "hex": null
+  }
+ ],
+ "scalar_vector_crosscheck_disagreements": 0,
+ "input_digests_note": "sha256 of the generated matrix, row-major, little-endian, element type as named (int8 for Track C operands, int16/int32 for Track A). Optional cross-check for the builder.",
+ "input_digests": {
+  "G_X_n1024_int8": "b3922b590322e47842e5a1f014d8598397b2bb879d948ec779612b51f64e7067",
+  "R16_n1024": [
+   975,
+   959,
+   310,
+   535,
+   724,
+   409,
+   369,
+   868,
+   470,
+   988,
+   221,
+   540,
+   984,
+   909,
+   476,
+   122
+  ],
+  "G_X_n4096_int8": "728a9d73b816741e8b6f8b255a3ebf77e2acc02d01d4bbfa32521a26d500f41e",
+  "R16_n4096": [
+   3902,
+   3836,
+   1243,
+   2140,
+   2896,
+   1637,
+   1478,
+   3475,
+   1883,
+   3954,
+   884,
+   2160,
+   3936,
+   3638,
+   1907,
+   488
+  ],
+  "TL_X_n1024_int8": "2c20d46086880ad4a7b50f5c780697dc4506e51bac364ef3d7a26ccaf24ac41c",
+  "R4_n1024": [
+   68,
+   519,
+   31,
+   633
+  ],
+  "TL_block_j1_m512_int8": "833677a3bae9167b025cff8720f11e3eec3147a1e5ccbd94409dcd8503d63ab6",
+  "TL_block_j2_m512_int8": "7ddcc3702e27b89b72f0a63a97867bed296f061254c3e7ba109c64994ab72184",
+  "G_M1_n1024_int8": "32f60bdd8923cca1b4195f3e0d912d876c25adf78335008edc5a6559303817ab",
+  "G_sigma1_n1024_first8": [
+   241,
+   169,
+   191,
+   688,
+   709,
+   4,
+   951,
+   690
+  ],
+  "G_M2_n1024_int8": "08c18861355554414dd56f1e8d21f72f82c5c938e3c964c19d2bb3c60b64d025",
+  "G_sigma2_n1024_first8": [
+   455,
+   839,
+   776,
+   831,
+   290,
+   498,
+   218,
+   51
+  ],
+  "G_M8_n1024_int8": "6eaedf1317b15d47db6ba6f3cfbcfca64d978d39d2e66a7e8f1cac156f75287f",
+  "G_sigma8_n1024_first8": [
+   451,
+   789,
+   804,
+   774,
+   536,
+   284,
+   59,
+   193
+  ],
+  "A_w16_n1024_int16": "bf7689bb7dc015d4befe97de79ad99e1d468c9f29ea7f6fce7f0781b0d02eab8",
+  "B_w16_n1024_int16": "11d680d155b2a7e1e337be559fb0011c4dfc618214e882f24d3c59bab1d1f8ae",
+  "A_w32_n1024_int32": "ea9c51e767dc802ff1258e3b72775d005fcb6cbe5ec37ac5771dbbee190921b4",
+  "B_w32_n1024_int32": "cd94053f338e6da6c3b449225aba5924a2b0e31ea972e7c8e2801fd984b0fceb",
+  "freivalds_v0_n1024_first4": [
+   3414312927,
+   1126881189,
+   978336087,
+   3594661585
+  ],
+  "freivalds_v1_n1024_first4": [
+   3272017507,
+   1355086578,
+   1029526679,
+   4020720167
+  ]
+ },
+ "moduli": [
+  256,
+  255,
+  253,
+  251,
+  247,
+  241,
+  239,
+  233,
+  229,
+  227,
+  223,
+  217,
+  211,
+  199,
+  197,
+  193,
+  191,
+  181,
+  179,
+  173
+ ]
+}

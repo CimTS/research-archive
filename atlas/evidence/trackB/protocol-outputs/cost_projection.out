@@ -1,0 +1,35 @@
+PART 1. The Q1C projection (P_hi = 3.41 CPU-h), measured and assumed portions (owner section 4)
+   reference + generation + comparison, conservative: 1.392 CPU-h  [MEASURED rates x EXACT counts,
+      x kappa_max 1.086 (MEASURED snapshot) x m_err 1.131 (MEASURED)]; central 0.945
+   x 1.01 production recheck: +0.014 CPU-h  [design factor, rate MEASURED]
+   H_gpu harness CPU during 13,122 GPU calls: 2.000 CPU-h  [ASSUMED]
+   P_hi = 3.406 CPU-h: MEASURED part 1.406 (41%), ASSUMED part 2.000 (59%)
+   Inside the MEASURED part, three inputs were assumed design readings, not measurements: b = 4 boundary
+   entries per n, e_ev = 1 evaluation seed, and Q1C's own class generators (5 of 9 used libm).
+   Not in P_hi at all: matrix hashing (+0.1-0.3 CPU-h ASSUMED in Q1C), session overheads (unmeasured).
+   cross-check: this script with Q1C's choices (81 families, 18 outputs, b = 4) gives 1.392 CPU-h (Q1C: 1.392)
+
+PART 2. This protocol (section h)
+   families [EXACT]: supported 9 classes x (29 cal + 29 eval) = 522; stress 6 classes x 8 seeds = 48; witnesses 5 (W1 x 4 spreads, W2); total 575
+   per-entry comparisons [EXACT]: 20; boundary entries b = 3.984375 per n [EXACT]
+   R  reference+generation+comparison: conservative 9.98 CPU-h, central 6.77 CPU-h
+      [MEASURED Q1C rates (t_mac worst/median per K, t_gen 25.1/16.6 ns, t_cmp 144/110 ns, kappa, m_err) x EXACT counts]
+      ASSUMED within R: (i) the new integer-only generators cost <= the measured Q1C generator rates
+      (they do strictly fewer operations than the libm classes; not timed); (ii) the kernel rate measured on
+      Q1C classes transfers to the new classes (Q1C measured rate independent of class and exponent spread).
+   V  1% permuted-order recheck: 0.10 CPU-h  [design factor on MEASURED R]
+   H  harness CPU during GPU calls: 98477 calls [EXACT] x 0.549 CPU-s/call [ASSUMED, Q1C's 2.0 h / 13,122 calls] = 15.01 CPU-h  [ASSUMED]
+   Y  sha256 of every A and B: 3.41 TB [EXACT] at 1.5 GB/s [ASSUMED] = 0.63 CPU-h  [ASSUMED]
+   P_hi = R + V + H + Y = 10.08 (MEASURED-rate part) + 15.64 (ASSUMED part) = 25.72 CPU-h
+   central = 6.83 + 15.64 = 22.47 CPU-h
+   Sensitivity of the ASSUMED part:
+      H at 0.100 CPU-s/call: H =   2.74, P_hi =  13.44 CPU-h
+      H at 0.549 CPU-s/call: H =  15.02, P_hi =  25.73 CPU-h
+      H at 2.000 CPU-s/call: H =  54.71, P_hi =  65.42 CPU-h
+      contention kappa = 2.0 (G3 limit 3) instead of 1.086: R x 1.84 -> P_hi = 34.20 CPU-h
+      contention kappa = 3.0 (G3 limit 3) instead of 1.086: R x 2.76 -> P_hi = 43.49 CPU-h
+   Scaling: each supported seed (all 9 classes) adds 0.158 CPU-h MEASURED-rate + 0.235 CPU-h ASSUMED (H)
+   For (q, confidence) = (0.95, 0.95): s_cal = e_ev = 59 -> P_hi = 49.85 CPU-h
+   GPU calls (not CPU; reported for planning): 98477 [EXACT], of which 10925 at n = 16384
+
+CPU: user 0.012 s, sys 0.003 s

@@ -1,0 +1,188 @@
+{
+ "schema": "atlas.x1.verifier.tl_certificate.v1",
+ "spec_section": "SPEC 3.1",
+ "n": 1024,
+ "m": 512,
+ "c": 8,
+ "S": 16,
+ "h": 1,
+ "seed": 1,
+ "moduli": [
+  256,
+  255,
+  253,
+  251,
+  247,
+  241,
+  239,
+  233
+ ],
+ "P_c": "13741755155627516160",
+ "log2_P_over_2": 62.57520008595361,
+ "threshold_log2": 78.57520008595361,
+ "R4": [
+  68,
+  519,
+  31,
+  633
+ ],
+ "j0_prime": 7,
+ "k": 8,
+ "d": 16,
+ "int8_range_check": {
+  "X": [
+   -128,
+   127
+  ],
+  "X_contains_-128": true,
+  "X00": -128,
+  "X_last_row_all_-128": true,
+  "blocks_and_negated_blocks": [
+   -127,
+   127
+  ],
+  "blocks_contain_+-127": true,
+  "pass": true
+ },
+ "structural_check": {
+  "inverse_is_negated_block": true,
+  "product_identity_rows_R4": true,
+  "product_identity_full": true,
+  "pass": true
+ },
+ "row_maxima_log2_per_step": [
+  {
+   "step": 1,
+   "log2_max_abs_R4": 18.874657223403034,
+   "excess_over_P_half_log2": -43.70054286255058,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 2,
+   "log2_max_abs_R4": 29.359699174022925,
+   "excess_over_P_half_log2": -33.21550091193069,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 3,
+   "log2_max_abs_R4": 39.95864180362437,
+   "excess_over_P_half_log2": -22.616558282329244,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 4,
+   "log2_max_abs_R4": 51.02269148884837,
+   "excess_over_P_half_log2": -11.552508597105238,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 5,
+   "log2_max_abs_R4": 61.62388550487324,
+   "excess_over_P_half_log2": -0.9513145810803678,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 6,
+   "log2_max_abs_R4": 72.11540734413487,
+   "excess_over_P_half_log2": 9.540207258181255,
+   "outside_interval_rows_R4": true
+  },
+  {
+   "step": 7,
+   "log2_max_abs_R4": 82.85770483834983,
+   "excess_over_P_half_log2": 20.28250475239622,
+   "outside_interval_rows_R4": true
+  },
+  {
+   "step": 8,
+   "log2_max_abs_R4": 93.58281376831754,
+   "excess_over_P_half_log2": 31.007613682363925,
+   "outside_interval_rows_R4": true
+  },
+  {
+   "step": 9,
+   "log2_max_abs_R4": 82.85770483834983,
+   "excess_over_P_half_log2": 20.28250475239622,
+   "outside_interval_rows_R4": true
+  },
+  {
+   "step": 10,
+   "log2_max_abs_R4": 72.11540734413487,
+   "excess_over_P_half_log2": 9.540207258181255,
+   "outside_interval_rows_R4": true
+  },
+  {
+   "step": 11,
+   "log2_max_abs_R4": 61.62388550487324,
+   "excess_over_P_half_log2": -0.9513145810803678,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 12,
+   "log2_max_abs_R4": 51.02269148884837,
+   "excess_over_P_half_log2": -11.552508597105238,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 13,
+   "log2_max_abs_R4": 39.95864180362437,
+   "excess_over_P_half_log2": -22.616558282329244,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 14,
+   "log2_max_abs_R4": 29.359699174022925,
+   "excess_over_P_half_log2": -33.21550091193069,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 15,
+   "log2_max_abs_R4": 18.874657223403034,
+   "excess_over_P_half_log2": -43.70054286255058,
+   "outside_interval_rows_R4": false
+  },
+  {
+   "step": 16,
+   "log2_max_abs_R4": 7.0,
+   "excess_over_P_half_log2": -55.57520008595361,
+   "outside_interval_rows_R4": false
+  }
+ ],
+ "window": {
+  "steps": [
+   7,
+   8,
+   9
+  ],
+  "per_step": {
+   "7": {
+    "log2_max_abs_R4": 82.85770483834983,
+    "ge_threshold": true
+   },
+   "8": {
+    "log2_max_abs_R4": 93.58281376831754,
+    "ge_threshold": true
+   },
+   "9": {
+    "log2_max_abs_R4": 82.85770483834983,
+    "ge_threshold": true
+   }
+  },
+  "pass": true,
+  "min_excess_log2": 20.28250475239622
+ },
+ "chain_rows_R4": {
+  "symmetry_Y_k+i_eq_Y_k-i": true,
+  "final_equals_X_rows": true
+ },
+ "peak_log2_max_abs_R4": 93.58281376831754,
+ "pyint_block_formula_crosscheck": {
+  "pass": true,
+  "steps": 8,
+  "compared": "exact max per step on R4, and every (n/64)-th column"
+ },
+ "failures": [],
+ "status": "CERTIFIED (ADMITTED-S)",
+ "certified": true,
+ "cpu_wall_s": 2.17
+}

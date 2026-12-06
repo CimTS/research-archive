@@ -1,0 +1,86 @@
+GEMMul8 INT8 real GEMM workspace (port of pinned source) vs arXiv 2603.10634 eq.(18)
+ m=n=k   N  mode |       workSize     (A part)     (B part)     (C part) |         eq18
+  1024  12  fast |    0.078 GiB    0.012 GiB    0.012 GiB    0.055 GiB |    0.082 GiB
+  1024  12  accu |    0.078 GiB    0.012 GiB    0.012 GiB    0.055 GiB |    0.082 GiB
+  1024  14  fast |    0.082 GiB    0.014 GiB    0.014 GiB    0.055 GiB |    0.096 GiB
+  1024  14  accu |    0.082 GiB    0.014 GiB    0.014 GiB    0.055 GiB |    0.096 GiB
+  1024  16  fast |    0.090 GiB    0.016 GiB    0.016 GiB    0.059 GiB |    0.109 GiB
+  1024  16  accu |    0.090 GiB    0.016 GiB    0.016 GiB    0.059 GiB |    0.109 GiB
+  1024  20  fast |    0.102 GiB    0.020 GiB    0.020 GiB    0.063 GiB |    0.137 GiB
+  1024  20  accu |    0.102 GiB    0.020 GiB    0.020 GiB    0.063 GiB |    0.137 GiB
+  2048  12  fast |    0.219 GiB    0.047 GiB    0.047 GiB    0.125 GiB |    0.328 GiB
+  2048  12  accu |    0.219 GiB    0.047 GiB    0.047 GiB    0.125 GiB |    0.328 GiB
+  2048  14  fast |    0.234 GiB    0.055 GiB    0.055 GiB    0.125 GiB |    0.383 GiB
+  2048  14  accu |    0.234 GiB    0.055 GiB    0.055 GiB    0.125 GiB |    0.383 GiB
+  2048  16  fast |    0.266 GiB    0.063 GiB    0.063 GiB    0.141 GiB |    0.438 GiB
+  2048  16  accu |    0.266 GiB    0.063 GiB    0.063 GiB    0.141 GiB |    0.438 GiB
+  2048  20  fast |    0.313 GiB    0.078 GiB    0.078 GiB    0.156 GiB |    0.547 GiB
+  2048  20  accu |    0.313 GiB    0.078 GiB    0.078 GiB    0.156 GiB |    0.547 GiB
+  4096  12  fast |    0.813 GiB    0.188 GiB    0.188 GiB    0.438 GiB |    1.313 GiB
+  4096  12  accu |    0.813 GiB    0.188 GiB    0.188 GiB    0.438 GiB |    1.313 GiB
+  4096  14  fast |    0.875 GiB    0.219 GiB    0.219 GiB    0.438 GiB |    1.531 GiB
+  4096  14  accu |    0.875 GiB    0.219 GiB    0.219 GiB    0.438 GiB |    1.531 GiB
+  4096  16  fast |    1.000 GiB    0.250 GiB    0.250 GiB    0.500 GiB |    1.750 GiB
+  4096  16  accu |    1.000 GiB    0.250 GiB    0.250 GiB    0.500 GiB |    1.750 GiB
+  4096  20  fast |    1.188 GiB    0.313 GiB    0.313 GiB    0.563 GiB |    2.188 GiB
+  4096  20  accu |    1.188 GiB    0.313 GiB    0.313 GiB    0.563 GiB |    2.188 GiB
+  8192  12  fast |    3.250 GiB    0.750 GiB    0.750 GiB    1.750 GiB |    5.250 GiB
+  8192  12  accu |    3.250 GiB    0.750 GiB    0.750 GiB    1.750 GiB |    5.250 GiB
+  8192  14  fast |    3.500 GiB    0.875 GiB    0.875 GiB    1.750 GiB |    6.125 GiB
+  8192  14  accu |    3.500 GiB    0.875 GiB    0.875 GiB    1.750 GiB |    6.125 GiB
+  8192  16  fast |    4.000 GiB    1.000 GiB    1.000 GiB    2.000 GiB |    7.000 GiB
+  8192  16  accu |    4.000 GiB    1.000 GiB    1.000 GiB    2.000 GiB |    7.000 GiB
+  8192  20  fast |    4.750 GiB    1.250 GiB    1.250 GiB    2.250 GiB |    8.750 GiB
+  8192  20  accu |    4.750 GiB    1.250 GiB    1.250 GiB    2.250 GiB |    8.750 GiB
+ 16384  12  fast |    9.781 GiB    3.000 GiB    3.000 GiB    3.781 GiB |   21.000 GiB
+ 16384  12  accu |    9.781 GiB    3.000 GiB    3.000 GiB    3.781 GiB |   21.000 GiB
+ 16384  14  fast |   11.281 GiB    3.500 GiB    3.500 GiB    4.281 GiB |   24.500 GiB
+ 16384  14  accu |   11.281 GiB    3.500 GiB    3.500 GiB    4.281 GiB |   24.500 GiB
+ 16384  16  fast |   12.781 GiB    4.000 GiB    4.000 GiB    4.781 GiB |   28.000 GiB
+ 16384  16  accu |   12.781 GiB    4.000 GiB    4.000 GiB    4.781 GiB |   28.000 GiB
+ 16384  20  fast |   15.781 GiB    5.000 GiB    5.000 GiB    5.781 GiB |   35.000 GiB
+ 16384  20  accu |   15.781 GiB    5.000 GiB    5.000 GiB    5.781 GiB |   35.000 GiB
+
+Device memory for one FP64 GEMM test point (inputs+output FP64 + GEMMul8 workspace), vs 32 GB R9700
+(budget rule: keep >= 20% VRAM headroom -> usable <= 0.8 * 32e9 bytes = 25.6e9 B; vendor '32 GB')
+  n=  1024 N=14: io   0.025 GB + work   0.088 GB =   0.113 GB  (  0.4% of 32 GB) OK
+  n=  1024 N=16: io   0.025 GB + work   0.096 GB =   0.122 GB  (  0.4% of 32 GB) OK
+  n=  1024 N=20: io   0.025 GB + work   0.109 GB =   0.134 GB  (  0.4% of 32 GB) OK
+  n=  2048 N=14: io   0.101 GB + work   0.252 GB =   0.352 GB  (  1.1% of 32 GB) OK
+  n=  2048 N=16: io   0.101 GB + work   0.285 GB =   0.386 GB  (  1.2% of 32 GB) OK
+  n=  2048 N=20: io   0.101 GB + work   0.336 GB =   0.436 GB  (  1.4% of 32 GB) OK
+  n=  4096 N=14: io   0.403 GB + work   0.940 GB =   1.342 GB  (  4.2% of 32 GB) OK
+  n=  4096 N=16: io   0.403 GB + work   1.074 GB =   1.476 GB  (  4.6% of 32 GB) OK
+  n=  4096 N=20: io   0.403 GB + work   1.275 GB =   1.678 GB  (  5.2% of 32 GB) OK
+  n=  8192 N=14: io   1.611 GB + work   3.758 GB =   5.369 GB  ( 16.8% of 32 GB) OK
+  n=  8192 N=16: io   1.611 GB + work   4.295 GB =   5.906 GB  ( 18.5% of 32 GB) OK
+  n=  8192 N=20: io   1.611 GB + work   5.100 GB =   6.711 GB  ( 21.0% of 32 GB) OK
+  n= 12288 N=14: io   3.624 GB + work   6.828 GB =  10.452 GB  ( 32.7% of 32 GB) OK
+  n= 12288 N=16: io   3.624 GB + work   7.734 GB =  11.358 GB  ( 35.5% of 32 GB) OK
+  n= 12288 N=20: io   3.624 GB + work   9.546 GB =  13.170 GB  ( 41.2% of 32 GB) OK
+  n= 16384 N=14: io   6.442 GB + work  12.113 GB =  18.556 GB  ( 58.0% of 32 GB) OK
+  n= 16384 N=16: io   6.442 GB + work  13.724 GB =  20.166 GB  ( 63.0% of 32 GB) OK
+  n= 16384 N=20: io   6.442 GB + work  16.945 GB =  23.388 GB  ( 73.1% of 32 GB) OK
+
+Track A exact-integer GEMM memory (device): int8 A,B + int32 C per pass; limb planes for wider ints
+  n= 1024 int16 as 2 int8 limbs: limb inputs  0.004 GB, int32 diagonals  0.013 GB, 128-bit output  0.017 GB
+  n= 1024 int32 as 4 int8 limbs: limb inputs  0.008 GB, int32 diagonals  0.029 GB, 128-bit output  0.017 GB
+  n= 1024 int64 as 8 int8 limbs: limb inputs  0.017 GB, int32 diagonals  0.063 GB, 128-bit output  0.017 GB
+  n= 4096 int16 as 2 int8 limbs: limb inputs  0.067 GB, int32 diagonals  0.201 GB, 128-bit output  0.268 GB
+  n= 4096 int32 as 4 int8 limbs: limb inputs  0.134 GB, int32 diagonals  0.470 GB, 128-bit output  0.268 GB
+  n= 4096 int64 as 8 int8 limbs: limb inputs  0.268 GB, int32 diagonals  1.007 GB, 128-bit output  0.268 GB
+  n= 8192 int16 as 2 int8 limbs: limb inputs  0.268 GB, int32 diagonals  0.805 GB, 128-bit output  1.074 GB
+  n= 8192 int32 as 4 int8 limbs: limb inputs  0.537 GB, int32 diagonals  1.879 GB, 128-bit output  1.074 GB
+  n= 8192 int64 as 8 int8 limbs: limb inputs  1.074 GB, int32 diagonals  4.027 GB, 128-bit output  1.074 GB
+
+CPU reference cost (exact / high-precision references, Python stdlib; rough model)
+  exact rational FP64 GEMM reference: each output = K exact products of dyadic rationals;
+  CPython big-int multiply-add ~0.3-1 us at these widths -> time ~ m*n*K * 0.3-1 us (single core)
+  64x64x64: 2.62e+05 mult-adds ->      0.0 ..      0.0 min single-core
+  256x256x256: 1.68e+07 mult-adds ->      0.1 ..      0.3 min single-core
+  512x512x512: 1.34e+08 mult-adds ->      0.7 ..      2.2 min single-core
+  1024x1024x1024: 1.07e+09 mult-adds ->      5.4 ..     17.9 min single-core
+  => full exact references only up to ~512^3; for 4096^3+ check a seeded random sample of
+     output entries (e.g. 4096 entries x K=4096 = 1.7e7 ops, ~0.1-0.3 min) plus all of a few rows.
+
+Host RAM for a 16384^2 FP64 test (A,B,C + reference copy + sample buffers): 8.6 GB; research host has ~64 GB (documented from /proc/meminfo, not the target host)
